@@ -1,0 +1,64 @@
+# Topes de créditos extraídos del plan de estudios publicado.
+# Generado por src/scrapers/malla_scraper.py — no editar a mano.
+fuente:
+  documento: Programa Curricular - Ingeniería de Sistemas e Informática (Agrupaciones)
+  editor: Vicedecanatura Académica, Facultad de Minas, Universidad Nacional de Colombia,
+    Sede Medellín
+  url: https://old-minas.medellin.unal.edu.co/images/Mallas-Actualizadas/Programa_curricular_Ingenieria_de_Sistemas_e_Informatica-2.pdf
+  pagina_programa: https://minas.medellin.unal.edu.co/ingenieria-de-sistemas
+  fecha_captura: '2026-10-16'
+  fecha_modificacion_pdf: '2024-07-17'
+  sha256: fc7a91aa42914258058db98b4c69861646a29810d2056fcfce1d6fe158b64957
+creditos_totales_plan: 160
+agrupaciones:
+  ciencias_basicas:
+    nombre: Ciencias Básicas
+    componente: fundamentacion
+    exigidos: 43
+    obligatorios: 27
+    optativos: 16
+  ciencias_de_la_computacion:
+    nombre: Ciencias de la Computación
+    componente: disciplinar
+    exigidos: 27
+    obligatorios: 27
+    optativos: 0
+  ingenieria_de_software:
+    nombre: Ingeniería de Software
+    componente: disciplinar
+    exigidos: 9
+    obligatorios: 9
+    optativos: 0
+  sistemas:
+    nombre: Sistemas
+    componente: disciplinar
+    exigidos: 11
+    obligatorios: 11
+    optativos: 0
+  proyectos_en_ingenieria:
+    nombre: Proyectos en Ingeniería
+    componente: disciplinar
+    exigidos: 10
+    obligatorios: 10
+    optativos: 0
+  tecnologias_de_aplicacion_y_desarrollo_profesional:
+    nombre: Tecnologías de Aplicación y Desarrollo Profesional
+    componente: disciplinar
+    exigidos: 22
+    obligatorios: 0
+    optativos: 22
+  trabajo_de_grado:
+    nombre: Trabajo de Grado
+    componente: disciplinar
+    exigidos: 6
+    obligatorios: 6
+    optativos: 0
+topes_reglamento:
+  libre_eleccion: 32
+  fundamentacion_optativa: 16
+  disciplinar_optativa: 22
+contraste_pagina_1:
+  suma_encabezados_semestre: 161
+  libre_eleccion_pagina_1: 32
+  optativas_ciencias_basicas_pagina_1: 16
+  optativas_tecnologias_pagina_1: 23

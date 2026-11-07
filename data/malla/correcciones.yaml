@@ -1,0 +1,39 @@
+# Correcciones manuales a la malla extraída del PDF.
+#
+# El extractor reproduce lo que dice el documento oficial. Si una fila está mal
+# en la fuente y se confirma el valor correcto (en el SIA, con la dirección del
+# programa o con el director), la corrección se declara aquí. Nunca se edita a
+# mano plan_sistemas.csv: se regenera en cada corrida y el cambio se perdería.
+#
+# Cada corrección exige justificación y dónde se verificó. Se aplica después de
+# la extracción y antes de las validaciones, y queda listada en el reporte.
+#
+# Campos editables: cualquier columna del CSV (prerrequisitos, creditos,
+# requisito_avance, prerrequisitos_externos, ...). Las listas van separadas por ';'.
+#
+# Inconsistencias detectadas en el PDF (2024-07-17), PENDIENTES DE VERIFICAR.
+# No están aplicadas. Descomentar solo después de confirmar el valor correcto:
+#
+#   - codigo: "1000019-M"          # Física Mecánica
+#     campo: prerrequisitos
+#     valor: "<código confirmado>"
+#     justificacion: "La tabla exige Estadística I (3010651), pero la malla de la
+#                     página 1 ubica Física en el semestre 3 y Estadística I en el 4."
+#     verificado_en: "SIA, buscador de cursos, AAAA-MM-DD"
+#
+#   - codigo: "1000007-M"          # Ecuaciones Diferenciales (optativa)
+#     campo: prerrequisitos
+#     valor: "<código confirmado>;1000003-M"
+#     justificacion: "El PDF imprime el código 1000004-M (Cálculo Diferencial)
+#                     con el nombre 'Cálculo Integral' (1000005-M)."
+#     verificado_en: "SIA, buscador de cursos, AAAA-MM-DD"
+#
+#   - codigo: "3010408"            # Fundamentos de Proyectos en Ingeniería
+#     campo: prerrequisitos_externos
+#     valor: ""
+#     justificacion: "Exige 3010414 (Introducción a la Ingeniería Administrativa),
+#                     que no es del plan de Sistemas; probablemente aplica solo a
+#                     Ingeniería Administrativa."
+#     verificado_en: "SIA, buscador de cursos, AAAA-MM-DD"
+
+correcciones: []

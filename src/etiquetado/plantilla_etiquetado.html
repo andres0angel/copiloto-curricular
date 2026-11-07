@@ -1,0 +1,515 @@
+<title>Etiquetado de vacantes 2026-2</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=IBM+Plex+Mono:wght@400;500&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<style>
+/* Layout: herramienta de anotación en dos columnas; el aviso a la izquierda se lee como documento,
+   el catálogo a la derecha se opera como panel de marcas. Barra superior fija con progreso. */
+:root {
+  --bg: #f4f6f3;
+  --surface: #ffffff;
+  --ink: #1d2419;
+  --ink-soft: #5b6555;
+  --line: #d9ded4;
+  --accent: #4f6b14;          /* verde UNAL oscurecido para contraste */
+  --accent-ink: #ffffff;
+  --accent-soft: #e6eed3;
+  --mark: #f1f6e2;
+  --warn: #8a5a00;
+  --warn-soft: #fbf0d9;
+  --ok: #2f6b3a;
+  --err: #a33a2a;
+  --font-ui: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+  --font-read: "Literata", Georgia, "Times New Roman", serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+  --radius: 6px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #12160f; --surface: #1a2016; --ink: #e5eadf; --ink-soft: #a3ad9b; --line: #2f3829;
+    --accent: #a9c957; --accent-ink: #172006; --accent-soft: #2a3519; --mark: #222b19;
+    --warn: #e7b65c; --warn-soft: #33290f; --ok: #7fc28a; --err: #ef8d7c; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #12160f; --surface: #1a2016; --ink: #e5eadf; --ink-soft: #a3ad9b; --line: #2f3829;
+  --accent: #a9c957; --accent-ink: #172006; --accent-soft: #2a3519; --mark: #222b19;
+  --warn: #e7b65c; --warn-soft: #33290f; --ok: #7fc28a; --err: #ef8d7c; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--font-ui); font-size: 15px; line-height: 1.5; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--surface); }
+button, input, textarea, select { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.barra {
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5;
+  background: var(--surface); border-bottom: 1px solid var(--line);
+  padding-block: 10px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.barra-in { max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
+.marca h1 { font-size: 16px; margin: 0; letter-spacing: .01em; }
+.marca p { margin: 0; color: var(--ink-soft); font-size: 12.5px; }
+.progreso { flex: 1 1 220px; min-width: 0; display: grid; gap: 4px; }
+.progreso-txt { font-size: 13px; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+.progreso-txt b { color: var(--ink); }
+.pista { height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; }
+.pista span { display: block; height: 100%; width: 0; background: var(--accent); transition: width .3s; }
+.nav { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.btn {
+  border: 1px solid var(--line); background: var(--surface); border-radius: var(--radius);
+  padding: 6px 12px; cursor: pointer; white-space: nowrap;
+}
+.btn:hover { border-color: var(--ink-soft); }
+.btn-primario { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 700; }
+.btn-primario:hover { filter: brightness(1.06); border-color: var(--accent); }
+.btn:disabled { opacity: .45; cursor: default; }
+select.btn { padding-right: 8px; }
+
+.aviso-db { max-width: 1280px; margin: 12px auto 0; padding: 10px 14px; border-radius: var(--radius); background: var(--warn-soft); color: var(--warn); font-size: 14px; }
+
+main {
+  max-width: 1280px; margin: 0 auto;
+  padding-block: 18px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 22px; align-items: start;
+}
+@media (max-width: 900px) { main { grid-template-columns: minmax(0, 1fr); } }
+
+.vacante { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; min-width: 0; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; font-size: 12.5px; color: var(--ink-soft); margin-bottom: 8px; }
+.meta .id { font-family: var(--font-mono); }
+.chip-meta { border: 1px solid var(--line); border-radius: 999px; padding: 1px 9px; }
+.chip-recorte { background: var(--warn-soft); color: var(--warn); border-color: transparent; }
+.estado { margin-left: auto; font-weight: 700; }
+.estado.hecho { color: var(--ok); }
+.vacante h2 { font-family: var(--font-read); font-size: 21px; font-weight: 600; line-height: 1.3; margin: 0 0 14px; text-wrap: balance; overflow-wrap: anywhere; }
+.texto { font-family: var(--font-read); font-size: 16px; line-height: 1.68; max-width: 68ch; white-space: pre-line; overflow-wrap: anywhere; }
+.texto-fin { margin-top: 14px; font-size: 13px; color: var(--ink-soft); }
+.texto-fin a { color: var(--accent); }
+
+.panel { display: grid; gap: 14px; min-width: 0; }
+@media (min-width: 901px) { .panel { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 86px); max-height: calc(100vh - 100px); overflow: auto; padding-right: 4px; } }
+.caja { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; }
+.caja-sel { box-shadow: 0 6px 12px -10px rgba(0,0,0,.35); }
+@media (min-width: 901px) { .caja-sel { position: sticky; top: 0; z-index: 2; } }
+.caja h3 { margin: 0 0 8px; font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--ink-soft); }
+.seleccion { display: flex; flex-wrap: wrap; gap: 6px; min-height: 30px; align-items: center; }
+.seleccion .vacio { color: var(--ink-soft); font-size: 14px; }
+.ninguna { display: flex; align-items: center; gap: 8px; margin-top: 10px; font-size: 14px; cursor: pointer; }
+.buscar { width: 100%; border: 1px solid var(--line); background: var(--bg); border-radius: var(--radius); padding: 8px 10px; }
+.grupo { margin-top: 12px; }
+.grupo h4 { margin: 0 0 6px; font-size: 12.5px; color: var(--ink-soft); font-weight: 700; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  border: 1px solid var(--line); background: var(--surface); border-radius: 999px;
+  padding: 4px 11px; font-size: 13.5px; cursor: pointer; text-align: left; line-height: 1.3;
+}
+.chip:hover { border-color: var(--accent); }
+.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: 700; }
+.chip.oculto { display: none; }
+.chip.activo { outline: 2px solid var(--accent); outline-offset: 2px; }
+.ayuda-buscar { margin: 6px 0 0; }
+.sin-res { margin: 10px 0 0; font-size: 13.5px; color: var(--warn); }
+.grupo .chips { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 6px; }
+.chip-concepto { display: grid; gap: 2px; align-content: start; border-radius: var(--radius); padding: 7px 10px; }
+.c-nombre { font-size: 14px; font-weight: 700; }
+.c-muestra { font-size: 12px; color: var(--ink-soft); line-height: 1.35; font-weight: 400; }
+.chip[aria-pressed="true"] .c-muestra { color: var(--accent-ink); opacity: .85; }
+dl.criterios { margin: 10px 0 0; display: grid; gap: 8px; font-size: 13.5px; }
+dl.criterios dt { font-weight: 700; }
+dl.criterios dd { margin: 0; color: var(--ink-soft); }
+.texto::selection, .texto *::selection { background: var(--accent-soft); }
+.nota { width: 100%; min-height: 64px; resize: vertical; border: 1px solid var(--line); background: var(--bg); border-radius: var(--radius); padding: 8px 10px; }
+.guardado { font-size: 13px; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+.guardado.err { color: var(--err); }
+details.guia { font-size: 14px; }
+details.guia summary { cursor: pointer; font-weight: 700; }
+details.guia ol { padding-left: 20px; margin: 10px 0 0; display: grid; gap: 6px; }
+.atajos { font-size: 12.5px; color: var(--ink-soft); }
+kbd { font-family: var(--font-mono); font-size: 11.5px; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px; padding: 0 5px; background: var(--bg); }
+.fila { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; }
+@media (prefers-reduced-motion: reduce) { .pista span { transition: none; } }
+</style>
+
+<header class="barra">
+  <div class="barra-in">
+    <div class="marca">
+      <h1>Etiquetado de vacantes · muestra de prueba</h1>
+      <p>Lote __LOTE__ · conceptos __VERSION_CONCEPTOS__ · __N_COMPETENCIAS__ conceptos</p>
+    </div>
+    <div class="progreso" aria-live="polite">
+      <div class="progreso-txt" id="progreso-txt"><b>0</b> de __N_VACANTES__ etiquetadas</div>
+      <div class="pista"><span id="pista"></span></div>
+    </div>
+    <div class="nav">
+      <button class="btn" id="btn-ant" type="button" aria-label="Vacante anterior">← Anterior</button>
+      <select class="btn" id="saltar" aria-label="Ir a la vacante"></select>
+      <button class="btn" id="btn-sig" type="button" aria-label="Vacante siguiente">Siguiente →</button>
+      <button class="btn btn-primario" id="btn-pend" type="button">Siguiente sin etiquetar</button>
+    </div>
+  </div>
+</header>
+<div class="aviso-db" id="aviso-db" hidden></div>
+
+<main>
+  <article class="vacante" id="vacante">
+    <div class="meta">
+      <span class="id" id="v-num"></span>
+      <span class="chip-meta" id="v-fuente"></span>
+      <span class="chip-meta chip-recorte" id="v-recorte" hidden>Texto recortado por la fuente</span>
+      <span class="estado" id="v-estado"></span>
+    </div>
+    <h2 id="v-titulo"></h2>
+    <div class="texto" id="v-texto"></div>
+    <p class="texto-fin" id="v-fin"></p>
+  </article>
+
+  <aside class="panel">
+    <section class="caja caja-sel">
+      <div class="fila"><h3>Marcadas en esta vacante</h3><span class="guardado" id="guardado"></span></div>
+      <div class="seleccion" id="seleccion"></div>
+      <label class="ninguna"><input type="checkbox" id="ninguna"> Ningún concepto del catálogo</label>
+    </section>
+
+    <section class="caja">
+      <h3>Conceptos</h3>
+      <input class="buscar" id="buscar" type="search" placeholder="Buscar concepto o herramienta (ej. airflow, power bi)" autocomplete="off" aria-describedby="ayuda-buscar">
+      <p class="atajos ayuda-buscar" id="ayuda-buscar"><kbd>Enter</kbd> marca la resaltada · <kbd>↓</kbd> <kbd>↑</kbd> cambia de resaltada · doble clic en una palabra del aviso la busca aquí</p>
+      <p class="sin-res" id="sin-res" hidden>Sin coincidencias. Si es una herramienta del mismo tipo que las de un concepto (PHP → Programación), marca ese concepto; si dudas, anótalo en la nota.</p>
+      <div id="catalogo"></div>
+    </section>
+
+    <section class="caja">
+      <h3>Nota (dudas sobre esta vacante)</h3>
+      <textarea class="nota" id="nota" placeholder="Ej.: no sé si 'manejo de datos' cuenta como Análisis de datos"></textarea>
+    </section>
+
+    <section class="caja">
+      <details class="guia" id="guia">
+        <summary>Guía de etiquetado</summary>
+        <ol>
+          <li><b>Marca lo que la vacante pide</b> como requisito, deseable o función del cargo. El título cuenta: "Analista de datos" marca Análisis de datos y BI; "Desarrollador full stack" marca Frontend y Backend.</li>
+          <li><b>No marques</b> lo que describe a la empresa o sus productos, los beneficios ni la formación académica.</li>
+          <li><b>Por herramienta o por actividad.</b> Marca el concepto si la vacante nombra una de sus herramientas (las ves bajo cada concepto) u otra del mismo tipo (PHP → Programación, Django → Backend, Tableau → Análisis y BI), o si describe su actividad sin nombrar herramientas ("construir pipelines de datos" → Ingeniería de datos).</li>
+          <li><b>No infieras.</b> Un framework no marca el lenguaje: "React" marca Frontend, no Programación, salvo que nombre JavaScript o TypeScript. "Databricks" marca Ingeniería de datos, no Nube. Lo que el cargo probablemente usa pero el texto no dice, no cuenta.</li>
+          <li><b>Inglés y Ofimática</b> se marcan aunque no sean del plan de estudios: si exige o valora inglés, o pide Excel u ofimática.</li>
+          <li><b>Texto recortado:</b> etiqueta solo lo que se ve.</li>
+          <li><b>Ninguno:</b> márcalo si no pide nada del catálogo, para distinguirla de una sin revisar.</li>
+          <li><b>Si dudas,</b> no marques y escribe la duda en la nota.</li>
+        </ol>
+        <details class="guia"><summary>Criterios de cada concepto</summary><dl class="criterios" id="criterios"></dl></details>
+        <p class="atajos">La página no sugiere conceptos a propósito: tus marcas deben ser independientes de cualquier detector automático.</p>
+        <p class="atajos">Etiquétalas en el orden en que aparecen: está balanceado por rol y fuente, así que las primeras 50 o 100 ya forman una muestra representativa de las 200.</p>
+      </details>
+      <p class="atajos">Atajos: <kbd>N</kbd> siguiente sin etiquetar · <kbd>←</kbd> <kbd>→</kbd> navegar · <kbd>/</kbd> buscar · <kbd>Enter</kbd> en el buscador marca · <kbd>Esc</kbd> sale del buscador</p>
+      <div class="fila"><button class="btn" id="btn-copiar" type="button">Copiar respaldo CSV</button><span class="guardado" id="copiado"></span></div>
+    </section>
+  </aside>
+</main>
+
+<script type="application/json" id="datos">__DATOS__</script>
+<script>
+(function () {
+  "use strict";
+  const DATOS = JSON.parse(document.getElementById("datos").textContent);
+  const VAC = DATOS.vacantes;
+  const CAT = DATOS.catalogo;
+  const ETQ = Object.fromEntries(CAT.map(c => [c.slug, c.etiqueta]));
+  const ORDEN = Object.fromEntries(CAT.map((c, i) => [c.slug, i]));
+  const $ = id => document.getElementById(id);
+
+  const etiquetas = {};           // vid -> {competencias, ninguna, nota}
+  const pendientes = new Map();   // vid -> timer de guardado
+  const enVuelo = new Set();      // vid con escritura en curso
+  const sucias = new Set();       // vid con cambios mientras se escribía
+  let coleccion = null;           // db.collection("etiquetas") o null
+  let idx = 0;
+
+  try { const g = localStorage.getItem("etq-idx"); if (g !== null && +g >= 0 && +g < VAC.length) idx = +g; } catch (e) {}
+
+  const sinTildes = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  const hecha = vid => { const e = etiquetas[vid]; return !!e && (e.ninguna || (e.competencias || []).length > 0); };
+  const actual = () => VAC[idx];
+  const etqDe = vid => etiquetas[vid] || (etiquetas[vid] = { competencias: [], ninguna: false, nota: "" });
+
+  // --- Catálogo (se construye una vez) -------------------------------------
+  const chips = {};
+  (function construirCatalogo() {
+    const cont = $("catalogo");
+    for (const g of DATOS.categorias) {
+      const items = CAT.filter(c => c.categoria === g.id);
+      if (!items.length) continue;
+      const sec = document.createElement("div"); sec.className = "grupo"; sec.dataset.grupo = g.id;
+      const h = document.createElement("h4"); h.textContent = g.nombre; sec.appendChild(h);
+      const fila = document.createElement("div"); fila.className = "chips";
+      for (const c of items) {
+        const b = document.createElement("button");
+        b.type = "button"; b.className = "chip chip-concepto"; b.title = c.se_marca;
+        const nombre = document.createElement("span"); nombre.className = "c-nombre"; nombre.textContent = c.etiqueta;
+        const muestra = document.createElement("span"); muestra.className = "c-muestra"; muestra.textContent = c.muestra;
+        b.append(nombre, muestra);
+        b.setAttribute("aria-pressed", "false"); b.dataset.slug = c.slug;
+        b.dataset.busca = sinTildes(c.etiqueta + " " + (c.incluye || ""));
+        b.addEventListener("click", () => alternar(c.slug));
+        fila.appendChild(b); chips[c.slug] = b;
+      }
+      sec.appendChild(fila); cont.appendChild(sec);
+    }
+    const dl = $("criterios");
+    for (const c of CAT) {
+      const dt = document.createElement("dt"); dt.textContent = c.etiqueta;
+      const dd = document.createElement("dd"); dd.textContent = c.se_marca;
+      dl.append(dt, dd);
+    }
+  })();
+
+  // --- Búsqueda: Enter marca la coincidencia resaltada ----------------------------
+  // Es una consulta que hace quien etiqueta (como un diccionario): la página no propone nada por su cuenta.
+  let coincidencias = [];         // chips visibles para la búsqueda actual
+  let activo = 0;
+  function filtrar(texto) {
+    const q = sinTildes(texto.trim());
+    const palabras = q.split(/\s+/).filter(Boolean);
+    coincidencias = [];
+    for (const sec of document.querySelectorAll("#catalogo .grupo")) {
+      let visibles = 0;
+      for (const b of sec.querySelectorAll(".chip")) {
+        const ok = palabras.every(p => b.dataset.busca.includes(p));
+        b.classList.toggle("oculto", !ok);
+        if (ok) { visibles++; if (q) coincidencias.push(b); }
+      }
+      sec.hidden = visibles === 0;
+    }
+    // Primero la mejor coincidencia: frase completa, luego palabras completas ("power bi" antes que "powercenter" + "big data").
+    const puntos = new Map(coincidencias.map(b => [b, puntaje(b.dataset.busca, q, palabras)]));
+    coincidencias.sort((x, y) => puntos.get(y) - puntos.get(x));
+    activo = 0; resaltar();
+    $("sin-res").hidden = !q || coincidencias.length > 0;
+  }
+  const escRe = t => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  function puntaje(busca, q, palabras) {
+    let p = busca.includes(q) ? 4 : 0;
+    if (palabras.every(w => new RegExp("(^|[^a-z0-9])" + escRe(w) + "($|[^a-z0-9])").test(busca))) p += 2;
+    else if (palabras.every(w => new RegExp("(^|[^a-z0-9])" + escRe(w)).test(busca))) p += 1;
+    return p;
+  }
+  function resaltar() {
+    for (const b of document.querySelectorAll("#catalogo .chip.activo")) b.classList.remove("activo");
+    const b = coincidencias[activo];
+    if (b) { b.classList.add("activo"); b.scrollIntoView({ block: "nearest", inline: "nearest" }); }
+  }
+  const buscar = $("buscar");
+  buscar.addEventListener("input", e => filtrar(e.target.value));
+  buscar.addEventListener("keydown", ev => {
+    const n = coincidencias.length;
+    if (ev.key === "Enter") {
+      ev.preventDefault();
+      const b = coincidencias[activo];
+      if (b) { alternar(b.dataset.slug); buscar.value = ""; filtrar(""); }
+    } else if (ev.key === "ArrowDown" && n) { ev.preventDefault(); activo = (activo + 1) % n; resaltar(); }
+    else if (ev.key === "ArrowUp" && n) { ev.preventDefault(); activo = (activo - 1 + n) % n; resaltar(); }
+    else if (ev.key === "Escape" && buscar.value) { buscar.value = ""; filtrar(""); }
+  });
+
+  // Doble clic (o seleccionar) una palabra del aviso la busca en el catálogo.
+  function buscarSeleccion() {
+    const sel = window.getSelection ? String(window.getSelection()) : "";
+    const s = sel.replace(/\s+/g, " ").trim().replace(/^[^\p{L}\p{N}#+.]+|[^\p{L}\p{N}#+]+$/gu, "");
+    if (!s || s.length > 40) return;
+    buscar.value = s; filtrar(s); buscar.focus({ preventScroll: true });
+  }
+  $("v-texto").addEventListener("mouseup", () => setTimeout(buscarSeleccion, 0));
+  $("v-texto").addEventListener("touchend", () => setTimeout(buscarSeleccion, 350));
+
+  // --- Render -----------------------------------------------------------------
+  function render() {
+    const v = actual();
+    const e = etiquetas[v.vid] || { competencias: [], ninguna: false, nota: "" };
+    $("v-num").textContent = `Vacante ${idx + 1} de ${VAC.length} · ${v.vid}`;
+    $("v-fuente").textContent = v.fuente === "spe" ? "Servicio Público de Empleo" : "Get on Board";
+    $("v-recorte").hidden = !v.texto_truncado;
+    $("v-titulo").textContent = v.titulo;
+    $("v-texto").textContent = v.texto;
+    const fin = $("v-fin"); fin.textContent = "";
+    if (v.url) {
+      fin.append("Aviso original: ");
+      const a = document.createElement("a"); a.href = v.url; a.target = "_blank"; a.rel = "noopener"; a.textContent = "abrir en el portal";
+      fin.appendChild(a);
+      fin.append(" (puede haber expirado; etiqueta solo con el texto de aquí).");
+    }
+    const est = $("v-estado");
+    est.textContent = hecha(v.vid) ? "Etiquetada" : "Sin etiquetar";
+    est.classList.toggle("hecho", hecha(v.vid));
+
+    const marcadas = new Set(e.competencias || []);
+    for (const [slug, b] of Object.entries(chips)) b.setAttribute("aria-pressed", marcadas.has(slug) ? "true" : "false");
+    const sel = $("seleccion"); sel.textContent = "";
+    const lista = [...marcadas].sort((a, b) => (ORDEN[a] ?? 999) - (ORDEN[b] ?? 999));
+    if (!lista.length) {
+      const s = document.createElement("span"); s.className = "vacio";
+      s.textContent = e.ninguna ? "Marcada como «ninguna del catálogo»." : "Toca los conceptos que pide la vacante.";
+      sel.appendChild(s);
+    }
+    for (const slug of lista) {
+      const b = document.createElement("button"); b.type = "button"; b.className = "chip";
+      b.setAttribute("aria-pressed", "true"); b.textContent = (ETQ[slug] || slug) + " ×";
+      b.title = "Quitar"; b.addEventListener("click", () => alternar(slug)); sel.appendChild(b);
+    }
+    $("ninguna").checked = !!e.ninguna;
+    const nota = $("nota"); if (document.activeElement !== nota) nota.value = e.nota || "";
+    $("saltar").value = String(idx);
+    $("btn-ant").disabled = idx === 0;
+    $("btn-sig").disabled = idx === VAC.length - 1;
+    renderProgreso();
+    try { localStorage.setItem("etq-idx", String(idx)); } catch (err) {}
+  }
+
+  function renderProgreso() {
+    const n = VAC.filter(v => hecha(v.vid)).length;
+    const marcas = VAC.reduce((s, v) => s + ((etiquetas[v.vid] || {}).competencias || []).length, 0);
+    const media = n ? (marcas / n).toFixed(1) : "0";
+    const meta = DATOS.meta || VAC.length;
+    const tramo = n >= meta ? `meta mínima de ${meta} cumplida ✓` : `meta mínima ${meta}`;
+    $("progreso-txt").innerHTML = `<b>${n}</b> de ${VAC.length} etiquetadas · ${tramo} · ${media} conceptos por vacante`;
+    $("pista").style.width = (100 * n / VAC.length) + "%";
+    $("btn-pend").disabled = n === VAC.length;
+    for (const opt of $("saltar").options) {
+      const v = VAC[+opt.value];
+      opt.textContent = `${+opt.value + 1}${hecha(v.vid) ? " ✓" : ""}`;
+    }
+  }
+
+  (function construirSalto() {
+    const s = $("saltar");
+    VAC.forEach((v, i) => { const o = document.createElement("option"); o.value = String(i); o.textContent = String(i + 1); s.appendChild(o); });
+    s.addEventListener("change", () => { idx = +s.value; render(); window.scrollTo({ top: 0 }); });
+  })();
+
+  // --- Edición y guardado -------------------------------------------------------
+  function alternar(slug) {
+    const v = actual(); const e = etqDe(v.vid);
+    const set = new Set(e.competencias || []);
+    set.has(slug) ? set.delete(slug) : set.add(slug);
+    e.competencias = [...set].sort((a, b) => (ORDEN[a] ?? 999) - (ORDEN[b] ?? 999));
+    if (e.competencias.length) e.ninguna = false;
+    programar(v.vid); render();
+  }
+
+  $("ninguna").addEventListener("change", ev => {
+    const v = actual(); const e = etqDe(v.vid);
+    e.ninguna = ev.target.checked;
+    if (e.ninguna) e.competencias = [];
+    programar(v.vid); render();
+  });
+  $("nota").addEventListener("input", ev => {
+    const v = actual(); etqDe(v.vid).nota = ev.target.value; programar(v.vid, 900);
+  });
+
+  function estadoGuardado(txt, error) {
+    const g = $("guardado"); g.textContent = txt; g.classList.toggle("err", !!error);
+  }
+
+  function programar(vid, espera = 400) {
+    if (!coleccion) { estadoGuardado("Sin almacenamiento: no se guarda", true); return; }
+    estadoGuardado("Guardando…");
+    clearTimeout(pendientes.get(vid));
+    pendientes.set(vid, setTimeout(() => guardar(vid), espera));
+  }
+
+  async function guardar(vid) {
+    pendientes.delete(vid);
+    if (enVuelo.has(vid)) { sucias.add(vid); return; }
+    enVuelo.add(vid);
+    const e = etiquetas[vid];
+    const cuerpo = { vid, competencias: [...(e.competencias || [])], ninguna: !!e.ninguna, nota: e.nota || "",
+                     actualizado: new Date().toISOString(), nivel: "concepto", version_conceptos: DATOS.version_conceptos, lote: DATOS.lote };
+    try {
+      await coleccion.doc(vid).set(cuerpo);
+      estadoGuardado("Guardado");
+    } catch (err) {
+      if (err && err.code === "unavailable") {
+        await new Promise(r => setTimeout(r, 800 + Math.random() * 800));
+        try { await coleccion.doc(vid).set(cuerpo); estadoGuardado("Guardado"); }
+        catch (e2) { estadoGuardado("No se pudo guardar; vuelve a intentarlo en un momento", true); }
+      } else if (err && err.code === "quota_exceeded") {
+        estadoGuardado("Almacenamiento lleno: no se pudo guardar", true);
+      } else {
+        estadoGuardado("No se pudo guardar (" + (err && err.code || "error") + ")", true);
+      }
+    } finally {
+      enVuelo.delete(vid);
+      if (sucias.delete(vid)) guardar(vid);
+    }
+  }
+
+  // --- Navegación -----------------------------------------------------------------
+  function ir(i) { idx = Math.max(0, Math.min(VAC.length - 1, i)); render(); window.scrollTo({ top: 0 }); }
+  function siguientePendiente() {
+    for (let k = 1; k <= VAC.length; k++) { const j = (idx + k) % VAC.length; if (!hecha(VAC[j].vid)) return ir(j); }
+  }
+  $("btn-ant").addEventListener("click", () => ir(idx - 1));
+  $("btn-sig").addEventListener("click", () => ir(idx + 1));
+  $("btn-pend").addEventListener("click", siguientePendiente);
+  document.addEventListener("keydown", ev => {
+    const t = ev.target;
+    if (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.tagName === "SELECT")) {
+      if (ev.key === "Escape") t.blur();
+      return;
+    }
+    if (ev.metaKey || ev.ctrlKey || ev.altKey) return;
+    if (ev.key === "ArrowRight") { ev.preventDefault(); ir(idx + 1); }
+    else if (ev.key === "ArrowLeft") { ev.preventDefault(); ir(idx - 1); }
+    else if (ev.key === "n" || ev.key === "N") { ev.preventDefault(); siguientePendiente(); }
+    else if (ev.key === "/") { ev.preventDefault(); $("buscar").focus(); }
+  });
+
+  // --- Respaldo CSV --------------------------------------------------------------
+  $("btn-copiar").addEventListener("click", () => {
+    const esc = s => '"' + String(s).replace(/"/g, '""') + '"';
+    const filas = ["vid,competencias,ninguna,nota"];
+    for (const v of VAC) {
+      const e = etiquetas[v.vid]; if (!e || !hecha(v.vid)) continue;
+      filas.push([v.vid, esc((e.competencias || []).join(";")), e.ninguna ? "si" : "no", esc(e.nota || "")].join(","));
+    }
+    const txt = filas.join("\n");
+    const msg = $("copiado");
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(() => { msg.textContent = `Copiadas ${filas.length - 1} filas`; },
+        () => { msg.textContent = "Tu navegador no permitió copiar"; });
+    } else { msg.textContent = "Tu navegador no permite copiar"; }
+  });
+
+  render();
+
+  // --- Almacenamiento compartido (db) ---------------------------------------------
+  (async function conectar() {
+    let db = null;
+    try { db = window.claude && window.claude.use ? await window.claude.use("db") : null; } catch (e) { db = null; }
+    if (!db) {
+      const a = $("aviso-db"); a.hidden = false;
+      a.textContent = "No hay almacenamiento disponible en esta vista: puedes leer las vacantes, pero las marcas no se guardarán. Ábrela desde claude.ai con tu cuenta.";
+      estadoGuardado("Sin almacenamiento", true);
+      return;
+    }
+    coleccion = db.collection("etiquetas");
+    coleccion.onSnapshot(snap => {
+      let cambio = false;
+      for (const d of snap.docs) {
+        if (pendientes.has(d.id) || enVuelo.has(d.id)) continue;   // no pisar lo que se está editando
+        const x = d.data() || {};
+        etiquetas[d.id] = { competencias: Array.isArray(x.competencias) ? x.competencias.filter(s => s in ETQ) : [],
+                            ninguna: !!x.ninguna, nota: typeof x.nota === "string" ? x.nota : "" };
+        cambio = true;
+      }
+      if (cambio) render();
+      if (!pendientes.size && !enVuelo.size) estadoGuardado(snap.metadata.fromCache ? "Cargando…" : "Guardado");
+    }, err => {
+      const a = $("aviso-db"); a.hidden = false;
+      a.textContent = "Se perdió la conexión con el almacenamiento (" + (err && err.code || "error") + "). Recarga la página; lo ya guardado se conserva.";
+    });
+  })();
+})();
+</script>

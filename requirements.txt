@@ -1,0 +1,29 @@
+# Malla curricular (fase 1)
+pdfplumber>=0.11
+requests>=2.32
+truststore>=0.9   # HTTPS con los certificados del sistema (ver src/scrapers/base.py)
+networkx>=3.3
+pyyaml>=6.0
+pytest>=8.2
+
+# Vacantes
+ftfy>=6.2
+
+# Modelo: etiquetado (solo desarrollo), embeddings, clasificador
+google-genai>=1.30      # etiquetado con Gemini (solo desarrollo)
+huggingface_hub>=0.24   # descarga única del modelo de embeddings
+onnxruntime>=1.18       # embeddings en CPU, sin PyTorch
+tokenizers>=0.19
+numpy>=1.26
+scikit-learn>=1.5
+joblib>=1.4
+
+# Recomendador e interfaz local
+ortools>=9.10           # planificador (CP-SAT)
+pandas>=2.2
+streamlit>=1.50
+altair>=5.0                 # gráficos de la interfaz (viene con streamlit)
+
+# Informe (figuras de scripts/informe_resultados.py) y notebook
+matplotlib>=3.8
+ipywidgets>=8.1

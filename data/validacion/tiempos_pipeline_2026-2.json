@@ -1,0 +1,42 @@
+{
+ "entrenar": {
+  "segundos": 301.9,
+  "fecha": "2026-11-07T20:51:09+00:00",
+  "capturar": null
+ },
+ "evaluar": {
+  "segundos": 4.0,
+  "fecha": "2026-11-07T20:51:13+00:00",
+  "capturar": null
+ },
+ "mercado": {
+  "segundos": 135.7,
+  "fecha": "2026-11-07T20:53:29+00:00",
+  "capturar": null
+ },
+ "vinculo": {
+  "segundos": 1.4,
+  "fecha": "2026-11-07T20:53:30+00:00",
+  "capturar": null
+ },
+ "base": {
+  "segundos": 0.6,
+  "fecha": "2026-11-07T20:53:31+00:00",
+  "capturar": null
+ },
+ "malla": {
+  "segundos": 0.1,
+  "fecha": "2026-11-07T10:08:49+00:00",
+  "capturar": null
+ },
+ "oferta": {
+  "segundos": 0.0,
+  "fecha": "2026-11-07T10:08:49+00:00",
+  "capturar": false
+ },
+ "plan_vigente": {
+  "segundos": 0.0,
+  "fecha": "2026-11-07T10:08:49+00:00",
+  "capturar": null
+ }
+}

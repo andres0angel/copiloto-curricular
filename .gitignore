@@ -1,0 +1,20 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Los crudos no se versionan, con una excepción: el PDF de la malla es pequeño,
+# cambia cada varios años y es la referencia de las pruebas de regresión.
+data/raw/*
+!data/raw/malla/
+# La captura del SIA (catálogo y oferta del plan) es pequeña y sirve de referencia.
+!data/raw/sia/
+
+# Modelos descargados o entrenados y cachés de embeddings: se regeneran.
+data/models/
+data/cache/
+docs/informe/informe_final.tex
+data/copiloto.db
+
+# Paquete para subir a Colab sin GitHub (se regenera con scripts/empaquetar_colab.py)
+dist/

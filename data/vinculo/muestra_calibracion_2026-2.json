@@ -1,0 +1,438 @@
+{
+ "embeddings": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2@model_quint8_avx2.onnx+z-por-concepto",
+ "fecha": "2026-11-07T08:28:18+00:00",
+ "pares": [
+  {
+   "id": "p00",
+   "asignatura": "3007741",
+   "nombre": "Estructura de Datos",
+   "descripcion": "OBJETIVOS: - Presentarle al estudiante los conceptos y técnicas asociadas a la definición de agregados de datos y algoritmos para su manipulación, en contexto de los lenguajes procedí mentales. - Agregados como concepto relativo a la óptica del observador - Operaciones sobre los agregados: constructores y Destructores, Cursor y Navegación, Actualización y Consulta. - Interfaz e implementación: El agregado como un tipo abstracto sobre el que poseen solo las operaciones. - Eficiencia de los algoritmos: Orden y tipicación de los algoritmos (voraces, divide y vencerás, precondicionamiento, probalísticos). - Estructura de datos iteradas y su efecto en las operaciones: listas ordenadas, arboles, arboles de búsqueda, arboles +, estructuras Hash. En el curso se presentan tanto los elementos conceptuales como ejemplos y algoritmos específicos. Los tópicos se presentan con independencia del lenguaje de programación, haciendo énfasis en los aspectos conceptuales y en los aspectos estructurales del diseño. Para los proyectos de programación el estudiante deberá usar el lenguaje C (o C++). Metodología y Evaluación: Se combinarán conferencias magistrales para la presentación de los conceptos y ejemplos básicos, con una serie de talleres dirigidos, orientados a facilitarle al estudiante la elaboración de los proyectos de programación involucrados en el curso. Se propondrá una serie de proyectos de programación orientados a reforzar los conceptos presentados, que deben ser elaborados de forma individual por los estudiantes y discutidos en clases especiales para tal fin. Evaluación: Trabajos: 15% Exámenes: 75% Exámenes cortos: 10%",
+   "concepto": "ml_ia",
+   "etiqueta": "Machine learning e IA",
+   "criterio": "Aprendizaje automático e inteligencia artificial: modelos supervisados y no supervisados, redes neuronales y aprendizaje profundo, procesamiento de lenguaje natural, visión por computador y puesta en producción de modelos (MLOps).",
+   "score": 1.3383
+  },
+  {
+   "id": "p01",
+   "asignatura": "3007854",
+   "nombre": "Técnicas de Aprendizaje Estadístico",
+   "descripcion": "",
+   "concepto": "programacion",
+   "etiqueta": "Programación y algoritmos",
+   "criterio": "Programación en lenguajes de propósito general, programación orientada a objetos, estructuras de datos y diseño y análisis de algoritmos.",
+   "score": 0.6129
+  },
+  {
+   "id": "p02",
+   "asignatura": "3011173",
+   "nombre": "Diseño de Experiencia de Usuario",
+   "descripcion": "El objetivo del curso es conocer y aplicar el proceso de diseño de productos de software centrado en el usuario: definir, empatizar, idear (plantear soluciones), prototipar y evaluar de manera iterativa haciendo énfasis en la importancia del atributo de calidad accesibilidad. Se realiza un recorrido por las diferentes fases del proceso de diseño centrado en el usuario presentando técnicas para abordar cada una de ellas. Al finalizar el estudiante estará en capacidad de diseñar productos de software centrados en los usuarios potenciales teniendo en cuenta buenas prácticas de accesibilidad.",
+   "concepto": "programacion",
+   "etiqueta": "Programación y algoritmos",
+   "criterio": "Programación en lenguajes de propósito general, programación orientada a objetos, estructuras de datos y diseño y análisis de algoritmos.",
+   "score": 1.6462
+  },
+  {
+   "id": "p03",
+   "asignatura": "3009150",
+   "nombre": "Redes Neuronales Artificiales y Algoritmos Bioinspirados",
+   "descripcion": "Presentar el paradigma de los sistemas conexionistas y los conceptos básicos necesarios para realizar aplicaciones exitosas de esta herramienta a problemas reales. El estudiante adquirirá el conocimiento suficiente para: lograr un entendimiento adecuado del paradigma, de tal forma que alcance una visión global que enmarque los tópicos objeto del curso y los conocimientos ya adquiridos en otras materias; identificar los aspectos fundamentales que deben considerarse para solucionar exitosamente un problema usando esta herramienta que le brinda la Inteligencia Artificial; lograr un entendimiento adecuado del proceso de desarrollo de soluciones computarizadas usando las herramientas presentadas; realizar una evaluación e integración efectivas de las consideraciones cuantitativas y cualitativas de las distintas herramientas. El estudiante dispondrá de las destrezas, habilidades y la experiencia suficiente para: analizar problemas relativamente complejos y determinar si es posible usar las herramientas presentadas como técnicas de solución; identificar los aspectos claves para realizar una solución exitosa; determinar los requerimientos de información para la solución de los problemas; usar adecuadamente las distintas metodologías presentadas; desarrollar prototipos de sistemas para la solución de problemas.",
+   "concepto": "ml_ia",
+   "etiqueta": "Machine learning e IA",
+   "criterio": "Aprendizaje automático e inteligencia artificial: modelos supervisados y no supervisados, redes neuronales y aprendizaje profundo, procesamiento de lenguaje natural, visión por computador y puesta en producción de modelos (MLOps).",
+   "score": 1.1771
+  },
+  {
+   "id": "p04",
+   "asignatura": "3007852",
+   "nombre": "Ingeniería de Requisitos",
+   "descripcion": "OBJETIVOS: OBJETIVO GENERAL: Practicar los conocimientos adquiridos en las asignaturas previas en la elaboración de las fases de definición y análisis de un Sistema Informático que solucione los problemas particulares de una organización. OBJETIVOS ESPECÍFICOS: - Identificar el dominio de un problema particular, reconociendo sus problemas y el entorno de la organización. - Conceptualizar una solución informática que tome en consideración los problemas de la organización. - Especificar la solución empleando para ello métodos formales y semiformales. METODOLOGÍA Y EVALUACIÓN: - Clases Magistrales. - Elaboración de un Trabajo Práctico por entregas. - Foros de Discusión.",
+   "concepto": "requisitos",
+   "etiqueta": "Ingeniería de requisitos",
+   "criterio": "Levantamiento, análisis, especificación y validación de requisitos de software; análisis funcional, historias de usuario y casos de uso.",
+   "score": 1.3653
+  },
+  {
+   "id": "p05",
+   "asignatura": "3010415",
+   "nombre": "Introducción al Análisis de Decisiones",
+   "descripcion": "Objetivo: Brindar a los estudiantes elementos y herramientas de la teoría moderna de análisis de decisiones, así como diferentes herramientas de software, para enfrentar los procesos de toma de decisión al interior de la organización. Objetivos Específicos - Enseñar las diferencias existentes entre Modelación de Decisiones, Modelación de Incertidumbres y Modelación de Preferencias. - Presentar y discutir los posibles criterios a tener en cuenta en los procesos de toma de decisiones. - Presentar y discutir algunos métodos de análisis multiobjetivo y sus aplicaciones en procesos de toma de decisiones. - Aprender a manejar algunos sistemas soporte a la decisión. Metodología: Exposiciones magistrales presentadas por medio de Video Beam, y copias de las clases y difusión de información vía Internet. Realización de por lo menos, cuatro parciales y dos trabajos",
+   "concepto": "requisitos",
+   "etiqueta": "Ingeniería de requisitos",
+   "criterio": "Levantamiento, análisis, especificación y validación de requisitos de software; análisis funcional, historias de usuario y casos de uso.",
+   "score": 1.0977
+  },
+  {
+   "id": "p06",
+   "asignatura": "3011173",
+   "nombre": "Diseño de Experiencia de Usuario",
+   "descripcion": "El objetivo del curso es conocer y aplicar el proceso de diseño de productos de software centrado en el usuario: definir, empatizar, idear (plantear soluciones), prototipar y evaluar de manera iterativa haciendo énfasis en la importancia del atributo de calidad accesibilidad. Se realiza un recorrido por las diferentes fases del proceso de diseño centrado en el usuario presentando técnicas para abordar cada una de ellas. Al finalizar el estudiante estará en capacidad de diseñar productos de software centrados en los usuarios potenciales teniendo en cuenta buenas prácticas de accesibilidad.",
+   "concepto": "ingenieria_datos",
+   "etiqueta": "Ingeniería de datos",
+   "criterio": "Construcción de flujos y plataformas de datos: ETL y ELT, pipelines, orquestación, procesamiento distribuido de grandes volúmenes, bodegas y lagos de datos, gobierno y calidad del dato.",
+   "score": 0.6305
+  },
+  {
+   "id": "p07",
+   "asignatura": "3007848",
+   "nombre": "Bases de Datos II",
+   "descripcion": "El objetivo general de la asignatura es ampliar los conocimientos en Bases de Datos para un mejor aprovechamiento de esta tecnología, adquiriendo destrezas y habilidades para la creación de sistemas de bases de datos de alta calidad y para la administración de una base de datos, recurso vital para cualquier organización actual. El alumno después de cursar la asignatura estará en capacidad de: - Crear procedimientos o funciones almacenadas, disparadores y otros objetos en un Sistema Gestor de Bases de Datos específico. - Diferenciar los conceptos de la orientación por objetos del Modelo Objeto-Relacional y establecer comparaciones frente al modelo relacional. - Distinguir cada una de las responsabilidades de un administrador de una base de datos y cómo llevarlas a cabo. - Diseñar y construir sistemas de bases de datos en la Web.",
+   "concepto": "backend",
+   "etiqueta": "Desarrollo backend y APIs",
+   "criterio": "Lógica del lado del servidor, servicios web y APIs REST o SOAP, frameworks de servidor e integración entre sistemas.",
+   "score": 1.6411
+  },
+  {
+   "id": "p08",
+   "asignatura": "3010757",
+   "nombre": "Ciencias de la Computación y Aplicaciones Móviles",
+   "descripcion": "",
+   "concepto": "ingenieria_datos",
+   "etiqueta": "Ingeniería de datos",
+   "criterio": "Construcción de flujos y plataformas de datos: ETL y ELT, pipelines, orquestación, procesamiento distribuido de grandes volúmenes, bodegas y lagos de datos, gobierno y calidad del dato.",
+   "score": 1.3575
+  },
+  {
+   "id": "p09",
+   "asignatura": "3011167",
+   "nombre": "Ciberseguridad",
+   "descripcion": "La ciberseguridad se refiere a un conjunto de prácticas, tecnologías y medidas diseñadas para proteger los sistemas informáticos, las redes, los dispositivos y los datos de ataques, daños o accesos no autorizados. El objetivo principal de la ciberseguridad es garantizar la confidencialidad, integridad y disponibilidad de la información y los recursos digitales en un entorno cada vez más interconectado y propenso a amenazas. Esta asignatura incluye tanto teoría como práctica, con ejercicios de laboratorio, simulaciones y proyectos prácticos para que los estudiantes puedan aplicar los conocimientos adquiridos.",
+   "concepto": "seguridad",
+   "etiqueta": "Seguridad informática",
+   "criterio": "Protección de sistemas y datos: ciberseguridad, seguridad de la información, autenticación y control de acceso, desarrollo seguro y gestión de vulnerabilidades.",
+   "score": 3.3486
+  },
+  {
+   "id": "p10",
+   "asignatura": "3007595",
+   "nombre": "Redes Teleinformáticas I",
+   "descripcion": "Este curso introduce la arquitectura, funciones, componentes y modelos de Internet y otras redes de computadores. Utiliza los modelos por capas OSI y TCP para examinar la naturaleza y roles de protocolos y servicios en las capas de aplicación, red, enlace de datos y física. Los principios y estructura del direccionamiento IP y las bases de conceptos, medios y operaciones de Ethernet son dados como base del curso. Los laboratorios utilizan un modelo Internet para analizar datos reales sin afectar el desempeño de la red. Actividades en el software Packet Tracer ayudan a analizar la operación de la red y de diferentes protocolos, además de construir pequeños ambientes simulados de redes. Al final del curso, los estudiantes construyen simples topologías LAN aplicando los conceptos básicos de cableado, realizando configuraciones básicas en dispositivos como switches y routers, así como la implementación de esquemas de direccionamiento. Modificación del porcentaje máximo de inasistencia a partir del periodo académico 2026-2S \"pasa de 20 a 25\". (Aprobado por el Consejo de la Facultad de Minas el 25 de mayo de 2026, Acta 14: oficio M-3-FM.1.004-2026-003111 del 26 de mayo de 2026).",
+   "concepto": "seguridad",
+   "etiqueta": "Seguridad informática",
+   "criterio": "Protección de sistemas y datos: ciberseguridad, seguridad de la información, autenticación y control de acceso, desarrollo seguro y gestión de vulnerabilidades.",
+   "score": 1.0191
+  },
+  {
+   "id": "p11",
+   "asignatura": "3009137",
+   "nombre": "Estadística III",
+   "descripcion": "El objetivo general es proporcionar los elementos básicos de la teoría de series de tiempo univariadas, lineales y no lineales, e introducir el manejo de software para implementarla, con énfasis en el cálculo de pronósticos y aplicaciones. Programa Resumido: - Introducción al lenguaje R.- Filtros y descomposición por LOESS - Modelos de regresión para la tendencia - Modelado de la estacionalidad -Caracterización y modelación de ciclos: Modelos MA, AR, ARMA. Resumen: modelo de pronóstico con componentes de tendencia, estacionalidad y ciclos. - Tendencia estocástica: Modelos ARIMA. - Modelos SARIMA. Evaluación: trabajos y/o exámenes escritos.",
+   "concepto": "estadistica",
+   "etiqueta": "Estadística",
+   "criterio": "Estadística descriptiva e inferencial, probabilidad, muestreo, regresión y diseño de experimentos.",
+   "score": 2.0937
+  },
+  {
+   "id": "p12",
+   "asignatura": "3007851",
+   "nombre": "Gestión de Proyectos de Software",
+   "descripcion": "OBJETIVOS Objetivo General: Reconocer los elementos fundamentales que posibilitan la adecuada gestión de proyectos de Software, incluyendo la estimación, planeación, seguimiento y control del riesgo. Objetivos Específicos: - Desarrollar habilidades para realizar la estimación de las tareas en el desarrollo de una aplicación de software. - Comprender los elementos que subyacen a la planeación temporal y de recursos de los proyectos. - Incorporar estrategias para realizar el seguimiento de las tareas sobre una planeación dada, considerando los factores de riesgo que pueden afectar el adecuado desarrollo de la aplicación. METODOLOGÍA Y EVALUACIÓN Clases Magistrales. Elaboración de un Trabajo Práctico por entregas. Evaluaciones. Foros de Discusión. Estudio de Casos.",
+   "concepto": "requisitos",
+   "etiqueta": "Ingeniería de requisitos",
+   "criterio": "Levantamiento, análisis, especificación y validación de requisitos de software; análisis funcional, historias de usuario y casos de uso.",
+   "score": 2.0386
+  },
+  {
+   "id": "p13",
+   "asignatura": "3011171",
+   "nombre": "Desarrollo Móvil",
+   "descripcion": "",
+   "concepto": "ux_ui",
+   "etiqueta": "Diseño UX/UI",
+   "criterio": "Diseño de experiencia e interfaz de usuario: investigación con usuarios, usabilidad, arquitectura de información, prototipado y diseño visual de interfaces.",
+   "score": 1.5927
+  },
+  {
+   "id": "p14",
+   "asignatura": "3007847",
+   "nombre": "Bases de Datos I",
+   "descripcion": "Objetivo general: Presentar los conceptos básicos referentes a la teoría de bases de datos, formas de modelarlas, manipularlas y permitir la interacción con ellas mediante un sistema de gestión de bases de datos (SGBD). Objetivos específicos: - Modelar una base de datos tanto conceptual como lógicamente. - Hacer uso de un lenguaje de base de datos para la implementación y manipulación de bases de datos relacionales. - Construir interfaces de usuario para la interacción con un SGBD. Metodología: - Clases magistrales. - Clases prácticas en la sala de cómputo. - Asesorías extra clase. - Desarrollo de ejercicios en clase por parte de los estudiantes y el profesor. - Asignación de trabajos en grupo. Evaluación: - Exámenes. - Trabajos en entregas parciales.",
+   "concepto": "gestion_agil",
+   "etiqueta": "Gestión de proyectos y métodos ágiles",
+   "criterio": "Planeación, ejecución y seguimiento de proyectos de software, y marcos de trabajo ágiles como Scrum y Kanban.",
+   "score": 0.8113
+  },
+  {
+   "id": "p15",
+   "asignatura": "3007854",
+   "nombre": "Técnicas de Aprendizaje Estadístico",
+   "descripcion": "",
+   "concepto": "gestion_agil",
+   "etiqueta": "Gestión de proyectos y métodos ágiles",
+   "criterio": "Planeación, ejecución y seguimiento de proyectos de software, y marcos de trabajo ágiles como Scrum y Kanban.",
+   "score": 1.0943
+  },
+  {
+   "id": "p16",
+   "asignatura": "3009936",
+   "nombre": "Seguridad Web",
+   "descripcion": "",
+   "concepto": "nube",
+   "etiqueta": "Computación en la nube",
+   "criterio": "Uso y diseño de servicios en la nube: cómputo, almacenamiento y servicios gestionados en proveedores públicos.",
+   "score": 1.6259
+  },
+  {
+   "id": "p17",
+   "asignatura": "3009936",
+   "nombre": "Seguridad Web",
+   "descripcion": "",
+   "concepto": "seguridad",
+   "etiqueta": "Seguridad informática",
+   "criterio": "Protección de sistemas y datos: ciberseguridad, seguridad de la información, autenticación y control de acceso, desarrollo seguro y gestión de vulnerabilidades.",
+   "score": 2.7721
+  },
+  {
+   "id": "p18",
+   "asignatura": "3007848",
+   "nombre": "Bases de Datos II",
+   "descripcion": "El objetivo general de la asignatura es ampliar los conocimientos en Bases de Datos para un mejor aprovechamiento de esta tecnología, adquiriendo destrezas y habilidades para la creación de sistemas de bases de datos de alta calidad y para la administración de una base de datos, recurso vital para cualquier organización actual. El alumno después de cursar la asignatura estará en capacidad de: - Crear procedimientos o funciones almacenadas, disparadores y otros objetos en un Sistema Gestor de Bases de Datos específico. - Diferenciar los conceptos de la orientación por objetos del Modelo Objeto-Relacional y establecer comparaciones frente al modelo relacional. - Distinguir cada una de las responsabilidades de un administrador de una base de datos y cómo llevarlas a cabo. - Diseñar y construir sistemas de bases de datos en la Web.",
+   "concepto": "infraestructura",
+   "etiqueta": "Infraestructura, sistemas operativos y soporte",
+   "criterio": "Administración de servidores, sistemas operativos y virtualización, y soporte técnico a usuarios y mesa de ayuda.",
+   "score": 1.2382
+  },
+  {
+   "id": "p19",
+   "asignatura": "3007862",
+   "nombre": "Visión Artificial",
+   "descripcion": "El objetivo general de la asignatura es introducir al alumno en los aspectos fundamentales de la Visión Artificial y su problemática, así como proporcionar métodos y soluciones en dicho campo, haciendo énfasis en los aspectos prácticos de esta materia. El alumno después de cursar la asignatura debe: - Conocer las etapas de un sistema de visión artificial (SVA). - Entender la problemática y estudiar las técnicas fundamentales de las diferentes etapas (preprocesamiento, segmentación, extracción de características y reconocimiento), seguidas del análisis automático de imágenes digitales. - Ser capaz de aplicar las técnicas estudiadas para resolver problemas reales de interés práctico en visión artificial.",
+   "concepto": "estadistica",
+   "etiqueta": "Estadística",
+   "criterio": "Estadística descriptiva e inferencial, probabilidad, muestreo, regresión y diseño de experimentos.",
+   "score": 0.7905
+  },
+  {
+   "id": "p20",
+   "asignatura": "3011173",
+   "nombre": "Diseño de Experiencia de Usuario",
+   "descripcion": "El objetivo del curso es conocer y aplicar el proceso de diseño de productos de software centrado en el usuario: definir, empatizar, idear (plantear soluciones), prototipar y evaluar de manera iterativa haciendo énfasis en la importancia del atributo de calidad accesibilidad. Se realiza un recorrido por las diferentes fases del proceso de diseño centrado en el usuario presentando técnicas para abordar cada una de ellas. Al finalizar el estudiante estará en capacidad de diseñar productos de software centrados en los usuarios potenciales teniendo en cuenta buenas prácticas de accesibilidad.",
+   "concepto": "arquitectura",
+   "etiqueta": "Arquitectura y diseño de software",
+   "criterio": "Diseño de la estructura de sistemas de software: patrones de diseño, principios SOLID y código limpio, arquitecturas por capas, microservicios, arquitecturas orientadas a eventos y mensajería.",
+   "score": 0.2456,
+   "tanda": 2
+  },
+  {
+   "id": "p21",
+   "asignatura": "3007311",
+   "nombre": "Dinámica de Sistemas",
+   "descripcion": "Objetivo: Capacitar al estudiante en el análisis de la estructura y el comportamiento de sistemas mediante el uso de herramientas blandas de la investigación de operaciones, específicamente de la dinámica de sistemas. Objetivos Específicos: Objetivos Específicos: - Desarrollar en el estudiante la capacidad de reconocer los fenómenos de retroalimentación en los procesos de decisión -acción -sistema. - Permitir al estudiante el uso de herramientas para el modelaje de sistemas complejos, altamente caóticos y no-lineales. - Capacitar al estudiante en el uso d software específico para el estudio de problemas de la dinámica de sistemas. Metodología: - Exposiciones magistrales, lecturas y tareas en grupo. Análisis de casos.",
+   "concepto": "ml_ia",
+   "etiqueta": "Machine learning e IA",
+   "criterio": "Aprendizaje automático e inteligencia artificial: modelos supervisados y no supervisados, redes neuronales y aprendizaje profundo, procesamiento de lenguaje natural, visión por computador y puesta en producción de modelos (MLOps).",
+   "score": 0.0666,
+   "tanda": 2
+  },
+  {
+   "id": "p22",
+   "asignatura": "3011173",
+   "nombre": "Diseño de Experiencia de Usuario",
+   "descripcion": "El objetivo del curso es conocer y aplicar el proceso de diseño de productos de software centrado en el usuario: definir, empatizar, idear (plantear soluciones), prototipar y evaluar de manera iterativa haciendo énfasis en la importancia del atributo de calidad accesibilidad. Se realiza un recorrido por las diferentes fases del proceso de diseño centrado en el usuario presentando técnicas para abordar cada una de ellas. Al finalizar el estudiante estará en capacidad de diseñar productos de software centrados en los usuarios potenciales teniendo en cuenta buenas prácticas de accesibilidad.",
+   "concepto": "ux_ui",
+   "etiqueta": "Diseño UX/UI",
+   "criterio": "Diseño de experiencia e interfaz de usuario: investigación con usuarios, usabilidad, arquitectura de información, prototipado y diseño visual de interfaces.",
+   "score": 0.2548,
+   "tanda": 2
+  },
+  {
+   "id": "p23",
+   "asignatura": "3010476",
+   "nombre": "Introducción a la Inteligencia Artificial",
+   "descripcion": "El objetivo de la asignatura es ofrecer una introducción a la Inteligencia Artificial: sus fundamentos, áreas de aplicación y problemas que intenta resolver, así como desarrollar un conjunto de las técnicas más usadas en este campo. En particular se estudiarán diferentes sistemas desarrollados en IA, así como modelos representación del conocimiento.",
+   "concepto": "ml_ia",
+   "etiqueta": "Machine learning e IA",
+   "criterio": "Aprendizaje automático e inteligencia artificial: modelos supervisados y no supervisados, redes neuronales y aprendizaje profundo, procesamiento de lenguaje natural, visión por computador y puesta en producción de modelos (MLOps).",
+   "score": 0.2458,
+   "tanda": 2
+  },
+  {
+   "id": "p24",
+   "asignatura": "3010836",
+   "nombre": "Cátedra de Sistemas: una Visión Histórico-Cultural de la Computación",
+   "descripcion": "",
+   "concepto": "arquitectura",
+   "etiqueta": "Arquitectura y diseño de software",
+   "criterio": "Diseño de la estructura de sistemas de software: patrones de diseño, principios SOLID y código limpio, arquitecturas por capas, microservicios, arquitecturas orientadas a eventos y mensajería.",
+   "score": 0.1918,
+   "tanda": 2
+  },
+  {
+   "id": "p25",
+   "asignatura": "3011172",
+   "nombre": "Desarrollo Web II",
+   "descripcion": "",
+   "concepto": "nube",
+   "etiqueta": "Computación en la nube",
+   "criterio": "Uso y diseño de servicios en la nube: cómputo, almacenamiento y servicios gestionados en proveedores públicos.",
+   "score": 0.1505,
+   "tanda": 2
+  },
+  {
+   "id": "p26",
+   "asignatura": "3007847",
+   "nombre": "Bases de Datos I",
+   "descripcion": "Objetivo general: Presentar los conceptos básicos referentes a la teoría de bases de datos, formas de modelarlas, manipularlas y permitir la interacción con ellas mediante un sistema de gestión de bases de datos (SGBD). Objetivos específicos: - Modelar una base de datos tanto conceptual como lógicamente. - Hacer uso de un lenguaje de base de datos para la implementación y manipulación de bases de datos relacionales. - Construir interfaces de usuario para la interacción con un SGBD. Metodología: - Clases magistrales. - Clases prácticas en la sala de cómputo. - Asesorías extra clase. - Desarrollo de ejercicios en clase por parte de los estudiantes y el profesor. - Asignación de trabajos en grupo. Evaluación: - Exámenes. - Trabajos en entregas parciales.",
+   "concepto": "erp",
+   "etiqueta": "Sistemas empresariales (ERP)",
+   "criterio": "Sistemas de planificación de recursos empresariales: implementación, parametrización, desarrollo y soporte.",
+   "score": 0.0606,
+   "tanda": 2
+  },
+  {
+   "id": "p27",
+   "asignatura": "3010762",
+   "nombre": "Fundamentos de arquitectura de software",
+   "descripcion": "El curso de Fundamentos de Arquitectura de Software se enfoca en el estudio de las principales estructuras de alto nivel de un sistema, los métodos fundamentales para crearlas y la documentación de las mismas. Estas estructuras son necesarias para obtener requisitos, analizar, diseñar e implementar el sistema de software. Cada estructura debe comprender elementos de software, relaciones entre estos y sus propiedades. Objetivo General: Presentar los aspectos fundamentales de los métodos y propuestas arquitectónicas en el proceso de desarrollo de software. Específico 1: Conocer, evaluar y aplicar las técnicas, métodos, patrones y marcos de trabajo (frameworks) que ayudan en el desarrollo de software. Específico 2: Presentar los aspectos prácticos y relevantes en el diseño de arquitectura para la implementación de software. Para motivar una formación significativa, en el curso se considera la enseñanza mediante ejemplos, casos de estudio, juegos, talleres, tareas, trabajo en equipo, videos, compartir de experiencias y reflexiónes, escenarios conceptualización y discusiónes mediante foros y clases magistrales. Además, evaluaciones parciales.",
+   "concepto": "programacion",
+   "etiqueta": "Programación y algoritmos",
+   "criterio": "Programación en lenguajes de propósito general, programación orientada a objetos, estructuras de datos y diseño y análisis de algoritmos.",
+   "score": 0.1859,
+   "tanda": 2
+  },
+  {
+   "id": "p28",
+   "asignatura": "3011021",
+   "nombre": "Programación para Ingeniería",
+   "descripcion": "",
+   "concepto": "gestion_agil",
+   "etiqueta": "Gestión de proyectos y métodos ágiles",
+   "criterio": "Planeación, ejecución y seguimiento de proyectos de software, y marcos de trabajo ágiles como Scrum y Kanban.",
+   "score": 0.183,
+   "tanda": 2
+  },
+  {
+   "id": "p29",
+   "asignatura": "3007847",
+   "nombre": "Bases de Datos I",
+   "descripcion": "Objetivo general: Presentar los conceptos básicos referentes a la teoría de bases de datos, formas de modelarlas, manipularlas y permitir la interacción con ellas mediante un sistema de gestión de bases de datos (SGBD). Objetivos específicos: - Modelar una base de datos tanto conceptual como lógicamente. - Hacer uso de un lenguaje de base de datos para la implementación y manipulación de bases de datos relacionales. - Construir interfaces de usuario para la interacción con un SGBD. Metodología: - Clases magistrales. - Clases prácticas en la sala de cómputo. - Asesorías extra clase. - Desarrollo de ejercicios en clase por parte de los estudiantes y el profesor. - Asignación de trabajos en grupo. Evaluación: - Exámenes. - Trabajos en entregas parciales.",
+   "concepto": "backend",
+   "etiqueta": "Desarrollo backend y APIs",
+   "criterio": "Lógica del lado del servidor, servicios web y APIs REST o SOAP, frameworks de servidor e integración entre sistemas.",
+   "score": 0.1205,
+   "tanda": 2
+  },
+  {
+   "id": "p30",
+   "asignatura": "3010836",
+   "nombre": "Cátedra de Sistemas: una Visión Histórico-Cultural de la Computación",
+   "descripcion": "",
+   "concepto": "frontend",
+   "etiqueta": "Desarrollo web frontend",
+   "criterio": "Construcción de interfaces web en el navegador: HTML, CSS, programación del lado del cliente, frameworks de componentes, diseño responsive y consumo de servicios desde el cliente.",
+   "score": 0.1052,
+   "tanda": 2
+  },
+  {
+   "id": "p31",
+   "asignatura": "3010836",
+   "nombre": "Cátedra de Sistemas: una Visión Histórico-Cultural de la Computación",
+   "descripcion": "",
+   "concepto": "nube",
+   "etiqueta": "Computación en la nube",
+   "criterio": "Uso y diseño de servicios en la nube: cómputo, almacenamiento y servicios gestionados en proveedores públicos.",
+   "score": 0.1825,
+   "tanda": 2
+  },
+  {
+   "id": "p32",
+   "asignatura": "3011418",
+   "nombre": "Testing de software",
+   "descripcion": "Este curso introduce los principios, técnicas y herramientas modernas del testing de software, cubriendo pruebas manuales, automatizadas y prácticas de aseguramiento de calidad dentro del ciclo de vida del software. Los estudiantes aprenderán a: Diseñar estrategias de prueba. Construir casos de prueba y suites de pruebas automatizadas. Integrar testing en pipelines de CI/CD. Aplicar pruebas en arquitecturas modernas (API, microservicios, aplicaciones web). Utilizar Inteligencia Artificial para apoyar el testing. El curso combina fundamentos teóricos con práctica intensiva basada en proyectos reales.",
+   "concepto": "calidad",
+   "etiqueta": "Calidad y pruebas de software",
+   "criterio": "Aseguramiento de la calidad del software: pruebas unitarias, de integración y funcionales, automatización de pruebas, desarrollo guiado por pruebas y gestión de defectos.",
+   "score": 0.2634,
+   "tanda": 2
+  },
+  {
+   "id": "p33",
+   "asignatura": "3011172",
+   "nombre": "Desarrollo Web II",
+   "descripcion": "",
+   "concepto": "arquitectura",
+   "etiqueta": "Arquitectura y diseño de software",
+   "criterio": "Diseño de la estructura de sistemas de software: patrones de diseño, principios SOLID y código limpio, arquitecturas por capas, microservicios, arquitecturas orientadas a eventos y mensajería.",
+   "score": 0.0893,
+   "tanda": 2
+  },
+  {
+   "id": "p34",
+   "asignatura": "3010435",
+   "nombre": "Fundamentos de Programación",
+   "descripcion": "DESCRIPCION El objetivo de este curso es introducir al estudiante en las técnicas básicas de programación. Busca desarrollar en el estudiante la capacidad el analisis de problemas y su solución empleando algoritmos. Para lograr este objetivo el alumno debe adquirir una serie de conocimientos, capacidades y aptitudes que le permitan enfrentar diversas situciones en relacionadas conb su carrera. OBJETIVO GENERAL Desarrollar en el estudiante la capacidad de analisis necesario para abordar problemas cuya solución pueda ser alcanzada empleando algoritmos. OBJETIVOS ESPECIFICOS 1. Comprender los fundamentos de la programación. 2. Entender los mecanismos de la programación estructurada. 3. Entender el flujo de ejecución de un programa de computador. 4. Analizar problemas y desarrollar su solución mediante algoritmos.",
+   "concepto": "ml_ia",
+   "etiqueta": "Machine learning e IA",
+   "criterio": "Aprendizaje automático e inteligencia artificial: modelos supervisados y no supervisados, redes neuronales y aprendizaje profundo, procesamiento de lenguaje natural, visión por computador y puesta en producción de modelos (MLOps).",
+   "score": 0.1177,
+   "tanda": 2
+  },
+  {
+   "id": "p35",
+   "asignatura": "3010440",
+   "nombre": "Calidad de Software",
+   "descripcion": "Hoy en dia la calidad se ha convertido en un aspecto importante en el contexto del desarrollo de software. La competitividad del mercado y los nuevos avances tecnológicos requieren de mayor innovación y calidad en los productos. Cada vez se incrementa el número de procesadores, se agregan nuevas funcionalidades, se requiere de nuevas características de conectividad, de seguridad, de interoperabilidad entre muchas otras. El riesgo de fallos en los sistemas aumenta conforme la creciente complejidad tecnológica y contenido software]. Evidencia de ello es el incremento de reportes de incidentes con software. En esta asignatura se presentan los conceptos básicos en sistemas de gestion de calidad, proceso software, modelos de calidad y métricas, de tal forma que pueda ser llevado a contextos industriales. OBJETIVO GENERAL Promover la cultura de la calidad en las diferentes fases del ciclo de vida del software, como una manera de garantizar la entrega de buenas aplicaciones. OBJETIVOS ESPECIFICOS 1. Lograr la difusión de los lineamientos teóricos y los diferentes estándares asociados con procesos de calidad del software. 2. Establecer los métodos necesarios para incorporar los estándares en las diferentes organizaciones de software. 3. Promover los procesos de ejecución de pruebas al interior de las organizaciones para garantizar la calidad de los productos.",
+   "concepto": "calidad",
+   "etiqueta": "Calidad y pruebas de software",
+   "criterio": "Aseguramiento de la calidad del software: pruebas unitarias, de integración y funcionales, automatización de pruebas, desarrollo guiado por pruebas y gestión de defectos.",
+   "score": 0.2656,
+   "tanda": 2
+  },
+  {
+   "id": "p36",
+   "asignatura": "3011418",
+   "nombre": "Testing de software",
+   "descripcion": "Este curso introduce los principios, técnicas y herramientas modernas del testing de software, cubriendo pruebas manuales, automatizadas y prácticas de aseguramiento de calidad dentro del ciclo de vida del software. Los estudiantes aprenderán a: Diseñar estrategias de prueba. Construir casos de prueba y suites de pruebas automatizadas. Integrar testing en pipelines de CI/CD. Aplicar pruebas en arquitecturas modernas (API, microservicios, aplicaciones web). Utilizar Inteligencia Artificial para apoyar el testing. El curso combina fundamentos teóricos con práctica intensiva basada en proyectos reales.",
+   "concepto": "ml_ia",
+   "etiqueta": "Machine learning e IA",
+   "criterio": "Aprendizaje automático e inteligencia artificial: modelos supervisados y no supervisados, redes neuronales y aprendizaje profundo, procesamiento de lenguaje natural, visión por computador y puesta en producción de modelos (MLOps).",
+   "score": 0.0863,
+   "tanda": 2
+  },
+  {
+   "id": "p37",
+   "asignatura": "3007865",
+   "nombre": "Redes y Telecomunicaciones I",
+   "descripcion": "OBJETIVO GENERAL: Al finalizar el curso, el estudiante estará en capacidad de distinguir las distintas tipologías de redes para comunicar varios computadores y aplicar técnicas para desarrollar aplicaciones que utilicen una red; teniendo en cuenta las distintas arquitecturas en cada capa o nivel de abstracción. OBJETIVOS ESPECIFICOS: - Identificar los elementos involucrados en una red de computadores. - Diferenciar las capas o niveles para el establecimiento de una red. - Diseñar redes de telecomunicaciones. - Detectar y resolver problemas en la comunicación de datos entre dos máquinas conectadas.",
+   "concepto": "bases_datos_sql",
+   "etiqueta": "Bases de datos y SQL",
+   "criterio": "Diseño, modelado y consulta de bases de datos relacionales y no relacionales; lenguaje SQL, normalización y administración de motores de bases de datos.",
+   "score": 0.0768,
+   "tanda": 2
+  },
+  {
+   "id": "p38",
+   "asignatura": "3010836",
+   "nombre": "Cátedra de Sistemas: una Visión Histórico-Cultural de la Computación",
+   "descripcion": "",
+   "concepto": "ingenieria_datos",
+   "etiqueta": "Ingeniería de datos",
+   "criterio": "Construcción de flujos y plataformas de datos: ETL y ELT, pipelines, orquestación, procesamiento distribuido de grandes volúmenes, bodegas y lagos de datos, gobierno y calidad del dato.",
+   "score": 0.1144,
+   "tanda": 2
+  },
+  {
+   "id": "p39",
+   "asignatura": "3007741",
+   "nombre": "Estructura de Datos",
+   "descripcion": "OBJETIVOS: - Presentarle al estudiante los conceptos y técnicas asociadas a la definición de agregados de datos y algoritmos para su manipulación, en contexto de los lenguajes procedí mentales. - Agregados como concepto relativo a la óptica del observador - Operaciones sobre los agregados: constructores y Destructores, Cursor y Navegación, Actualización y Consulta. - Interfaz e implementación: El agregado como un tipo abstracto sobre el que poseen solo las operaciones. - Eficiencia de los algoritmos: Orden y tipicación de los algoritmos (voraces, divide y vencerás, precondicionamiento, probalísticos). - Estructura de datos iteradas y su efecto en las operaciones: listas ordenadas, arboles, arboles de búsqueda, arboles +, estructuras Hash. En el curso se presentan tanto los elementos conceptuales como ejemplos y algoritmos específicos. Los tópicos se presentan con independencia del lenguaje de programación, haciendo énfasis en los aspectos conceptuales y en los aspectos estructurales del diseño. Para los proyectos de programación el estudiante deberá usar el lenguaje C (o C++). Metodología y Evaluación: Se combinarán conferencias magistrales para la presentación de los conceptos y ejemplos básicos, con una serie de talleres dirigidos, orientados a facilitarle al estudiante la elaboración de los proyectos de programación involucrados en el curso. Se propondrá una serie de proyectos de programación orientados a reforzar los conceptos presentados, que deben ser elaborados de forma individual por los estudiantes y discutidos en clases especiales para tal fin. Evaluación: Trabajos: 15% Exámenes: 75% Exámenes cortos: 10%",
+   "concepto": "programacion",
+   "etiqueta": "Programación y algoritmos",
+   "criterio": "Programación en lenguajes de propósito general, programación orientada a objetos, estructuras de datos y diseño y análisis de algoritmos.",
+   "score": 0.2198,
+   "tanda": 2
+  }
+ ],
+ "tandas": [
+  {
+   "tanda": 2,
+   "n": 20,
+   "rango": [
+    0.04,
+    0.3
+   ],
+   "escala": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2@model_quint8_avx2.onnx+centrada-por-concepto",
+   "fecha": "2026-11-07T10:32:12+00:00"
+  }
+ ]
+}

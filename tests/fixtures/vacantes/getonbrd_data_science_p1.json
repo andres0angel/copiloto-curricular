@@ -1,0 +1,234 @@
+{
+ "data": [
+  {
+   "id": "semi-senior-java-developer-etl-23people-remote-ebb4",
+   "type": "job",
+   "links": {
+    "public_url": "https://www.getonbrd.com/jobs/semi-senior-java-developer-etl-23people-remote-ebb4"
+   },
+   "attributes": {
+    "title": "Semi Senior Java Developer / ETL",
+    "description_headline": "Skills Excluyentes",
+    "description": "<ul><li>Experiencia excluyente trabajando con Java.</li><li>Experiencia comprobable en procesos de Extracción, Transformación y Carga de datos (ETL).</li><li>Sólidos conocimientos como usuario de bases de datos, abarcando SQL, procedimientos almacenados y triggers.</li><li>Experiencia en procesos de manejo de datos, incluyendo tanto procesamiento en lotes como procesamientos distribuidos.</li><li>Inglés técnico/básico: Capacidad para leer documentación, entender requerimientos y redactar mensajes sencillos.</li></ul>",
+    "projects": "<div>Equifax es mucho más que una empresa de informes; es una compañía global líder en datos, analítica y tecnología con presencia en 24 países.</div>",
+    "functions_headline": "Funciones del cargo",
+    "functions": "<p><strong>El Semi Senior Developer se integrará al equipo para realizar la automatización, transformación y limpieza de datos provenientes de diversas fuentes, tales como Excel, XML y CSV. Su día a día incluirá la carga y revisión de estos archivos en la nube utilizando GCP. Además, trabajará activamente con pipelines de datos que alimentan entornos de Big Data a través de scripts.</strong></p>",
+    "benefits_headline": "Beneficios",
+    "benefits": "<ul><li><strong>Seguro complementario</strong>: Seguro de salud, vida y dental.</li></ul>",
+    "desirable_headline": "Skills Deseables",
+    "desirable": "<ul><li>Conocimientos en Python.</li><li>Diseño, creación y manejo de ETL On Prem (Pentaho, Control-M, Nifi) o Cloud (Airflow, Cloud Composer, Glue, Lambda).</li><li>Conocimientos en tecnologías como Spark y DataProc / DataFlow.</li><li>Nociones básicas de estadísticas, machine learning y deep learning.<br></li></ul><h3><strong>¿Qué ofrecemos?</strong></h3><ul><li><strong>Modalidad: Remoto.</strong></li></ul>",
+    "remote": true,
+    "remote_modality": "remote_local",
+    "remote_zone": null,
+    "countries": [
+     "Remote"
+    ],
+    "lang": "lang_not_specified",
+    "category_name": "Data Science / Analytics",
+    "perks": [
+     "wellness",
+     "flexible_hours"
+    ],
+    "min_salary": 2000,
+    "max_salary": 2200,
+    "published_at": 1792153896,
+    "response_time_in_days": {
+     "min": null,
+     "max": null
+    },
+    "applications_count": 149,
+    "location_regions": {
+     "data": []
+    },
+    "location_tenants": {
+     "data": [
+      {
+       "id": 1,
+       "type": "location_tenant"
+      }
+     ]
+    },
+    "location_cities": {
+     "data": []
+    },
+    "modality": {
+     "data": {
+      "id": "1",
+      "type": "modality",
+      "attributes": {
+       "name": "Full time",
+       "locale_key": "full_time"
+      }
+     }
+    },
+    "seniority": {
+     "data": {
+      "id": "3",
+      "type": "seniority",
+      "attributes": {
+       "name": "Semi Senior",
+       "locale_key": "semi_senior"
+      }
+     }
+    },
+    "tags": {
+     "data": [
+      {
+       "id": "java",
+       "type": "tag",
+       "attributes": {
+        "name": "Java",
+        "keywords": "RxJava, Kafka, Spring Boot, Mockito, Java (Backend), Java 8+, Java 11, Java 17, Java 21, Java SE"
+       }
+      },
+      {
+       "id": "sql",
+       "type": "tag",
+       "attributes": {
+        "name": "SQL",
+        "keywords": "PL SQL, SQLServer, SQL server"
+       }
+      },
+      {
+       "id": "etl",
+       "type": "tag",
+       "attributes": {
+        "name": "ETL",
+        "keywords": "ETL Automation, ETL Development, Extract Transform Load"
+       }
+      },
+      {
+       "id": "cloud-gcp",
+       "type": "tag",
+       "attributes": {
+        "name": "Google Cloud Platform",
+        "keywords": "GCP, Google Cloud, GCloud"
+       }
+      }
+     ]
+    },
+    "company": {
+     "data": {
+      "id": "23people-cl",
+      "attributes": {
+       "name": "23people"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "senior-java-developer-odbc-jdbc-bi-connectors-improving-remote",
+   "type": "job",
+   "links": {
+    "public_url": "https://www.getonbrd.com/jobs/senior-java-developer-odbc-jdbc-bi-connectors-improving-remote"
+   },
+   "attributes": {
+    "title": "Senior Java Developer ODBC/JDBC & BI Connectors",
+    "description_headline": "Qualifications and requirements",
+    "description": "<ul><li>Experiencia porfunda en Java con experiencia demostrada en:</li></ul><p>Debugging de memory leaks en aplicaciones Java</p><p>Resolución de problemas multi-threaded</p><ul><li>Experiencia en desarrollo de drivers ODBC/JDBC</li></ul><p>Desarrollo de conectores Power BI</p><p>Desarrollo de conectores Tableau</p>",
+    "projects": "<div>En Improving South America, brindamos servicios de TI.</div>",
+    "functions_headline": "Job functions",
+    "functions": "<p>Buscamos un Senior Developer altamente técnico para unirse a nuestro equipo de Developer Experiences.</p><ul><li>Construcción de conectores para herramientas BI empresariales (Power BI, Tableau y otras plataformas analíticas)</li></ul>",
+    "benefits_headline": "Conditions",
+    "benefits": "<ul><li>100% Remoto.</li></ul>",
+    "desirable_headline": "Desirable skills",
+    "desirable": "<ul><li>C++ para desarrollo de componentes low-level</li><li>Diseño e implementación de REST APIs</li></ul>",
+    "remote": true,
+    "remote_modality": "remote_local",
+    "remote_zone": null,
+    "countries": [
+     "Remote"
+    ],
+    "lang": "lang_not_specified",
+    "category_name": "Data Science / Analytics",
+    "perks": [
+     "computer_provided"
+    ],
+    "min_salary": null,
+    "max_salary": null,
+    "published_at": 1791406316,
+    "response_time_in_days": {
+     "min": null,
+     "max": null
+    },
+    "applications_count": 50,
+    "location_regions": {
+     "data": []
+    },
+    "location_tenants": {
+     "data": [
+      {
+       "id": 3,
+       "type": "location_tenant"
+      }
+     ]
+    },
+    "location_cities": {
+     "data": []
+    },
+    "modality": {
+     "data": {
+      "id": "1",
+      "type": "modality",
+      "attributes": {
+       "name": "Full time",
+       "locale_key": "full_time"
+      }
+     }
+    },
+    "seniority": {
+     "data": {
+      "id": "4",
+      "type": "seniority",
+      "attributes": {
+       "name": "Senior",
+       "locale_key": "senior"
+      }
+     }
+    },
+    "tags": {
+     "data": [
+      {
+       "id": "java",
+       "type": "tag",
+       "attributes": {
+        "name": "Java",
+        "keywords": "RxJava, Kafka, Spring Boot"
+       }
+      },
+      {
+       "id": "power-bi",
+       "type": "tag",
+       "attributes": {
+        "name": "Power BI",
+        "keywords": "PowerBI, Power Query"
+       }
+      },
+      {
+       "id": "tableau",
+       "type": "tag",
+       "attributes": {
+        "name": "Tableau",
+        "keywords": "Tableau Server"
+       }
+      }
+     ]
+    },
+    "company": {
+     "data": {
+      "id": "improving",
+      "attributes": {
+       "name": "Improving"
+      }
+     }
+    }
+   }
+  }
+ ],
+ "meta": {
+  "page": 1,
+  "per_page": 2,
+  "total_pages": 58
+ }
+}

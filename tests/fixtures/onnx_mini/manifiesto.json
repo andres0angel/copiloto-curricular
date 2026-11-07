@@ -1,0 +1,10 @@
+{
+  "repo": "pruebas/onnx-mini",
+  "revision": "fixture",
+  "archivo_onnx": "model.onnx",
+  "tokens_especiales": {
+    "inicio": 0,
+    "fin": 2,
+    "relleno": 1
+  }
+}

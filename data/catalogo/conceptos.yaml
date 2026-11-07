@@ -1,0 +1,329 @@
+# Catálogo de conceptos: nivel 1 del catálogo de competencias (decisión D14).
+#
+# El catálogo tiene dos niveles:
+#   - Conceptos (este archivo). Los etiquetan Andrés y Gemini; con ellos trabajan el
+#     modelo de clasificación, el vínculo asignatura–concepto y el recomendador. Los
+#     programas de los cursos hablan de contenidos, no de herramientas.
+#   - Herramientas (catalogo.yaml). Las detectan los patrones del catálogo; son el
+#     detalle para el mapa de mercado y para la justificación de la ruta.
+# Cada herramienta pertenece exactamente a un concepto (lo valida src/catalogo/conceptos.py).
+#
+# Campos de cada concepto:
+#   descripcion  qué es, con el vocabulario de un programa de curso; se usa para los
+#                embeddings del vínculo asignatura–concepto.
+#   se_marca     criterio de etiquetado; lo leen Andrés (en la página) y Gemini (en el prompt).
+#   muestra      herramientas de ejemplo que se ven en la página y alimentan el buscador.
+#   herramientas slugs de catalogo.yaml que agrupa.
+#
+# Cualquier cambio aquí cambia la versión: si ya hay etiquetas, hay que revisarlas.
+
+fecha: "2026-10-20"
+revisado_por: "Andrés Felipe Díez Ángel"
+decisiones:
+  - "Se etiqueta por concepto y no por herramienta: los cursos se basan en contenidos."
+  - "Deep learning, NLP y visión se unen a Machine learning (1,7 % del lote; 1 caso en las 100 de prueba)."
+  - "Excel queda como concepto no curricular (Ofimática), igual que inglés."
+
+areas:
+  - {id: software, nombre: "Desarrollo de software"}
+  - {id: datos_ia, nombre: "Datos e IA"}
+  - {id: infraestructura, nombre: "Infraestructura y operaciones"}
+  - {id: transversal, nombre: "Empresa y transversales"}
+
+conceptos:
+  programacion:
+    etiqueta: "Programación y algoritmos"
+    area: software
+    curricular: true
+    descripcion: >-
+      Programación en lenguajes de propósito general, programación orientada a objetos,
+      estructuras de datos y diseño y análisis de algoritmos.
+    se_marca: >-
+      Nombra un lenguaje de programación de propósito general (Python, Java, C#, JavaScript,
+      TypeScript, PHP, Go, Kotlin, C/C++, R…) o pide programar o desarrollar software, o
+      estructuras de datos y algoritmos. Un framework solo (React, Spring, Django) no basta:
+      marca su propio concepto.
+    muestra: "Python, Java, C#, JavaScript, TypeScript, PHP, Go, Kotlin, C++, R, algoritmos"
+    herramientas: [python, java, csharp, javascript, typescript, algoritmos]
+
+  frontend:
+    etiqueta: "Desarrollo web frontend"
+    area: software
+    curricular: true
+    descripcion: >-
+      Construcción de interfaces web en el navegador: HTML, CSS, programación del lado del
+      cliente, frameworks de componentes, diseño responsive y consumo de servicios desde el cliente.
+    se_marca: >-
+      Nombra tecnologías de interfaz web (HTML, CSS, React, Angular, Vue, Next.js, Svelte,
+      Tailwind, Bootstrap…) o pide construir interfaces o vistas web.
+    muestra: "HTML, CSS, React, Angular, Vue, Next.js, Svelte, Tailwind, Bootstrap"
+    herramientas: [html, css, react, angular, vue, nextjs]
+
+  backend:
+    etiqueta: "Desarrollo backend y APIs"
+    area: software
+    curricular: true
+    descripcion: >-
+      Lógica del lado del servidor, servicios web y APIs REST o SOAP, frameworks de servidor
+      e integración entre sistemas.
+    se_marca: >-
+      Nombra frameworks o entornos de servidor (Node.js, Spring, .NET, Django, Flask, FastAPI,
+      Laravel, NestJS, Express…) o pide construir o consumir APIs, servicios web o lógica de servidor.
+    muestra: "Node.js, Spring, .NET, Django, Flask, FastAPI, Laravel, NestJS, Express, REST, SOAP"
+    herramientas: [nodejs, spring, dotnet, apis]
+
+  arquitectura:
+    etiqueta: "Arquitectura y diseño de software"
+    area: software
+    curricular: true
+    descripcion: >-
+      Diseño de la estructura de sistemas de software: patrones de diseño, principios SOLID y
+      código limpio, arquitecturas por capas, microservicios, arquitecturas orientadas a eventos
+      y mensajería.
+    se_marca: >-
+      Pide diseñar arquitecturas de software, aplicar patrones de diseño, SOLID o código limpio,
+      o nombra microservicios, eventos o mensajería (Kafka, RabbitMQ).
+    muestra: "patrones de diseño, SOLID, código limpio, microservicios, Kafka, RabbitMQ"
+    herramientas: [arquitectura_software, microservicios, mensajeria, diseno_software]
+
+  movil:
+    etiqueta: "Desarrollo móvil"
+    area: software
+    curricular: true
+    descripcion: >-
+      Desarrollo de aplicaciones para dispositivos móviles, nativas (Android, iOS) o multiplataforma.
+    se_marca: >-
+      Nombra Android, iOS, Swift, Flutter o React Native, o pide desarrollar aplicaciones móviles.
+    muestra: "Android, iOS, Swift, Flutter, React Native"
+    herramientas: [movil_nativo, movil_multiplataforma]
+
+  ux_ui:
+    etiqueta: "Diseño UX/UI"
+    area: software
+    curricular: true
+    descripcion: >-
+      Diseño de experiencia e interfaz de usuario: investigación con usuarios, usabilidad,
+      arquitectura de información, prototipado y diseño visual de interfaces.
+    se_marca: >-
+      Pide diseño UX o UI, usabilidad o prototipos, o nombra herramientas de diseño de
+      interfaces (Figma, Adobe XD).
+    muestra: "Figma, Adobe XD, prototipos, usabilidad"
+    herramientas: [ux_ui]
+
+  calidad:
+    etiqueta: "Calidad y pruebas de software"
+    area: software
+    curricular: true
+    descripcion: >-
+      Aseguramiento de la calidad del software: pruebas unitarias, de integración y funcionales,
+      automatización de pruebas, desarrollo guiado por pruebas y gestión de defectos.
+    se_marca: >-
+      Pide probar software (pruebas unitarias, funcionales, automatizadas, de regresión), QA o
+      TDD, o nombra herramientas de pruebas (Selenium, Cypress, JUnit, Jest).
+    muestra: "Selenium, Cypress, JUnit, Jest, TDD, QA"
+    herramientas: [pruebas_automatizadas, pruebas_unitarias, qa_funcional]
+
+  requisitos:
+    etiqueta: "Ingeniería de requisitos"
+    area: software
+    curricular: true
+    descripcion: >-
+      Levantamiento, análisis, especificación y validación de requisitos de software; análisis
+      funcional, historias de usuario y casos de uso.
+    se_marca: >-
+      Pide levantar, analizar o documentar requisitos, análisis funcional, historias de usuario
+      o casos de uso.
+    muestra: "historias de usuario, casos de uso, análisis funcional"
+    herramientas: [requisitos]
+
+  gestion_agil:
+    etiqueta: "Gestión de proyectos y métodos ágiles"
+    area: software
+    curricular: true
+    descripcion: >-
+      Planeación, ejecución y seguimiento de proyectos de software, y marcos de trabajo ágiles
+      como Scrum y Kanban.
+    se_marca: >-
+      Nombra Scrum, Kanban, metodologías ágiles o gestión de proyectos, o herramientas de
+      gestión (Jira, Trello).
+    muestra: "Scrum, Kanban, Jira, Trello, PMI"
+    herramientas: [agil, gestion_proyectos]
+
+  bases_datos_sql:
+    etiqueta: "Bases de datos y SQL"
+    area: datos_ia
+    curricular: true
+    descripcion: >-
+      Diseño, modelado y consulta de bases de datos relacionales y no relacionales; lenguaje SQL,
+      normalización y administración de motores de bases de datos.
+    se_marca: >-
+      Nombra SQL o un motor de bases de datos (MySQL, PostgreSQL, Oracle, SQL Server, MongoDB…)
+      o pide manejar, diseñar o modelar bases de datos.
+    muestra: "SQL, MySQL, PostgreSQL, Oracle, SQL Server, MongoDB, Redis, modelado de datos"
+    herramientas: [bases_de_datos, sql, mysql, postgresql, oracle_db, sql_server, modelado_datos, mongodb, nosql]
+
+  ingenieria_datos:
+    etiqueta: "Ingeniería de datos"
+    area: datos_ia
+    curricular: true
+    descripcion: >-
+      Construcción de flujos y plataformas de datos: ETL y ELT, pipelines, orquestación,
+      procesamiento distribuido de grandes volúmenes, bodegas y lagos de datos, gobierno y
+      calidad del dato.
+    se_marca: >-
+      Pide ETL, pipelines o integración de datos, procesamiento de big data, bodegas o lagos de
+      datos, o gobierno y calidad de datos; o nombra herramientas como Airflow, Spark,
+      Databricks, Snowflake o BigQuery.
+    muestra: "ETL, Airflow, Spark, Databricks, Snowflake, BigQuery, data lake"
+    herramientas: [etl, orquestacion_datos, big_data, almacen_datos, gobierno_datos]
+
+  analisis_bi:
+    etiqueta: "Análisis de datos y BI"
+    area: datos_ia
+    curricular: true
+    descripcion: >-
+      Análisis de datos para apoyar decisiones: exploración de datos, indicadores, inteligencia
+      de negocios, visualización y tableros de control.
+    se_marca: >-
+      Pide analizar datos, construir indicadores, reportes de datos, tableros o visualizaciones,
+      o nombra herramientas de BI (Power BI, Tableau, Looker).
+    muestra: "Power BI, Tableau, Looker, tableros, KPI, visualización"
+    herramientas: [analisis_datos, inteligencia_negocios, visualizacion, power_bi]
+
+  estadistica:
+    etiqueta: "Estadística"
+    area: datos_ia
+    curricular: true
+    descripcion: >-
+      Estadística descriptiva e inferencial, probabilidad, muestreo, regresión y diseño de
+      experimentos.
+    se_marca: >-
+      Pide estadística, probabilidad, inferencia o modelos estadísticos, o nombra software
+      estadístico (SPSS, SAS, Stata).
+    muestra: "SPSS, SAS, Stata, inferencia, regresión"
+    herramientas: [estadistica]
+
+  ml_ia:
+    etiqueta: "Machine learning e IA"
+    area: datos_ia
+    curricular: true
+    descripcion: >-
+      Aprendizaje automático e inteligencia artificial: modelos supervisados y no supervisados,
+      redes neuronales y aprendizaje profundo, procesamiento de lenguaje natural, visión por
+      computador y puesta en producción de modelos (MLOps).
+    se_marca: >-
+      Pide construir, entrenar o desplegar modelos de machine learning, deep learning, NLP o
+      visión por computador, o nombra herramientas como scikit-learn, TensorFlow, PyTorch o
+      MLflow. Usar asistentes de IA generativa no basta: eso es IA generativa.
+    muestra: "scikit-learn, TensorFlow, PyTorch, MLflow, NLP, visión por computador"
+    herramientas: [machine_learning, mlops, deep_learning, nlp, vision_computador]
+
+  ia_generativa:
+    etiqueta: "IA generativa y LLM"
+    area: datos_ia
+    curricular: true
+    descripcion: >-
+      Uso e integración de modelos de lenguaje grandes e inteligencia artificial generativa:
+      ingeniería de prompts, generación aumentada por recuperación (RAG), agentes y APIs de LLM.
+    se_marca: >-
+      Nombra IA generativa, LLM, GPT, ChatGPT, Copilot, prompts, RAG o agentes de IA.
+    muestra: "LLM, GPT, ChatGPT, Copilot, prompts, RAG, agentes, LangChain"
+    herramientas: [ia_generativa]
+
+  devops:
+    etiqueta: "DevOps, integración y despliegue"
+    area: infraestructura
+    curricular: true
+    descripcion: >-
+      Control de versiones, integración y despliegue continuos, contenedores y orquestación de
+      contenedores, infraestructura como código y monitoreo de aplicaciones.
+    se_marca: >-
+      Nombra Git, CI/CD, Docker, Kubernetes, Terraform, Jenkins, GitHub Actions, monitoreo u
+      observabilidad, o pide automatizar despliegues.
+    muestra: "Git, CI/CD, Docker, Kubernetes, Terraform, Jenkins, GitHub Actions, Grafana"
+    herramientas: [devops_cicd, docker, kubernetes, iac, observabilidad, git]
+
+  nube:
+    etiqueta: "Computación en la nube"
+    area: infraestructura
+    curricular: true
+    descripcion: >-
+      Uso y diseño de servicios en la nube: cómputo, almacenamiento y servicios gestionados en
+      proveedores públicos.
+    se_marca: >-
+      Nombra AWS, Azure o Google Cloud, o pide trabajar con la nube o con servicios cloud.
+    muestra: "AWS, Azure, Google Cloud, cloud"
+    herramientas: [aws, azure, gcp, nube_generico]
+
+  infraestructura:
+    etiqueta: "Infraestructura, sistemas operativos y soporte"
+    area: infraestructura
+    curricular: true
+    descripcion: >-
+      Administración de servidores, sistemas operativos y virtualización, y soporte técnico a
+      usuarios y mesa de ayuda.
+    se_marca: >-
+      Pide administrar servidores, sistemas operativos (Linux, Windows Server) o virtualización,
+      o dar soporte técnico, mesa de ayuda o ITIL.
+    muestra: "Linux, Windows Server, VMware, mesa de ayuda, ITIL"
+    herramientas: [infraestructura, linux, soporte_ti]
+
+  redes:
+    etiqueta: "Redes"
+    area: infraestructura
+    curricular: true
+    descripcion: >-
+      Redes de computadores y telecomunicaciones: protocolos, enrutamiento y conmutación,
+      cableado estructurado y configuración de equipos de red.
+    se_marca: >-
+      Pide redes, TCP/IP, configuración de routers o switches, cableado estructurado o
+      telecomunicaciones.
+    muestra: "TCP/IP, routers, switches, cableado, Cisco"
+    herramientas: [redes]
+
+  seguridad:
+    etiqueta: "Seguridad informática"
+    area: infraestructura
+    curricular: true
+    descripcion: >-
+      Protección de sistemas y datos: ciberseguridad, seguridad de la información,
+      autenticación y control de acceso, desarrollo seguro y gestión de vulnerabilidades.
+    se_marca: >-
+      Pide ciberseguridad, seguridad de la información, gestión de vulnerabilidades, OWASP o
+      desarrollo seguro, o autenticación y control de acceso (OAuth, JWT, IAM).
+    muestra: "OWASP, OAuth, JWT, IAM, vulnerabilidades, ISO 27001"
+    herramientas: [ciberseguridad, autenticacion, desarrollo_seguro]
+
+  erp:
+    etiqueta: "Sistemas empresariales (ERP)"
+    area: transversal
+    curricular: true
+    descripcion: >-
+      Sistemas de planificación de recursos empresariales: implementación, parametrización,
+      desarrollo y soporte.
+    se_marca: >-
+      Nombra un ERP (SAP, Odoo, Dynamics, Siesa…) o pide implementar, parametrizar o soportar un ERP.
+    muestra: "SAP, Odoo, Dynamics, Siesa"
+    herramientas: [erp]
+
+  ofimatica:
+    etiqueta: "Ofimática (Excel)"
+    area: transversal
+    curricular: false
+    descripcion: >-
+      Manejo de herramientas ofimáticas, en particular hojas de cálculo.
+    se_marca: >-
+      Pide Excel (básico o avanzado), tablas dinámicas, macros o herramientas ofimáticas.
+    muestra: "Excel, tablas dinámicas, macros, Office"
+    herramientas: [excel]
+
+  ingles:
+    etiqueta: "Inglés"
+    area: transversal
+    curricular: false
+    descripcion: >-
+      Dominio del idioma inglés.
+    se_marca: >-
+      Exige o valora un nivel de inglés (B1, B2, conversacional, técnico).
+    muestra: "B1, B2, conversacional"
+    herramientas: [ingles]

@@ -1,0 +1,345 @@
+<title>Revisión final del PAE</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<style>
+/* Dos tareas cortas de juicio humano. Una pregunta a la vez, con la evidencia a la vista
+   y respuestas de un toque (o una tecla). Misma paleta que la herramienta de etiquetado. */
+:root {
+  --bg: #f4f6f3; --surface: #ffffff; --ink: #1d2419; --ink-soft: #5b6555; --line: #d9ded4;
+  --accent: #4f6b14; --accent-ink: #ffffff; --accent-soft: #e6eed3; --hl: #fff1a8; --hl-ink: #3b3000;
+  --no: #8f2f22; --no-soft: #f8e3df; --font-ui: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+  --font-read: "Literata", Georgia, serif; --radius: 6px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #12160f; --surface: #1a2016; --ink: #e5eadf; --ink-soft: #a3ad9b; --line: #2f3829;
+    --accent: #a9c957; --accent-ink: #172006; --accent-soft: #2a3519; --hl: #5b4d0c; --hl-ink: #fff3c4;
+    --no: #ef8d7c; --no-soft: #3a1d18; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #12160f; --surface: #1a2016; --ink: #e5eadf; --ink-soft: #a3ad9b; --line: #2f3829;
+  --accent: #a9c957; --accent-ink: #172006; --accent-soft: #2a3519; --hl: #5b4d0c; --hl-ink: #fff3c4;
+  --no: #ef8d7c; --no-soft: #3a1d18; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-ui); font-size: 15px; line-height: 1.5; }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.barra { position: sticky; top: 0; z-index: 5; background: var(--surface); border-bottom: 1px solid var(--line);
+  padding: 10px max(16px, env(safe-area-inset-left, 0px)); }
+.barra-in { max-width: 1100px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; }
+.barra h1 { font-size: 16px; margin: 0; }
+.tabs { display: flex; gap: 6px; }
+.tab { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 6px 14px; }
+.tab[aria-selected="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.estado { margin-left: auto; font-size: 13px; color: var(--ink-soft); }
+main { max-width: 1100px; margin: 0 auto; padding: 18px max(16px, env(safe-area-inset-left, 0px)) 80px; }
+.intro { color: var(--ink-soft); margin: 0 0 14px; max-width: 75ch; }
+.prog { height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; margin: 0 0 16px; }
+.prog span { display: block; height: 100%; background: var(--accent); width: 0; transition: width .3s; }
+.grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 16px; align-items: start; }
+@media (max-width: 820px) {
+  .grid { grid-template-columns: 1fr; }
+  .preg { position: static; order: -1; }   /* en el teléfono, la pregunta va antes del aviso */
+  .texto { max-height: 55vh; }
+}
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
+.meta { font-size: 12.5px; color: var(--ink-soft); margin: 0 0 6px; }
+.titulo { font-family: var(--font-read); font-size: 20px; margin: 0 0 10px; }
+.texto { font-family: var(--font-read); white-space: pre-wrap; max-height: 62vh; overflow: auto; font-size: 15.5px; }
+mark { background: var(--hl); color: var(--hl-ink); border-radius: 3px; padding: 0 2px; }
+.preg { position: sticky; top: 64px; }
+.pregunta { font-size: 18px; margin: 0 0 6px; }
+.criterio { color: var(--ink-soft); font-size: 13.5px; margin: 0 0 14px; }
+.botones { display: flex; gap: 8px; flex-wrap: wrap; }
+.btn { border: 1px solid var(--line); background: var(--surface); border-radius: var(--radius); padding: 10px 18px; min-width: 96px; }
+.btn.si { border-color: var(--accent); }
+.btn.no { border-color: var(--no); }
+.btn[aria-pressed="true"].si { background: var(--accent); color: var(--accent-ink); }
+.btn[aria-pressed="true"].no { background: var(--no); color: #fff; }
+.btn[aria-pressed="true"].ns { background: var(--line); }
+.lista { margin: 14px 0 0; padding: 0; list-style: none; display: grid; gap: 4px; font-size: 13.5px; }
+.lista li { display: flex; justify-content: space-between; gap: 8px; padding: 4px 8px; border-radius: 4px; cursor: pointer; }
+.lista li[aria-current="true"] { background: var(--accent-soft); }
+.lista .r { color: var(--ink-soft); }
+.nav { display: flex; gap: 8px; justify-content: space-between; margin-top: 14px; }
+.ayuda { font-size: 12.5px; color: var(--ink-soft); margin-top: 10px; }
+.chip { display: inline-block; border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; font-size: 12px; margin: 2px 2px 0 0; }
+.aviso { background: var(--no-soft); border: 1px solid var(--no); border-radius: var(--radius); padding: 10px 14px; margin-bottom: 14px; }
+.fin { text-align: center; padding: 40px 16px; }
+[hidden] { display: none !important; }
+</style>
+
+<header class="barra">
+  <div class="barra-in">
+    <h1>Revisión final del PAE</h1>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" id="t-rev" aria-selected="true">1. Revisión de etiquetas</button>
+      <button class="tab" role="tab" id="t-cal" aria-selected="false">2. Calibración del vínculo</button>
+    </div>
+    <span class="estado" id="estado">Conectando…</span>
+  </div>
+</header>
+
+<main>
+  <div id="sin-db" class="aviso" hidden>No hay almacenamiento disponible en esta vista: tus respuestas no se guardarán. Ábrela desde claude.ai con tu cuenta.</div>
+
+  <section id="p-rev">
+    <p class="intro">Son <span id="n-rev">10</span> preguntas sobre casos en que tu etiquetado y el de Gemini no coinciden, tomados al azar. No te digo quién marcó qué.
+      La pregunta es la de la guía: <b>¿la vacante pide este concepto?</b> En el texto se resaltan las palabras asociadas al concepto, cuando las hay.
+      Si la palabra resaltada no es una exigencia del cargo (describe a la empresa, es un beneficio o es otra cosa), responde <b>No</b>.</p>
+    <div class="prog"><span id="prog-rev"></span></div>
+    <div class="card fin" id="fin-rev" hidden><p><b>Parte 1 completa.</b> Sigue con los pares de la parte 2.</p>
+      <p><button class="btn si" id="ir-cal" aria-pressed="true">Ir a la parte 2 →</button></p></div>
+    <div class="grid" id="vista-rev">
+      <article class="card">
+        <p class="meta" id="r-meta"></p>
+        <h2 class="titulo" id="r-titulo"></h2>
+        <div class="texto" id="r-texto"></div>
+      </article>
+      <aside class="card preg">
+        <p class="meta" id="r-num"></p>
+        <p class="pregunta" id="r-preg"></p>
+        <p class="criterio" id="r-crit"></p>
+        <p class="criterio" id="r-sinev" hidden>No hay una palabra clave evidente en el aviso: decide por el sentido de lo que pide.</p>
+        <div class="botones">
+          <button class="btn si" id="r-si" aria-pressed="false">Sí <small>(S)</small></button>
+          <button class="btn no" id="r-no" aria-pressed="false">No <small>(N)</small></button>
+        </div>
+        <ul class="lista" id="r-lista"></ul>
+        <div class="nav">
+          <button class="btn" id="r-ant">← Anterior</button>
+          <button class="btn" id="r-sig">Siguiente →</button>
+        </div>
+        <p class="ayuda">Teclas: S = sí · N = no · ← → cambian de vacante. Cada respuesta se guarda sola.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="p-cal" hidden>
+    <p class="intro">Son <span id="n-cal">20</span> pares. Juzga cada uno sin pensar en puntajes: <b>¿esta asignatura enseña este concepto?</b> Responde Sí si es parte importante
+      del contenido, no si solo lo toca de paso. Si con la descripción no alcanza para saber, usa "No sé".</p>
+    <div class="prog"><span id="prog-cal"></span></div>
+    <div class="grid" id="vista-cal">
+      <article class="card">
+        <p class="meta">Asignatura <span id="c-cod"></span></p>
+        <h2 class="titulo" id="c-asig"></h2>
+        <div class="texto" id="c-desc"></div>
+      </article>
+      <aside class="card preg">
+        <p class="meta" id="c-num"></p>
+        <p class="pregunta">¿Enseña <b id="c-conc"></b>?</p>
+        <p class="criterio" id="c-crit"></p>
+        <div class="botones">
+          <button class="btn si" id="c-si" aria-pressed="false">Sí <small>(S)</small></button>
+          <button class="btn no" id="c-no" aria-pressed="false">No <small>(N)</small></button>
+          <button class="btn ns" id="c-ns" aria-pressed="false">No sé <small>(?)</small></button>
+        </div>
+        <div class="nav">
+          <button class="btn" id="c-ant">← Anterior</button>
+          <button class="btn" id="c-sig">Siguiente →</button>
+        </div>
+        <p class="ayuda">Teclas: S = sí · N = no · ? = no sé · ← →. Cada respuesta se guarda sola.</p>
+      </aside>
+    </div>
+    <div class="card fin" id="fin-cal" hidden><p><b>Calibración completa.</b> Gracias: avísale a Claude.</p></div>
+    <div class="card fin" id="sin-pares" hidden><p><b>Todavía no hay pares.</b> Aparecen cuando termine <code>etiquetar_con_gemini.bat</code> en tu PC (descarga el modelo de embeddings).</p></div>
+  </section>
+</main>
+
+<script type="application/json" id="datos">__DATOS__</script>
+<script>
+(() => {
+  const D = JSON.parse(document.getElementById("datos").textContent);
+  const $ = (id) => document.getElementById(id);
+  const VAC = D.vacantes, PARES = D.pares;
+  const rev = {}, cal = {};               // respuestas: rev[vid][slug] = "si"|"no"; cal[id] = "si"|"no"|"ns"
+  let db = null, colRev = null, colCal = null;
+  let iv = 0, iq = 0, ic = 0, pestaña = "rev", abrioCal = false;
+  const ubicado = { rev: false, cal: false };
+  const pend = new Map();                 // escrituras pendientes por documento
+
+  const esc = (s) => s.replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]));
+
+  function resaltar(texto, tramos) {
+    // tramos = [[inicio, fin), ...] calculados en Python sobre este mismo texto, ordenados y sin solaparse
+    let out = "", k = 0;
+    for (const [a, b] of tramos) {
+      out += esc(texto.slice(k, a)) + "<mark>" + esc(texto.slice(a, b)) + "</mark>";
+      k = b;
+    }
+    return out + esc(texto.slice(k));
+  }
+
+  function totalRev() { return VAC.reduce((a, v) => a + v.preguntas.length, 0); }
+  function hechasRev() { return VAC.reduce((a, v) => a + v.preguntas.filter((q) => rev[v.vid]?.[q.slug]).length, 0); }
+
+  function pintarRev() {
+    if (!VAC.length) { $("vista-rev").hidden = true; $("fin-rev").hidden = false; $("fin-rev").innerHTML = D.stats.con_gemini
+        ? "<p>No hay desacuerdos que revisar.</p>"
+        : "<p><b>Todavía no hay preguntas.</b> Aparecen cuando termine <code>etiquetar_con_gemini.bat</code> en tu PC.</p>"; actualizarEstado(); return; }
+    const v = VAC[iv], q = v.preguntas[iq];
+    $("r-meta").textContent = `Vacante ${iv + 1} de ${VAC.length} · ${v.vid}` + (v.truncado ? " · texto recortado por la fuente" : "");
+    $("r-titulo").innerHTML = resaltar(v.titulo, q.en_titulo);
+    $("r-texto").innerHTML = resaltar(v.texto, q.en_texto);
+    $("r-sinev").hidden = q.en_titulo.length + q.en_texto.length > 0;
+    const caja = $("r-texto"), primera = caja.querySelector("mark");
+    caja.scrollTop = 0;   // solo se desplaza la caja del aviso, nunca la página
+    if (primera) caja.scrollTop = Math.max(0, primera.getBoundingClientRect().top - caja.getBoundingClientRect().top - 80);
+    $("r-num").textContent = `Pregunta ${iq + 1} de ${v.preguntas.length} en esta vacante`;
+    $("r-preg").innerHTML = `¿La vacante pide <b>${esc(q.etiqueta)}</b>?`;
+    $("r-crit").textContent = "Criterio: " + q.criterio;
+    const r = rev[v.vid]?.[q.slug];
+    $("r-si").setAttribute("aria-pressed", String(r === "si"));
+    $("r-no").setAttribute("aria-pressed", String(r === "no"));
+    const lista = $("r-lista");
+    lista.innerHTML = "";
+    v.preguntas.forEach((p, k) => {
+      const li = document.createElement("li");
+      li.setAttribute("aria-current", String(k === iq));
+      const resp = rev[v.vid]?.[p.slug];
+      li.innerHTML = `<span>${esc(p.etiqueta)}</span><span class="r">${resp === "si" ? "Sí" : resp === "no" ? "No" : "—"}</span>`;
+      li.onclick = () => { iq = k; pintarRev(); };
+      lista.appendChild(li);
+    });
+    $("r-ant").disabled = iv === 0;
+    $("r-sig").disabled = iv === VAC.length - 1;
+    const h = hechasRev(), t = totalRev();
+    $("prog-rev").style.width = (t ? 100 * h / t : 100) + "%";
+    actualizarEstado();
+  }
+
+  function responderRev(valor) {
+    const v = VAC[iv], q = v.preguntas[iq];
+    rev[v.vid] = { ...(rev[v.vid] || {}), [q.slug]: valor };
+    guardar("rev", v.vid, { vid: v.vid, decisiones: rev[v.vid] });
+    // avanzar a la siguiente pregunta sin responder
+    if (iq < v.preguntas.length - 1) iq++;
+    else if (iv < VAC.length - 1) { iv++; iq = 0; }
+    if (hechasRev() === totalRev()) {   // al terminar la parte 1 se pasa sola a la parte 2
+      $("fin-rev").hidden = false;
+      if (PARES.length && PARES.some((x) => !cal[x.id])) setTimeout(() => cambiarPestaña("cal"), 700);
+    }
+    pintarRev();
+  }
+
+  function pintarCal() {
+    if (!PARES.length) { $("vista-cal").hidden = true; $("sin-pares").hidden = false; return; }
+    const p = PARES[ic];
+    $("c-cod").textContent = p.asignatura;
+    $("c-asig").textContent = p.nombre;
+    $("c-desc").textContent = p.descripcion || "(El SIA no publica descripción para esta asignatura.)";
+    $("c-conc").textContent = p.etiqueta;
+    $("c-crit").textContent = p.criterio;
+    $("c-num").textContent = `Par ${ic + 1} de ${PARES.length}`;
+    for (const [id, val] of [["c-si", "si"], ["c-no", "no"], ["c-ns", "ns"]]) $(id).setAttribute("aria-pressed", String(cal[p.id] === val));
+    $("c-ant").disabled = ic === 0;
+    $("c-sig").disabled = ic === PARES.length - 1;
+    const h = PARES.filter((x) => cal[x.id]).length;
+    $("prog-cal").style.width = (100 * h / PARES.length) + "%";
+    $("fin-cal").hidden = h < PARES.length;
+    actualizarEstado();
+  }
+
+  function responderCal(valor) {
+    const p = PARES[ic];
+    cal[p.id] = valor;
+    guardar("cal", p.id, { id: p.id, respuesta: valor });
+    if (ic < PARES.length - 1) ic++;
+    pintarCal();
+  }
+
+  function actualizarEstado() {
+    const hechas = hechasRev() + PARES.filter((x) => cal[x.id]).length, total = totalRev() + PARES.length;
+    const g = !db ? "sin almacenamiento" : pend.size ? "guardando…" : "guardado";
+    $("estado").textContent = total ? `${hechas} de ${total} respondidas · ${g}` : g;
+  }
+
+  function guardar(tipo, id, datos) {
+    if (!db) { actualizarEstado(); return; }
+    const col = tipo === "rev" ? colRev : colCal;
+    const clave = tipo + ":" + id;
+    pend.set(clave, datos);
+    actualizarEstado();
+    Promise.resolve(col.doc(id).set({ ...datos, actualizado: new Date().toISOString() }))
+      .then(() => { if (pend.get(clave) === datos) pend.delete(clave); actualizarEstado(); })
+      .catch(() => { $("estado").textContent = "Error al guardar: revisa tu conexión"; });
+  }
+
+  function irAPendientes() {
+    // abre cada parte en la primera pregunta sin responder
+    const v = VAC.findIndex((x) => x.preguntas.some((q) => !rev[x.vid]?.[q.slug]));
+    if (v >= 0) { iv = v; iq = Math.max(0, VAC[v].preguntas.findIndex((q) => !rev[VAC[v].vid]?.[q.slug])); }
+    const c = PARES.findIndex((x) => !cal[x.id]);
+    if (c >= 0) ic = c;
+  }
+
+  function cambiarPestaña(p) {
+    pestaña = p;
+    $("t-rev").setAttribute("aria-selected", String(p === "rev"));
+    $("t-cal").setAttribute("aria-selected", String(p === "cal"));
+    $("p-rev").hidden = p !== "rev";
+    $("p-cal").hidden = p !== "cal";
+    p === "rev" ? pintarRev() : pintarCal();
+  }
+
+  $("t-rev").onclick = () => cambiarPestaña("rev");
+  $("n-rev").textContent = totalRev();
+  $("n-cal").textContent = PARES.length;
+  $("t-cal").onclick = () => cambiarPestaña("cal");
+  $("ir-cal").onclick = () => cambiarPestaña("cal");
+  $("r-si").onclick = () => responderRev("si");
+  $("r-no").onclick = () => responderRev("no");
+  $("r-ant").onclick = () => { if (iv > 0) { iv--; iq = 0; pintarRev(); } };
+  $("r-sig").onclick = () => { if (iv < VAC.length - 1) { iv++; iq = 0; pintarRev(); } };
+  $("c-si").onclick = () => responderCal("si");
+  $("c-no").onclick = () => responderCal("no");
+  $("c-ns").onclick = () => responderCal("ns");
+  $("c-ant").onclick = () => { if (ic > 0) { ic--; pintarCal(); } };
+  $("c-sig").onclick = () => { if (ic < PARES.length - 1) { ic++; pintarCal(); } };
+  document.addEventListener("keydown", (ev) => {
+    if (ev.ctrlKey || ev.metaKey || ev.altKey) return;
+    const k = ev.key.toLowerCase();
+    if (pestaña === "rev") {
+      if (k === "s") responderRev("si"); else if (k === "n") responderRev("no");
+      else if (k === "arrowleft") $("r-ant").click(); else if (k === "arrowright") $("r-sig").click();
+    } else {
+      if (k === "s") responderCal("si"); else if (k === "n") responderCal("no"); else if (k === "?") responderCal("ns");
+      else if (k === "arrowleft") $("c-ant").click(); else if (k === "arrowright") $("c-sig").click();
+    }
+  });
+
+  pintarRev();
+
+  (async () => {
+    try { db = window.claude && window.claude.use ? await window.claude.use("db") : null; } catch (e) { db = null; }
+    if (!db) { $("sin-db").hidden = false; actualizarEstado(); return; }
+    colRev = db.collection("revision");
+    colCal = db.collection("calibracion");
+    const caida = (err) => { $("estado").textContent = "Se perdió la conexión (" + ((err && err.code) || "error") + "). Recarga: lo guardado se conserva."; };
+    colRev.onSnapshot((snap) => {
+      for (const d of snap.docs) {
+        const x = d.data() || {};
+        if (!x.vid || pend.has("rev:" + x.vid)) continue;   // no pisar una respuesta que aún se está guardando
+        rev[x.vid] = x.decisiones || {};
+      }
+      if (!ubicado.rev) { ubicado.rev = true; irAPendientes(); }
+      if (!abrioCal && totalRev() && hechasRev() === totalRev() && PARES.some((x) => !cal[x.id])) { abrioCal = true; cambiarPestaña("cal"); }
+      else if (pestaña === "rev") pintarRev(); else actualizarEstado();
+    }, caida);
+    colCal.onSnapshot((snap) => {
+      for (const d of snap.docs) {
+        const x = d.data() || {};
+        if (!x.id || pend.has("cal:" + x.id)) continue;
+        cal[x.id] = x.respuesta;
+      }
+      if (!ubicado.cal) { ubicado.cal = true; irAPendientes(); }
+      if (pestaña === "cal") pintarCal(); else actualizarEstado();
+    }, caida);
+    actualizarEstado();
+  })();
+})();
+</script>

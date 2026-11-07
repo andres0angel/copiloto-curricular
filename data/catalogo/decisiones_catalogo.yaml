@@ -1,0 +1,27 @@
+# Decisiones humanas sobre el catálogo de competencias (ESPECIFICACION §9.8, paso 4).
+# El catálogo final (catalogo.yaml) se genera a partir de la evidencia y de este
+# archivo con:  python -m src.catalogo.frecuencias --aprobar
+# Cualquier cambio posterior al catálogo se hace aquí, no editando catalogo.yaml.
+
+fecha: "2026-10-17"
+revisado_por: "Andrés Felipe Díez Ángel"
+lote_evidencia: "2026-2"
+
+# Candidatas genéricas marcadas para decidir
+incluir: [bases_de_datos, nube_generico, ingles]
+excluir: [ia_generico]          # se solapa con ML, IA generativa, NLP y deep learning
+
+# Bajo el umbral de frecuencia, pero enseñadas por una asignatura del plan
+rescatar:
+  deep_learning: "Optativa Redes Neuronales Artificiales y Algoritmos Bioinspirados (3009150)"
+  nlp: "Optativa Procesamiento de Lenguaje Natural (3011176)"
+  vision_computador: "Optativa Visión Artificial (3007862)"
+  gestion_proyectos: "Optativa Gestión de Proyectos de Software (3007851)"
+  movil_nativo: "Optativa Desarrollo Móvil (3011171)"
+
+# En el mapa de mercado, pero el planificador no intenta cubrirlas
+no_curricular: [ingles]
+
+# Fusiones o separaciones respecto a las agrupaciones del borrador (pendiente)
+fusiones: []
+separaciones: []

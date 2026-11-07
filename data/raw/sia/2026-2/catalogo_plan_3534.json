@@ -1,0 +1,728 @@
+{
+ "fuente": "SIA Buscador de cursos (público)",
+ "url": "https://sia.unal.edu.co/Catalogo/facespublico/public/servicioPublico.jsf",
+ "consulta": {
+  "nivel": "Pregrado",
+  "sede": "1102 SEDE MEDELLÍN",
+  "facultad": "3068 FACULTAD DE MINAS",
+  "plan": "3534 INGENIERÍA DE SISTEMAS E INFORMÁTICA",
+  "tipologia": "TODAS MENOS LIBRE ELECCIÓN"
+ },
+ "fecha_captura": "2026-11-07T03:28:42.974Z",
+ "filas": [
+  [
+   "1000003-M",
+   "ÁLGEBRA LINEAL",
+   "4",
+   "FUND. OBLIGATORIA (B)",
+   "OBJETIVO Asimilar los fundamentos del Algebra Lineal, a nivel elemental, pero con la profundidad necesaria para adquirir los conocimientos y habilidades básicas (capacidad de análisis y de razonamiento lógico - deductivo) para la solución de problemas en las cuales estén involucrados los elementos matemáticos de sistemas de ecuaciones lineales, espacios vectoriales, valores y vectores propios de una matriz y diagonalización de matrices. METODOLOGÍA: La modalidad de cursos magistrales consiste de un sistema integrado de conferencias teóricas, talleres y asesorías. Cada curso magistral tiene dos conferencias teóricas a la semana, de dos horas cada una, y son atendidas por profesores de planta, por monitores académicos de posgrado y en casos excepcionales por docentes ocasionales. El estudiante de un curso magistral tiene la opción de asistir a un taller semanal de dos horas, que sirve de refuerzo a la clase teórica y que está a cargo de un monitor académico de posgrado o de pregrado. Así mismo el estudiante puede ser atendido de manera individual en las asesorías. Las asesorías son brinadadas, tanto por los profesores de planta como por los monitores académicos de posgardo y pregrado. En las asesorías el estudiante consulta las dudas teóricas y recibe orientación acerca de los ejercicios que no pudo resolver en su trabajo personal. La asistencia de los estudiantes a las asesorías es opcional."
+  ],
+  [
+   "3009430",
+   "Análisis y Diseño de Algoritmos",
+   "3",
+   "DISCIPLINAR OPTATIVA (T)",
+   "Cualquiera con una experiencia mínima en algoritmos y programación sabe que para un mismo problema pueden existir innumerables algoritmos de solución. Tales soluciones pueden variar en diversos aspectos, siendo de particular interés la eficiencia en términos de su costo computacional. En el contexto de dicha eficiencia se puede hablar de algoritmos \"mejores\" que otros, siendo el objetivo principal de esta asignatura brindarle elementos al estudiante para analizar y diseñar algoritmos eficientes. Pese a su enfoque a la programación, los contenidos de la asignatura se presentan sin considerar un lenguaje específico, haciendo así énfasis en los aspectos conceptuales y estructurales de los algoritmos. Es necesario sin embargo que el estudiante no solamente conozca sino que tenga buen dominio de algún lenguaje de programación, preferiblemente Java o C++. La metodología de la asignatura se compone de clases teóricas magistrales para la actividad presencial y ejercicios propuestos para la actividad autonoma independiente. Igualmente, la asignatura hace uso de foros de discusión en línea para compartir resultados, resolver dudas, y profundizar contenidos. La evaluación se realiza mediante la resolución de talleres, mínimo uno por cada uno de los temas abordados exceptuando la introducción. Modificación del porcentaje máximo de inasistencia a partir del periodo académico 2026-2S \"pasa de 25 20\". (Aprobado por el Consejo de la Facultad de Minas el 18 de junio de 2026, Acta 18: oficio M-3-FM.1.004-2026-003725 del 18 de junio de 2026)."
+  ],
+  [
+   "3007847",
+   "BASE DE DATOS I",
+   "3",
+   "DISCIPLINAR OBLIGATORIA (C)",
+   "Objetivo general: Presentar los conceptos básicos referentes a la teoría de bases de datos, formas de modelarlas, manipularlas y permitir la interacción con ellas mediante un sistema de gestión de bases de datos (SGBD). Objetivos específicos: - Modelar una base de datos tanto conceptual como lógicamente. - Hacer uso de un lenguaje de base de datos para la implementación y manipulación de bases de datos relacionales. - Construir interfaces de usuario para la interacción con un SGBD. Metodología: - Clases magistrales. - Clases prácticas en la sala de cómputo. - Asesorías extra clase. - Desarrollo de ejercicios en clase por parte de los estudiantes y el profesor. - Asignación de trabajos en grupo. Evaluación: - Exámenes. - Trabajos en entregas parciales."
+  ],
+  [
+   "3007848",
+   "BASE DE DATOS II\nASIGNATURA SIN PROGRAMAR",
+   "3",
+   "DISCIPLINAR OPTATIVA (T)",
+   "El objetivo general de la asignatura es ampliar los conocimientos en Bases de Datos para un mejor aprovechamiento de esta tecnología, adquiriendo destrezas y habilidades para la creación de sistemas de bases de datos de alta calidad y para la administración de una base de datos, recurso vital para cualquier organización actual. El alumno después de cursar la asignatura estará en capacidad de: - Crear procedimientos o funciones almacenadas, disparadores y otros objetos en un Sistema Gestor de Bases de Datos específico. - Diferenciar los conceptos de la orientación por objetos del Modelo Objeto-Relacional y establecer comparaciones frente al modelo relacional. - Distinguir cada una de las responsabilidades de un administrador de una base de datos y cómo llevarlas a cabo. - Diseñar y construir sistemas de bases de datos en la Web."
+  ],
+  [
+   "1000009-M",
+   "BIOLOGÍA GENERAL",
+   "3",
+   "FUND. OPTATIVA (O)",
+   "El curso tiene un enfoque teórico práctico, que ofrece al estudiante, una visión general y actualizada de las ciencias biológicas. La asignatura pretende contribuir en la formación de profesionales con una visión crítica de los diferentes tópicos biológicos que constituyen aspectos básicos del perfil de todo profesional en el área de ciencias biológicas aplicadas. El programa comprende clases magistrales (análisis, síntesis y evaluación de conceptos) y prácticas de laboratorio (individuales y en grupos, que permiten correlacionar y analizar las principales estructuras y fenómenos celulares en diversas clases de organismos)."
+  ],
+  [
+   "1000004-M",
+   "CÁLCULO DIFERENCIAL",
+   "4",
+   "FUND. OBLIGATORIA (B)",
+   "OBJETIVOS Estudiar los conceptos de límite y derivada para funciones de una variable real y utilizar estas ideas en la solución de problemas de optimización, trazado de curvas y razones de cambio. METODOLOGÍA: La modalidad de cursos magistrales consiste de un sistema integrado de conferencias teóricas, talleres y asesorías. Cada curso magistral tiene dos conferencias teóricas a la semana, de dos horas cada una, y son atendidas por profesores de planta, por monitores académicos de posgrado y en casos excepcionales por docentes ocasionales. El estudiante de un curso magistral tiene la opción de asistir a un taller semanal de dos horas, que sirve de refuerzo a la clase teórica y que está a cargo de un monitor académico de posgrado o de pregrado. Así mismo el estudiante puede ser atendido de manera individual en las asesorías. Las asesorías son brinadadas, tanto por los profesores de planta como por los monitores académicos de posgardo y pregrado. En las asesorías el estudiante consulta las dudas teóricas y recibe orientación acerca de los ejercicios que no pudo resolver en su trabajo personal. La asistencia de los estudiantes a las asesorías es opcional."
+  ],
+  [
+   "1000006-M",
+   "CÁLCULO EN VARIAS VARIABLES",
+   "4",
+   "FUND. OPTATIVA (O)",
+   "OBJETIVOS: - Estudiar los conceptos fundamentales del cálculo de funciones de varias variables (límites, continuidad, diferenciación e integración) y los teoremas centrales del Cálculo vectorial (Teoremas de Green, Gauss y Stokes). - Estimular y desarrollar la capacidad de análisis y de razonamiento lógico-deductivo del estudiante. - Capacitar al estudiante para la interpretación, formulación y solución de problemas en las áreas relacionadas con su especialidad en las cuales se haga necesario la aplicación del cálculo de funciones de varias variables y del cálculo vectorial."
+  ],
+  [
+   "1000005-M",
+   "CÁLCULO INTEGRAL",
+   "4",
+   "FUND. OBLIGATORIA (B)",
+   "OBJETIVOS: General: lograr la apropiación por parte del. estudiante de los conceptos fundamentales del cálculo integral de funciones de una variable real y crear habilidades que le permitan aplicar estos conocimientos en problemas propios de su disciplina y abordar de manera elemental los conceptos de sucesiones y series. Específicos: - Conocer y manejar con propiedad el concepto de integral definida de una función real de una variable real y su relación con el concepto de primitiva o antiderivada, para facilitar los cálculos. - Estudiar algunas de las diferentes aplicaciones del concepto de integral. - Adquirir destrezas en el estudio de la convergencia de sucesiones y series."
+  ],
+  [
+   "3010440",
+   "Calidad de software",
+   "3",
+   "DISCIPLINAR OBLIGATORIA (C)",
+   "Hoy en dia la calidad se ha convertido en un aspecto importante en el contexto del desarrollo de software. La competitividad del mercado y los nuevos avances tecnológicos requieren de mayor innovación y calidad en los productos. Cada vez se incrementa el número de procesadores, se agregan nuevas funcionalidades, se requiere de nuevas características de conectividad, de seguridad, de interoperabilidad entre muchas otras. El riesgo de fallos en los sistemas aumenta conforme la creciente complejidad tecnológica y contenido software]. Evidencia de ello es el incremento de reportes de incidentes con software. En esta asignatura se presentan los conceptos básicos en sistemas de gestion de calidad, proceso software, modelos de calidad y métricas, de tal forma que pueda ser llevado a contextos industriales. OBJETIVO GENERAL Promover la cultura de la calidad en las diferentes fases del ciclo de vida del software, como una manera de garantizar la entrega de buenas aplicaciones. OBJETIVOS ESPECIFICOS 1. Lograr la difusión de los lineamientos teóricos y los diferentes estándares asociados con procesos de calidad del software. 2. Establecer los métodos necesarios para incorporar los estándares en las diferentes organizaciones de software. 3. Promover los procesos de ejecución de pruebas al interior de las organizaciones para garantizar la calidad de los productos."
+  ],
+  [
+   "3011169",
+   "Cátedra Industria TI",
+   "2",
+   "DISCIPLINAR OPTATIVA (T)",
+   "En esta cátedra se analiza una amplia gama de temas relacionados con la planificación, desarrollo, implementación y gestión de sistemas y servicios de Tecnología de la Información (TI). Para su desarrollo en cada sesión habrá una discusión a partir de la exposición de una temática bien sea mediante charlas donde algunas de ellas tendrán invitados de la industria, o bien sea mediante la exposición de documentales, artículos científicos u otros medios."
+  ],
+  [
+   "3011170",
+   "Cátedra Lovelace-Turing\nASIGNATURA SIN PROGRAMAR",
+   "2",
+   "DISCIPLINAR OPTATIVA (T)",
+   "En esta cátedra se analizarán múltiples aspectos relacionados a la computación, desde sus origines, pasando por personajes históricos, hasta temas de actualidad como son las tendencias tecnológicas con sus desafíos, la brecha de género, la privacidad de la información, entre otras. Para su desarrollo en casa sesión habrá una discusión a partir de la exposición de una temática que podrá tener diversos formatos: charla, libro, película, documental, serie, anime, podcast, u otro.Modificación del porcentaje máximo de inasistencia a partir del periodo académico 2026-2S \"pasa de 25 20\". (Aprobado por el Consejo de la Facultad de Minas el 18 de junio de 2026, Acta 18: oficio M-3-FM.1.004-2026-003725 del 18 de junio de 2026)."
+  ],
+  [
+   "3011167",
+   "Ciberseguridad\nASIGNATURA SIN PROGRAMAR",
+   "3",
+   "DISCIPLINAR OPTATIVA (T)",
+   "La ciberseguridad se refiere a un conjunto de prácticas, tecnologías y medidas diseñadas para proteger los sistemas informáticos, las redes, los dispositivos y los datos de ataques, daños o accesos no autorizados. El objetivo principal de la ciberseguridad es garantizar la confidencialidad, integridad y disponibilidad de la información y los recursos digitales en un entorno cada vez más interconectado y propenso a amenazas. Esta asignatura incluye tanto teoría como práctica, con ejercicios de laboratorio, simulaciones y proyectos prácticos para que los estudiantes puedan aplicar los conocimientos adquiridos."
+  ],
+  [
+   "3011093",
+   "Computación paralela",
+   "3",
+   "DISCIPLINAR OPTATIVA (T)",
+   "En este curso se presentan los fundamentos de la computación en paralelo. Se presenta una introducción al tema y un conjunto de algoritmos convencionales para ilustrar el paralelismo, inicialmente, mediante algoritmos (pseudo-código). Se presenta posteriormente algún lenguaje de programación para implementar estos algoritmos. Luego, se presenta la aplicación del paralelismo mediante alguna herramienta o lenguaje de programación a un nivel más alto, es decir, mediante herramientas o lenguajes que ofrecen facilidades tales como funciones (o bibliotecas) preconstruidas que explotan el paralelismo. Objetivos: 1. Presentar los fundamentos de la computación en paralelo. 2. Presentar algoritmos donde se aplica programación en paralelo. 3. Presentar un lenguaje de programación que soporte paralelismo para implementar los algoritmos presentados. 4. Presentar una herramienta o lenguaje de programación que ofrezca funcionalidades de alto nivel para explotar el paralelismo."
+  ],
+  [
+   "3010585",
+   "Creación de videojuegos",
+   "3",
+   "DISCIPLINAR OPTATIVA (T)",
+   "El curso pretende enseñar los procesos de conceptualizacion, diseño y desarrollo de videojuegos desde la concepción de la idea inicial, hasta la culminación del producto final. Se abordan, de manera conjunta, los aspectos claves de los videojuegos como el tecnico, visual, musical y de jugabilidad."
+  ],
+  [
+   "3011018",
+   "Creación multimedia\nASIGNATURA SIN PROGRAMAR",
+   "3",
+   "DISCIPLINAR OPTATIVA (T)",
+   "En esta asignatura, el/la estudiante adquirirá competencias en la ingeniería aplicada al arte en diferentes formatos digitales."
+  ],
+  [
+   "3011168",
+   "Criptografía\nASIGNATURA SIN PROGRAMAR",
+   "3",
+   "DISCIPLINAR OPTATIVA (T)",
+   "La criptografía es la ciencia y el arte de proteger la información mediante técnicas de cifrado y codificación para que solo las partes autorizadas puedan acceder a ella. Se utiliza para garantizar la confidencialidad, la integridad y la autenticidad de los datos en sistemas de comunicación y almacenamiento. Es esencial para mantener la seguridad en las comunicaciones digitales, como transacciones bancarias en línea, transferencias de datos confidenciales y protección de contraseñas. En esta asignatura se abordan los elementos teóricos de la criptografía pero también se realizan ejercicios prácticos y trabajos para que los estudiantes puedan aplicar los conocimientos adquiridos."
+  ],
+  [
+   "3007869",
+   "CURSOS DE POSGRADO",
+   "6",
+   "TRABAJO DE GRADO (P)",
+   ""
+  ],
+  [
+   "3011019",
+   "Desarrollo web I",
+   "3",
+   "DISCIPLINAR OPTATIVA (T)",
+   "En esta asignatura, el/la estudiante aplicará sus conocimientos en programación y desarrollo de software en general para construir un desarrollo para la web con un enfoque práctico y aplicativo. Recorrerá desde los fundamentos esenciales del protocolo HTTP, pasando por las tecnologías de frontend y backend, para terminar con un conocimiento esencial en la construcción de aplicaciones web fullstack."
+  ],
+  [
+   "3007311",
+   "DINAMICA DE SISTEMAS",
+   "3",
+   "DISCIPLINAR OPTATIVA (T)",
+   "Objetivo: Capacitar al estudiante en el análisis de la estructura y el comportamiento de sistemas mediante el uso de herramientas blandas de la investigación de operaciones, específicamente de la dinámica de sistemas. Objetivos Específicos: Objetivos Específicos: - Desarrollar en el estudiante la capacidad de reconocer los fenómenos de retroalimentación en los procesos de decisión -acción -sistema. - Permitir al estudiante el uso de herramientas para el modelaje de sistemas complejos, altamente caóticos y no-lineales. - Capacitar al estudiante en el uso d software específico para el estudio de problemas de la dinámica de sistemas. Metodología: - Exposiciones magistrales, lecturas y tareas en grupo. Análisis de casos."
+  ],
+  [
+   "3011173",
+   "Diseño de experiencia de usuario\nASIGNATURA SIN PROGRAMAR",
+   "3",
+   "DISCIPLINAR OPTATIVA (T)",
+   "El objetivo del curso es conocer y aplicar el proceso de diseño de productos de software centrado en el usuario: definir, empatizar, idear (plantear soluciones), prototipar y evaluar de manera iterativa haciendo énfasis en la importancia del atributo de calidad accesibilidad. Se realiza un recorrido por las diferentes fases del proceso de diseño centrado en el usuario presentando técnicas para abordar cada una de ellas. Al finalizar el estudiante estará en capacidad de diseñar productos de software centrados en los usuarios potenciales teniendo en cuenta buenas prácticas de accesibilidad."
+  ],
+  [
+   "3007850",
+   "DISEÑO Y CONSTRUCCIÓN DE PRODUCTOS DE SOFTWARE\nASIGNATURA SIN PROGRAMAR",
+   "3",
+   "DISCIPLINAR OPTATIVA (T)",
+   "Objetivo General: Practicar los conocimientos adquiridos en las asignaturas previas en la elaboración de las fases de diseño y construcción de un Sistema Informático consistente con los resultados de las fases de definición y análisis. Objetivos Específicos: - Precisar las dimensiones requeridas para seleccionar el lenguaje y el manejador de bases de datos requerido por la aplicación. - Transformar de manera consistente las especificaciones logradas en las fases previas en un diseño arquitectónico que facilite la construcción de la versión alfa de la aplicación. - Construir la versión alfa de la aplicación, complementando la documentación técnica necesaria para garantizar el mantenimiento futuro de la misma. METODOLOGÍA Y EVALUACIÓN Clases Magistrales. Elaboración de un Trabajo Práctico por entregas. Foros de Discusión."
+  ],
+  [
+   "1000007-M",
+   "ECUACIONES DIFERENCIALES",
+   "4",
+   "FUND. OPTATIVA (O)",
+   "OBJETIVOS: -Modelar por medio de ecuaciones diferenciales algunos sistemas simples y predecir su comportamiento. -Comprender y utilizar las diferentes técnicas analíticas y cualitativas para resolver ecuaciones diferenciales. METODOLOGÍA: La modalidad de cursos magistrales consiste de un sistema integrado de conferencias teóricas, talleres y asesorías. Cada curso magistral tiene dos conferencias teóricas a la semana, de dos horas cada una, y son atendidas por profesores de planta, por monitores académicos de posgrado y en casos excepcionales por docentes ocasionales. El estudiante de un curso magistral tiene la opción de asistir a un taller semanal de dos horas, que sirve de refuerzo a la clase teórica y que está a cargo de un monitor académico de posgrado o de pregrado. Así mismo el estudiante puede ser atendido de manera individual en las asesorías. Las asesorías son brindadas, tanto por los profesores de planta como por los monitores académicos de posgrado y pregrado. En las asesorías el estudiante consulta las dudas teóricas y recibe orientación acerca de los ejercicios que no pudo resolver en su trabajo personal. La asistencia de los estudiantes a las asesorías es opcional."
+  ],
+  [
+   "3006927",
+   "ESTADÍSTICA DESCRIPTIVA Y EXPLORATORIA",
+   "4",
+   "FUND. OPTATIVA (O)",
+   "objetivos. conocer y profundizar en las distintas técnicas de análisis exploratorio de datos, métodos para la recolección de datos, técnicas formales de inferencia estadística y técnicas de regresión y análisis de varianza. A traves de ejemplos reales de distintas disciplinas tales como Economía, Ciencias de la Salud, Ciencias Sociales y Biología entre otras, se exploran formas adecuadas para mirar y analizar datos."
+  ],
+  [
+   "3010651",
+   "Estadística I",
+   "3",
+   "FUND. OBLIGATORIA (B)",
+   "Objetivos: Proporcionar elementos básicos acerca de la teoría de la probabilidad, variables aleatorias y distribuciones de variables aleatorias. Lograr que el estudiante se apropie de las técnicas básicas usadas frecuentemente en el análisis de datos, estimación de parámetros, inferencia estadística y regresión lineal. Metodología: la exposición de los temas es tipo magistral, con ejemplos ilustrativos y computacionales referente a cada uno de temas comentados en clase. Usualmente se usa un paquete estadístico para presentar de manera más adecuada y resumida algunos de los temas que así lo requieren y son base para la realización de trabajos propuestos en la evaluación y en los ejemplos de clase. los profesores ponen a disposición de los estudiantes horarios de atención y asesoría para reforzar los conceptos vistos en clase. asimismo, se cuenta con la ayuda de monitores los cuales tienen como tareas la realización de talleres complementarios y asesoría a estudiantes."
+  ],
+  [
+   "3006915",
+   "ESTADÍSTICA II",
+   "4",
+   "FUND. OPTATIVA (O)",
+   "El curso de Estadística II tiene como objetivo general, conocer y profundizar en los fundamentos básicos, propiedades y aplicaciones de los modelos de regresión lineal y de los elementos del muestreo. El curso tendrá una orientación teórico-práctica, sin mucho rigor matemático."
+  ],
+  [
+   "3009137",
+   "Estadística III",
+   "4",
+   "FUND. OPTATIVA (O)",
+   "El objetivo general es proporcionar los elementos básicos de la teoría de series de tiempo univariadas, lineales y no lineales, e introducir el manejo de software para implementarla, con énfasis en el cálculo de pronósticos y aplicaciones. Programa Resumido: - Introducción al lenguaje R.- Filtros y descomposición por LOESS - Modelos de regresión para la tendencia - Modelado de la estacionalidad -Caracterización y modelación de ciclos: Modelos MA, AR, ARMA. Resumen: modelo de pronóstico con componentes de tendencia, estacionalidad y ciclos. - Tendencia estocástica: Modelos ARIMA. - Modelos SARIMA. Evaluación: trabajos y/o exámenes escritos."
+  ],
+  [
+   "3007741",
+   "ESTRUCTURA DE DATOS",
+   "3",
+   "DISCIPLINAR OBLIGATORIA (C)",
+   "OBJETIVOS: - Presentarle al estudiante los conceptos y técnicas asociadas a la definición de agregados de datos y algoritmos para su manipulación, en contexto de los lenguajes procedí mentales. - Agregados como concepto relativo a la óptica del observador - Operaciones sobre los agregados: constructores y Destructores, Cursor y Navegación, Actualización y Consulta. - Interfaz e implementación: El agregado como un tipo abstracto sobre el que poseen solo las operaciones. - Eficiencia de los algoritmos: Orden y tipicación de los algoritmos (voraces, divide y vencerás, precondicionamiento, probalísticos). - Estructura de datos iteradas y su efecto en las operaciones: listas ordenadas, arboles, arboles de búsqueda, arboles +, estructuras Hash. En el curso se presentan tanto los elementos conceptuales como ejemplos y algoritmos específicos. Los tópicos se presentan con independencia del lenguaje de programación, haciendo énfasis en los aspectos conceptuales y en los aspectos estructurales del diseño. Para los proyectos de programación el estudiante deberá usar el lenguaje C (o C++). Metodología y Evaluación: Se combinarán conferencias magistrales para la presentación de los conceptos y ejemplos básicos, con una serie de talleres dirigidos, orientados a facilitarle al estudiante la elaboración de los proyectos de programación involucrados en el curso. Se propondrá una serie de proyectos de programación orientados a reforzar los conceptos presentados, que deben ser elaborados de forma individual por los estudiantes y discutidos en clases especiales para tal fin. Evaluación: Trabajos: 15% Exámenes: 75% Exámenes cortos: 10%"
+  ],
+  [
+   "3010407",
+   "Estructuración y evaluación de proyectos de ingeniería",
+   "3",
+   "DISCIPLINAR OBLIGATORIA (C)",
+   "El objetivo principal del curso, que utiliza la metodología de aprendizaje basado en proyectos, es desarrollar pensamiento crítico y habilidades para resolver problemas, analizando el entorno y desarrollando el estado del arte del tema a trabajar para plantear soluciones a problemas reales. A través del trabajo en equipo de un proyecto, se desarrolla habilidades profesionales transversales, como comunicación (escrita y oral), toma de decisiones, trabajo en equipo y gestión de proyectos. En las herramientas ambientales, financieras y económicas (AFE) se estudian casos en parejas aleatorias para el desarrollo de habilidades transversales y apropiación de conceptos, se realiza un parcial individual de herramientas financieras para evaluar conceptos. Aporta conocimientos en herramientas de estructuración y evaluación de proyectos (EEP) desde AFE con aspectos técnicos y legales, para evaluar factibilidad y viabilidad de proy. productivos. Objetivos- Identificar, caracterizar y analizar un problema u oportunidad (PO) reales. - Adquirir conocimientos avanzados de gestión y planeación de proy. de ing.- Introducir en el diseño y uso de herramientas para la (EEP) de ing. a nivel AFE. - Evaluar la viabilidad técnica, AFE de proyectos productivos. Autocoevaluación aplicada a la nota final del proyecto (50%), instrumento que permite evaluar trabajo en equipo. Las notas serán las correspondientes al integrante que menos saque. Cada nota se relaciona con trabajo en equipo. PRÁCTICA: el desarrollo de los temas de la asignatura podrá tener como complemento el desarrollo de prácticas extramurales, visitas técnicas, salidas de campo; en la ciudad de Medellín o en los Municipios del departamento de Antioquia; las cuales estarán supeditadas al cumplimiento de los requerimientos definidos por la Universidad Nacional de Colombia. Tendrá una duración de 1 o máximo 2 días según el alcance de la práctica (ap CFM 5/12/2024, Acta 33).Mod % inasistencia de 25 a 20 (ap CFM 11/05/26 acta 13)."
+  ],
+  [
+   "3011417",
+   "Estructuras de Datos Avanzadas\nASIGNATURA SIN PROGRAMAR",
+   "3",
+   "DISCIPLINAR OPTATIVA (T)",
+   "Este curso estudia estructuras de datos y técnicas algorítmicas avanzadas orientadas a la resolución eficiente de consultas complejas sobre arreglos, árboles, cadenas y dominios especializados. Se abordan árboles balanceados y aleatorizados, estructuras augmentadas, técnicas offline, estructuras para consultas por rango y algoritmos avanzados para procesamiento de cadenas. El curso pone énfasis en el análisis de complejidad, el mantenimiento de invariantes y la selección adecuada de estructuras según el problema, integrando teoría rigurosa con implementación práctica. Al finalizar, el estudiante estará en capacidad de transformar problemas complejos en modelos algorítmicos eficientes y de aplicar estructuras avanzadas en contextos como programación competitiva, análisis de datos, geometría computacional y optimización."
+  ],
+  [
+   "1000095",
+   "Examen de clasificación en inglés\nASIGNATURA SIN PROGRAMAR",
+   "0",
+   "NIVELACIÓN (E)",
+   ""
+  ],
+  [
+   "1000017-M",
+   "FÍSICA DE ELECTRICIDAD Y MAGNETISMO",
+   "4",
+   "FUND. OPTATIVA (O)",
+   "OBJETIVOS Generales - Describir aquellos fenómenos físicos que involucren los conceptos de campo y potencial gravitacionales, eléctricos y magnéticos. - Aplicar los conceptos de campo y potencial a casos gravitacionales, eléctricos y magnéticos elementales. Específicos - Calcular campos y/o potenciales eléctricos y gravitacionales de configuraciones elementales. - Calcular campos magnéticos estáticos de configuraciones elementales. - Analizar circuitos resistivos y capacitivos de corriente directa. - Calcular la fuerza electromotriz inducida en situaciones electromagnéticas simples. - Sintetizar las leyes de Maxwell en forma diferencial. METODOLOGÍA Y EVALUACIÓN En la semana habrán tres sesiones de a 2 horas. Una sesión corresponderá a una práctica de laboratorio; las otras dos corresponderán a clases magistrales."
+  ],
+  [
+   "1000020-M",
+   "FÍSICA DE OSCILACIONES, ONDAS Y ÓPTICA",
+   "4",
+   "FUND. OPTATIVA (O)",
+   "OBJETIVOS Generales - Familiarizar al estudiante con los fenómenos ondulatorios. - Construir un cuerpo teórico coherente que permita explicar los fenómenos ópticos. Espeíficos: - Analizar los fundamentos del movimiento oscilatorio. - Generalizar el comportamiento de las ondas mecánicas. - Describir el comportamiento de las ondas electromagnéticas. - Desarrollar los dos modelos clásicos de la luz: teoría de rayos y teoría ondulatoria. METODOLOGÍA Y EVALUACIÓN En la semana habrán tres sesiones de a 2 horas. Una sesión corresponderá a una práctica de laboratorio; las otras dos corresponderán a clases magistrales. Se realizarán cuatro parciales de 20 % cada uno; la actividad realizada en el laboratorio tendrá un valor del 20%."
+  ],
+  [
+   "1000019-M",
+   "FÍSICA MECÁNICA",
+   "4",
+   "FUND. OBLIGATORIA (B)",
+   "OBJETIVOS: Generales: - Desarrollar los conceptos fundamentales de la mecánica Newtoniana y aplicar estos a diversas situaciones típicas de la física. - Desarrollar en los estudiantes capacidad para enfrentar y resolver problemas e iniciarlos en los métodos experimentales de la física. Específicos: - Definir las magnitudes físicas fundamentales y dar una descripción matemática del movimiento de las partículas. - Estudiar el contenido fundamental de las leyes de Newton. - Presentar los conceptos de trabajo y energía con la respectiva ley de conservación de la energía mecánica. - Estudiar la relación entre la cantidad de movimiento y las fuerzas en un sistema de partículas y entre la energía cinética y los trabajos. - Estudiar el equilibrio de un cuerpo rígido e introducir su dinámica de rotación. METODOLOGÍA Y EVALUACIÓN En la semana habrán tres sesiones de a 2 horas. Una sesión corresponderá a una práctica de laboratorio; las otras dos corresponderán a clases magistrales."
+  ],
+  [
+   "3011020",
+   "Fundamentos de analítica",
+   "3",
+   "DISCIPLINAR OBLIGATORIA (C)",
+   "La Analítica se refiere al uso de grandes volúmenes de datos para el análisis y la toma de decisiones en contextos empresariales y de negocios. En esta área confluyen los conocimientos y saberes propios de cuatro grandes áreas de conocimiento: la computación, la estadística, el aprendizaje de máquinas y la investigación de operaciones. En este curso se abordan sus elementos fundamentales de la analítica y se busca que el estudiante desarrolle conocimientos, destrezas y habilidades básicas para la manipulación y modelado de grandes volúmenes de datos y la toma de decisiones."
+  ],
+  [
+   "3010762",
+   "Fundamentos de arquitectura de software",
+   "3",
+   "DISCIPLINAR OPTATIVA (T)",
+   "El curso de Fundamentos de Arquitectura de Software se enfoca en el estudio de las principales estructuras de alto nivel de un sistema, los métodos fundamentales para crearlas y la documentación de las mismas. Estas estructuras son necesarias para obtener requisitos, analizar, diseñar e implementar el sistema de software. Cada estructura debe comprender elementos de software, relaciones entre estos y sus propiedades. Objetivo General: Presentar los aspectos fundamentales de los métodos y propuestas arquitectónicas en el proceso de desarrollo de software. Específico 1: Conocer, evaluar y aplicar las técnicas, métodos, patrones y marcos de trabajo (frameworks) que ayudan en el desarrollo de software. Específico 2: Presentar los aspectos prácticos y relevantes en el diseño de arquitectura para la implementación de software. Para motivar una formación significativa, en el curso se considera la enseñanza mediante ejemplos, casos de estudio, juegos, talleres, tareas, trabajo en equipo, videos, compartir de experiencias y reflexiónes, escenarios conceptualización y discusiónes mediante foros y clases magistrales. Además, evaluaciones parciales."
+  ],
+  [
+   "3007202",
+   "FUNDAMENTOS DE ECONOMÍA",
+   "3",
+   "DISCIPLINAR OPTATIVA (T)",
+   "Descripción: El curso Fundamentos de Economía introduce a los estudiantes en las teorías, debates y problemáticas económicas esenciales, proporcionando herramientas analíticas para interpretar la realidad económica actual. Se fomenta el pensamiento crítico y la argumentación, tanto verbal como escrita, mediante la lectura y análisis de textos fundamentales. A lo largo del curso, se estudian conceptos clave como la oferta y la demanda, el equilibrio de mercado, la elasticidad y los fallos de mercado, así como la teoría del consumidor y del productor para comprender la toma de decisiones económicas. También se analiza el rol del Estado en la economía, su intervención en los mercados y el impacto de las políticas económicas en el desarrollo y el bienestar social. Objetivo: Desarrollar habilidades analíticas para comprender e interpretar la dinámica de los mercados, la toma de decisiones de consumidores y productores, y el impacto de la intervención del Estado en la economía, a través del estudio de modelos macroeconómicos y microeconómicos fundamentales. Además, se busca aplicar estos conceptos en el análisis y debate de problemáticas económicas actuales. Al finalizar, los estudiantes serán capaces de aplicar modelos económicos para evaluar fenómenos económicos en distintos sectores, desde mercados competitivos hasta la regulación estatal y la economía global."
+  ],
+  [
+   "3010334",
+   "Fundamentos de matemáticas",
+   "4",
+   "FUND. OPTATIVA (O)",
+   "Los objetivos principales de este curso son dos: 1. Motivar al estudiante para que se familiarice con los métodos abstractos de razonamiento y de representación de la información. 2. Desarrollar las destrezas matemáticas necesarias para entender y hacer pruebas. Objetivos específicos: Aprender los conceptos básicos de lógica, métodos de prueba, teoría de conjuntos, funciones y relaciones. Es prerrequisito de los cursos de Fundamentos de Matemática Discreta y Fundamentos de Análisis. Nota: Se presenta un programa detallado basado en el libro guía de Epp [Ep] y se sugiere complementarlo con el texto de Bloch. [Bl]. El objetivo es mezclar las dos visiones que presentan estos textos. En particular, al inicio del curso utilizar la metodología de Epp, quien introduce los enteros muy temprano en el curso y de una forma intuitiva, con el fin de hacer las primeras pruebas en el contexto de la teoría de números."
+  ],
+  [
+   "3010524",
+   "Fundamentos de mercadeo",
+   "3",
+   "DISCIPLINAR OPTATIVA (T)",
+   "Esta es una asignatura de pregrado introduce a los estudiantes en los conceptos básicos del marketing, entendido como el proceso mediante el cual las organizaciones identifican necesidades, ofrecen productos o servicios y generan intercambios de valor. Es especialmente útil para ingeniería administrativa, ingeniería industrial y otras ingenierías, ya que permite comprender cómo los procesos se conectan con el cliente y el mercado. También es pertinente para estudiantes de ciencias sociales y ciencias básicas, al aportar herramientas para interpretar el comportamiento del consumidor en contextos cotidianos. Durante el curso, los estudiantes desarrollarán habilidades para reconocer necesidades del mercado, identificar tipos de clientes, comprender conceptos como producto, precio, distribución y comunicación, y analizar información básica para apoyar decisiones. Se busca fortalecer capacidades de observación, análisis sencillo de datos, comunicación y trabajo en equipo, así como actitudes orientadas a la ética, la responsabilidad y la comprensión del entorno. Desde el punto de vista profesional y académico, la asignatura fundamentos de mercadeo es útil para afianzar iniciativas de emprendimiento o desarrollo de nuevos productos o servicios. PRÁCTICA: visitas técnicas y empresariales y prácticas de laboratorio en la ciudad de Medellín, o fuera de la ciudad o en los Municipios del departamento de Antioquia o fuera del departamento de Antioquia las cuales estarán supeditadas al cumplimiento de los requerimientos definidos por la Universidad Nacional de Colombia. Tendrá una duración máxima de una (1) semana."
+  ],
+  [
+   "3010435",
+   "Fundamentos de programación",
+   "3",
+   "DISCIPLINAR OBLIGATORIA (C)",
+   "DESCRIPCION El objetivo de este curso es introducir al estudiante en las técnicas básicas de programación. Busca desarrollar en el estudiante la capacidad el analisis de problemas y su solución empleando algoritmos. Para lograr este objetivo el alumno debe adquirir una serie de conocimientos, capacidades y aptitudes que le permitan enfrentar diversas situciones en relacionadas conb su carrera. OBJETIVO GENERAL Desarrollar en el estudiante la capacidad de analisis necesario para abordar problemas cuya solución pueda ser alcanzada empleando algoritmos. OBJETIVOS ESPECIFICOS 1. Comprender los fundamentos de la programación. 2. Entender los mecanismos de la programación estructurada. 3. Entender el flujo de ejecución de un programa de computador. 4. Analizar problemas y desarrollar su solución mediante algoritmos."
+  ],
+  [
+   "3010408",
+   "Fundamentos de proyectos en ingeniería",
+   "3",
+   "DISCIPLINAR OBLIGATORIA (C)",
+   "El objetivo principal del curso, que utiliza la metodología de aprendizaje basado en proyectos, es desarrollar pensamiento crítico y habilidades para resolver problemas, analizando el entorno y desarrollando el estado del arte del tema a trabajar para plantear soluciones a problemas reales. A través del trabajo en equipo de un proyecto, el estudiante desarrolla habilidades profesionales transversales, tales como comunicación (escrita y oral), toma de decisiones, trabajo en equipo y gestión de proyectos. Objetivos - Conocer y aplicar técnicas de identificación, caracterización y análisis de problemáticas, problemas, necesidades u oportunidades (PNO) en ing. - Plantear y analizar alternativas de solución en ing. - Plantear soluciones en ing. adaptadas a PNO reales y/o locales. - Identificar costos de la propuesta. Temas que aportan conocimiento nuevo para desarrollar capacidades de formulación y ejecución de proyectos: - Marco Lógico. - Introducción al diseño en Ing. - Búsqueda de información relevante. - Toma de decisiones en ing. - Análisis básico de costos. El curso se enmarca en la identificación de una PNO del contexto real, el estudiante tiene la posibilidad de explorar temas de interés. Los proyectos pueden tener diferentes orígenes. Autocoevaluación aplicada a la nota final, instrumento que permite la evaluación entre los integrantes de cada equipo. Las notas serán las correspondientes al integrante que menos saque. Cada nota se relaciona con el trabajo en equipo. PRÁCTICA: el desarrollo de los temas de la asignatura podrá tener como complemento el desarrollo de prácticas extramurales, visitas técnicas, salidas de campo; en la ciudad de Medellín o en los Municipios del departamento de Antioquia; las cuales estarán supeditadas al cumplimiento de los requerimientos definidos por la Universidad Nacional de Colombia.Tendrá una duración de 1 o máx 2 días según el alcance de la práctica(ap CFM 5/12/24 MFM1004-7224 6/12/24).Mod% inasistencia(ap CFM 11/05/26 acta13)"
+  ],
+  [
+   "3011166",
+   "Fundamentos de sistemas de información e inteligencia de negocios",
+   "3",
+   "DISCIPLINAR OPTATIVA (T)",
+   "La asignatura permite al estudiante reconocer los conceptos básicos sobre sistemas de información en las organizaciones, así como manejar herramientas computacionales para realizar inteligencia de negocios a nivel exploratorio y descriptivo, incluyendo elementos de extracción, limpieza y visualización de datos con herramientas como Power BI, Tableu o Google Data Studio, para problemas organizacionales. Modificación del porcentaje máximo de inasistencia pasa de 10 a 20% a partir del periodo académico 2026-2S (aprobado por el Consejo de la Facultad de Minas el 24 de abril de 2026, Acta 11: oficio M-3-FM.1.004-2026-002462 28 de abril de 2026)."
+  ],
+  [
+   "3010391",
+   "Geometría Aplicada\nASIGNATURA SIN PROGRAMAR",
+   "4",
+   "FUND. OPTATIVA (O)",
+   "Se dan las bases de geometría vectorial, afín, euclidiana, proyectiva y diferencial necesarias para aplicaciones en áreas relacionadas con imágenes cómo diseño geométrico asistido por computadora, informática gráfica, realidad aumentada, video juegos, animación etc."
+  ],
+  [
+   "1000008-M",
+   "GEOMETRÍA VECTORIAL Y ANALÍTICA",
+   "4",
+   "FUND. OBLIGATORIA (B)",
+   "OBJETIVOS: 1. Desarrollar destrezas y habilidades en el uso del álgebra vectorial de dos y tres dimensiones y sus aplicaciones a otras ramas de la matemática. Proporcionar los elementos básicos de la teoría de matrices y de la solución de sistemas de ecuaciones lineales. 2. Dibujar e interpretar gráficas de lugares geométricos en el plano y en el espacio. 3. Proporcionar al estudiante los conocimientos básicos para el futuro aprendizaje del cálculo, la física y el álgebra lineal."
+  ],
+  [
+   "3007851",
+   "GESTIÓN DE PROYECTOS DE SOFTWARE\nASIGNATURA SIN PROGRAMAR",
+   "3",
+   "DISCIPLINAR OPTATIVA (T)",
+   "OBJETIVOS Objetivo General: Reconocer los elementos fundamentales que posibilitan la adecuada gestión de proyectos de Software, incluyendo la estimación, planeación, seguimiento y control del riesgo. Objetivos Específicos: - Desarrollar habilidades para realizar la estimación de las tareas en el desarrollo de una aplicación de software. - Comprender los elementos que subyacen a la planeación temporal y de recursos de los proyectos. - Incorporar estrategias para realizar el seguimiento de las tareas sobre una planeación dada, considerando los factores de riesgo que pueden afectar el adecuado desarrollo de la aplicación. METODOLOGÍA Y EVALUACIÓN Clases Magistrales. Elaboración de un Trabajo Práctico por entregas. Evaluaciones. Foros de Discusión. Estudio de Casos."
+  ],
+  [
+   "3010500",
+   "Gestión del talento humano",
+   "3",
+   "DISCIPLINAR OPTATIVA (T)",
+   "OBJETIVO: contribuir al desarrollo de competencias en los Ingenieros para participar en la gestión estratégica del talento humano en las organizaciones, en los nuevos contextos de globalización y competencia. PRÁCTICA: visitas técnicas y empresariales y prácticas de laboratorio en la ciudad de Medellín, o fuera de la ciudad o en los Municipios del departamento de Antioquia o fuera del departamento de Antioquia las cuales estarán supeditadas al cumplimiento de los requerimientos definidos por la Universidad Nacional de Colombia. Tendrá una duración máxima de una (1) semana."
+  ],
+  [
+   "3011419",
+   "Infraestructura de TI\nASIGNATURA SIN PROGRAMAR",
+   "3",
+   "DISCIPLINAR OPTATIVA (T)",
+   "Esta asignatura introduce los fundamentos técnicos de la infraestructura que soporta el desarrollo y despliegue de aplicaciones modernas. El curso aborda los principios de redes de comunicaciones (incluyendo el modelo OSI y TCP/IP), sistemas operativos (con énfasis en entornos Unix/Linux), servidores, virtualización básica y mecanismos de comunicación entre servicios. El estudiante comprenderá cómo interactúan los distintos componentes de infraestructura hardware, red, sistema operativo y servicios para permitir el funcionamiento de aplicaciones web y distribuidas. Se desarrollarán competencias prácticas en configuración básica de redes, administración elemental de servidores Unix, gestión de procesos, servicios, automatización y seguridad inicial, preparando al estudiante para cursos posteriores de computación en la nube, DevOps y arquitectura de software. El enfoque es práctico-conceptual: entender lo que ocurre debajo del código."
+  ],
+  [
+   "3007852",
+   "INGENIERÍA DE REQUISITOS",
+   "3",
+   "DISCIPLINAR OBLIGATORIA (C)",
+   "OBJETIVOS: OBJETIVO GENERAL: Practicar los conocimientos adquiridos en las asignaturas previas en la elaboración de las fases de definición y análisis de un Sistema Informático que solucione los problemas particulares de una organización. OBJETIVOS ESPECÍFICOS: - Identificar el dominio de un problema particular, reconociendo sus problemas y el entorno de la organización. - Conceptualizar una solución informática que tome en consideración los problemas de la organización. - Especificar la solución empleando para ello métodos formales y semiformales. METODOLOGÍA Y EVALUACIÓN: - Clases Magistrales. - Elaboración de un Trabajo Práctico por entregas. - Foros de Discusión."
+  ],
+  [
+   "3007853",
+   "INGENIERÍA DE SOFTWARE",
+   "3",
+   "DISCIPLINAR OBLIGATORIA (C)",
+   "OBJETIVOS: Objetivo General: Desarrollar habilidades de modelado con miras al desarrollo de Soluciones Informáticas a problemas prácticos, empleando para ello un enfoque metodológico. Objetivos Específicos: - Caracterizar los diferentes modelos de UML y otros paradigmas necesarios para la definición, análisis y diseño orientados a objetos de soluciones informáticas. - Emplear los lineamientos teóricos del objetivo anterior en la elaboración del prototipo de una solución informática a un problema planteado. - Garantizar el desarrollo de habilidades para la elaboración de modelos en diferentes métodos de desarrollo."
+  ],
+  [
+   "1000044-M",
+   "INGLÉS I",
+   "3",
+   "NIVELACIÓN (E)",
+   "Se espera que los estudiantes al término de este primer nivel de inglés, puedan comprender textos expositivos cortos relacionados con temáticas de tipo académico y que además, puedan expresar de manera oral y escrita información de tipo personal. Con base en un listado de descriptores predeterminados, el profesor selecciona el material que puede utilizar y ayuda al estudiante a partir del uso de estrategias de aprendizaje, para que poco a poco sea él o ella quien tenga el criterio para saber qué información le sirve, por qué y cómo usarla."
+  ],
+  [
+   "1000048-M",
+   "INGLÉS I - VIRTUAL",
+   "3",
+   "NIVELACIÓN (E)",
+   "Se espera que los estudiantes al término de este primer nivel de inglés, puedan comprender textos expositivos cortos relacionados con temáticas de tipo académico y que además, puedan expresar de manera oral y escrita información de tipo personal. Con base en un listado de descriptores predeterminados, el profesor selecciona el material que puede utilizar y ayuda al estudiante a partir del uso de estrategias de aprendizaje, para que poco a poco sea él o ella quien tenga el criterio para saber qué información le sirve, por qué y cómo usarla."
+  ],
+  [
+   "1000045-M",
+   "INGLÉS II",
+   "3",
+   "NIVELACIÓN (E)",
+   "Se espera que los estudiantes, al término del segundo nivel, puedan comprender textos expositivos y narrativos relacionados con temáticas de tipo académico y de cultura general. Se espera que en términos de comprensión escrita, el estudiante pueda identificar relaciones de temporalidad y secuencia, de contraste y de causa y efecto. Además se espera que puedan expresar de manera oral y escrita información relacionada con la descripción detallada de lugares, de estados de salud, eventos del pasado y planes. A partir de un listado de descriptores predeterminados, el profesor selecciona el material que puede utilizar y ayuda al estudiante, a través del uso de estrategias de aprendizaje, para que poco a poco sea él o ella quien tenga el criterio para saber qué le sirve, por qué y cómo usarlo. Se cuenta con un Centro de Recursos que le brinda tanto a profesores como estudiantes un buen número de recursos para la enseñanza y aprendizaje de la lengua."
+  ],
+  [
+   "1000049-M",
+   "INGLÉS II - VIRTUAL",
+   "3",
+   "NIVELACIÓN (E)",
+   "Se espera que los estudiantes, al término del segundo nivel, puedan comprender textos expositivos y narrativos relacionados con temáticas de tipo académico y de cultura general. Se espera que en términos de comprensión escrita, el estudiante pueda identificar relaciones de temporalidad y secuencia, de contraste y de causa y efecto. Además se espera que puedan expresar de manera oral y escrita información relacionada con la descripción detallada de lugares, de estados de salud, eventos del pasado y planes. A partir de un listado de descriptores predeterminados, el profesor selecciona el material que puede utilizar y ayuda al estudiante, a través del uso de estrategias de aprendizaje, para que poco a poco sea él o ella quien tenga el criterio para saber qué le sirve, por qué y cómo usarlo. Se cuenta con un Centro de Recursos que le brinda tanto a profesores como estudiantes un buen número de recursos para la enseñanza y aprendizaje de la lengua."
+  ],
+  [
+   "1000046-M",
+   "INGLÉS III",
+   "3",
+   "NIVELACIÓN (E)",
+   "Se espera que los estudiantes, al término del tercer nivel, puedan leer y comprender textos auténticos de tipo académico y cultural, en los que, por ejemplo, se narren eventos o se describa un concepto a través del tiempo, se presente información de tipo periodístico, se explique el desarrollo de un fenómeno a través de una línea de relaciones de causa y efecto o se presente de manera sustentada un determinado punto de vista. Además se espera que puedan expresar de manera oral y escrita información relacionada con los conceptos trabajados a partir de la comprensión de lectura, que puedan sustentar su punto de vista y hacer reporte de la información que otras personas les transmitan. Se cuenta con un Centro de Recursos que le brinda tanto a profesores como estudiantes un buen número de recursos para la enseñanza y aprendizaje de la lengua."
+  ],
+  [
+   "1000050-M",
+   "INGLÉS III - VIRTUAL",
+   "3",
+   "NIVELACIÓN (E)",
+   "Se espera que los estudiantes, al término del tercer nivel, puedan leer y comprender textos auténticos de tipo académico y cultural, en los que, por ejemplo, se narren eventos o se describa un concepto a través del tiempo, se presente información de tipo periodístico, se explique el desarrollo de un fenómeno a través de una línea de relaciones de causa y efecto o se presente de manera sustentada un determinado punto de vista. Además se espera que puedan expresar de manera oral y escrita información relacionada con los conceptos trabajados a partir de la comprensión de lectura, que puedan sustentar su punto de vista y hacer reporte de la información que otras personas les transmitan. Se cuenta con un Centro de Recursos que le brinda tanto a profesores como estudiantes un buen número de recursos para la enseñanza y aprendizaje de la lengua."
+  ],
+  [
+   "1000053-M",
+   "INGLÉS III Y IV - INTENSIVO",
+   "6",
+   "NIVELACIÓN (E)",
+   "El objetivo general de los cuatro niveles de lengua en el Programa ALEX es desarrollar la competencia comunicativa en la lengua extranjera elegida por el estudiante (con énfasis en comprensión de lectura) y, paralelamente, su capacidad para tomar decisiones con respecto al proceso de aprendizaje. Se espera que los estudiantes, al término del tercer y cuarto nivel intensivo, puedan leer y comprender textos auténticos de tipo académico y cultural, en los que, por ejemplo, se narren eventos o se describa un concepto a través del tiempo, se presente información de tipo periodístico, se explique el desarrollo de un fenómeno a través de una línea de relaciones de causa y efecto o se presente de manera sustentada un determinado punto de vista. Además se espera que puedan expresar de manera oral y escrita información relacionada con los conceptos trabajados a partir de la comprensión de lectura, que puedan sustentar su punto de vista y hacer reporte de la información que otras personas les transmitan. Igualmente, se espera que puedan leer y comprender textos auténticos de tipo académico con mayor énfasis en reportes de tipo investigativo y argumentativo. Identifican, por lo tanto, los principales aspectos en un reporte de investigación y los argumentos y contra argumentos que aparecen en un ensayo. También participan de manera oral en debates en torno a situaciones de tipo académico y cultural y redactan textos con el rigor que se requiere para expresar su punto de vista con respecto a un tema específico y los diferentes argumentos que lo sustentan. Se cuenta con un Centro de Recursos que le brinda tanto a profesores como estudiantes un buen número de recursos para la enseñanza y aprendizaje de la lengua y que se relacionan directamente con los contenidos que el curso plantea."
+  ],
+  [
+   "1000047-M",
+   "INGLÉS IV",
+   "3",
+   "NIVELACIÓN (E)",
+   "El objetivo general de los cuatro niveles de lengua en el Programa ALEX es desarrollar la competencia comunicativa en la lengua extranjera elegida por el estudiante (con énfasis en comprensión de lectura) y, paralelamente, su capacidad para tomar decisiones con respecto al proceso de aprendizaje. Se espera que los estudiantes, al término del cuarto nivel puedan leer y comprender textos auténticos de tipo académico con mayor énfasis en reportes de tipo investigativo y argumentativo. Identifican, por lo tanto, los principales aspectos en un reporte de investigación y los argumentos y contra argumentos que aparecen en un ensayo. También participan de manera oral en debates en torno a situaciones de tipo académico y cultural y redactan textos con el rigor que se requiere para expresar su punto de vista con respecto a un tema específico y los diferentes argumentos que lo sustentan. Se cuenta con un Centro de Recursos que le brinda tanto a profesores como estudiantes un buen número de recursos para la enseñanza y aprendizaje de la lengua y que se relacionan directamente con los contenidos que el curso plantea."
+  ],
+  [
+   "1000051-M",
+   "INGLÉS IV - VIRTUAL",
+   "3",
+   "NIVELACIÓN (E)",
+   "El objetivo general de los cuatro niveles de lengua en el Programa ALEX es desarrollar la competencia comunicativa en la lengua extranjera elegida por el estudiante (con énfasis en comprensión de lectura) y, paralelamente, su capacidad para tomar decisiones con respecto al proceso de aprendizaje. Se espera que los estudiantes, al término del cuarto nivel puedan leer y comprender textos auténticos de tipo académico con mayor énfasis en reportes de tipo investigativo y argumentativo. Identifican, por lo tanto, los principales aspectos en un reporte de investigación y los argumentos y contra argumentos que aparecen en un ensayo. También participan de manera oral en debates en torno a situaciones de tipo académico y cultural y redactan textos con el rigor que se requiere para expresar su punto de vista con respecto a un tema específico y los diferentes argumentos que lo sustentan. Se cuenta con un Centro de Recursos que le brinda tanto a profesores como estudiantes un buen número de recursos para la enseñanza y aprendizaje de la lengua y que se relacionan directamente con los contenidos que el curso plantea."
+  ],
+  [
+   "3011174",
+   "Integración y despliegue de software",
+   "3",
+   "DISCIPLINAR OPTATIVA (T)",
+   "El objetivo del curso es promover en los estudiantes el desarrollo de productos de software con altos niveles de calidad mediante la incorporación de procesos de integración y entrega continua y estrategias de automatización de pruebas. Esto les permitirá a los equipos de desarrollo de software garantizar la correcta evolución de los productos de software y un adecuado despliegue de los artefactos que los componen, buscando la continuidad del negocio y operación de las organizaciones cliente."
+  ],
+  [
+   "3011420",
+   "Inteligencia Artificial Agéntica\nASIGNATURA SIN PROGRAMAR",
+   "3",
+   "DISCIPLINAR OPTATIVA (T)",
+   "El objetivo principal de esta asignatura es proporcionar a los estudiantes las habilidades y conocimientos fundamentales del paradigma Agentic AI, que les permita diseñar, implementar y evaluar agentes de inteligencia artificial basados en los grandes modelos de lenguaje (LLMs) capaces de planificar tareas, ejecutar acciones en entornos dinámicos, evaluar sus propios resultados y optimizar su desempeño, con el fin de desarrollar sistemas autónomos aplicables a contextos empresariales y tecnológicos reales. Los objetivos específicos son: 1. Comprender los fundamentos teóricos del paradigma Agentic AI y su evolución desde los modelos tradicionales de Procesamiento del Lenguaje Natural (NLP) y los LLMs. 2. Diseñar e implementar arquitecturas formales de agentes inteligentes que integren grandes modelos de lenguaje, herramientas externas, memoria y control de flujo mediante grafos de ejecución. 3. Construir arquitecturas RAG integradas a agentes para mejorar la precisión, el grounding y la reducción de alucinaciones. 4. Implementar mecanismos de automejora que permitan la autoevaluación y mejora iterativa del desempeño del agente. 5. Diseñar sistemas multi-agente con coordinación, delegación de tareas y comunicación estructurada. 6. Evaluar el desempeño de agentes inteligentes mediante métricas 7. Desplegar prototipos funcionales de agentes en entornos controlados"
+  ],
+  [
+   "3010438",
+   "Introducción a la ingeniería de sistemas e informática",
+   "2",
+   "DISCIPLINAR OBLIGATORIA (C)",
+   "DESCRIPCIÓN Esta asignatura busca desarrollar en los participantes una visión general y contextualizada del quehacer de un Ingeniero de Sistemas, mediante la interacción con otros alumnos, profesores y profesionales del área. Adicionalmente, pretende desarrollar capacidad individual y grupal para el desarrollo del proceso de aprendizaje mediante proyectos. OBJETIVO GENERAL Desarrollar en el estudiante una visión general de la ingeniería en sistemas, áreas de desempeño, impacto social e implicaciones actuales y futuras. OBJETIVOS ESPECÍFICOS 1. Conocer la importancia de la profesión de ingeniería de sistemas. 2. Identificar los problemas básicos de la ingeniería de sistemas. 3. Iniciar a los estudiantes en el conocimiento de la metodología de trabajo en ingeniería"
+  ],
+  [
+   "3010476",
+   "Introducción a la inteligencia artificial",
+   "3",
+   "DISCIPLINAR OBLIGATORIA (C)",
+   "El objetivo de la asignatura es ofrecer una introducción a la Inteligencia Artificial: sus fundamentos, áreas de aplicación y problemas que intenta resolver, así como desarrollar un conjunto de las técnicas más usadas en este campo. En particular se estudiarán diferentes sistemas desarrollados en IA, así como modelos representación del conocimiento."
+  ],
+  [
+   "3009151",
+   "Introducción a la Robótica\nASIGNATURA SIN PROGRAMAR",
+   "3",
+   "DISCIPLINAR OPTATIVA (T)",
+   "OBJETIVO GENERAL: este curso introducirá a los estudiantes a los fundamentos, tecnologías y los algoritmos de la robótica. El trabajo se centrará en aspectos computacionales de robots móviles de ruedas. Los temas más importantes será la movilidad, la percepción, y la navegación. Los trabajos durante el curso requerirán de la aplicación de los controladores para los kits de LEGO Mindstorms NXT robot. OBJETIVOS ESPECÍFICOS: (1) Presentar tanto los elementos conceptuales como ejemplos y aplicaciones de la robótica. (2) Introducir los tópicos relacionados con la robótica independiente al tipo de aplicación del mismo, haciendo énfasis en los aspectos conceptuales y en los aspectos teóricos de los mismos. (3) Usar un enfoque teórico-práctico, en el contexto de los diferentes fundamentos de la robótica, a través de ejemplos y cumplimiento de objetivos de trabajo. (se trabajarán en particular el uso de elementos de los kits de LEGO Mindstorms NXT robot al igual que elementos electrónicos propios relacionados con los componentes de un robot básico)."
+  ],
+  [
+   "3010415",
+   "Introducción al análisis de decisiones",
+   "3",
+   "DISCIPLINAR OBLIGATORIA (C)",
+   "Objetivo: Brindar a los estudiantes elementos y herramientas de la teoría moderna de análisis de decisiones, así como diferentes herramientas de software, para enfrentar los procesos de toma de decisión al interior de la organización. Objetivos Específicos - Enseñar las diferencias existentes entre Modelación de Decisiones, Modelación de Incertidumbres y Modelación de Preferencias. - Presentar y discutir los posibles criterios a tener en cuenta en los procesos de toma de decisiones. - Presentar y discutir algunos métodos de análisis multiobjetivo y sus aplicaciones en procesos de toma de decisiones. - Aprender a manejar algunos sistemas soporte a la decisión. Metodología: Exposiciones magistrales presentadas por medio de Video Beam, y copias de las clases y difusión de información vía Internet. Realización de por lo menos, cuatro parciales y dos trabajos"
+  ],
+  [
+   "3006931",
+   "INTRODUCCIÓN AL MANEJO DE DATOS ESTADÍSTICOS",
+   "4",
+   "FUND. OPTATIVA (O)",
+   "Este curso esta diseñado para los estudiantes de primer semetre de la carrera de estadística para que adquieran un panorama general de los tópicos fundamentales de la estadística y para estimular el pensamiento estadístico. Objetivos: 1. Explorar de manera intuitiva los principales tópicos en estadística. 2. Manejar el vocabulario esencial en el contexto estadístico. 3. Realizar trabajos sencillos de experimentación en el contexto de la rigurosidad estadística. 4. Reconocer el uso apropiado de la estadística en contextos reales y distinguirlo del abuso que se puede hacer de la estadística."
+  ],
+  [
+   "3007323",
+   "INVESTIGACIÓN DE MERCADOS",
+   "3",
+   "DISCIPLINAR OPTATIVA (T)",
+   "Esta asignatura introduce a los estudiantes en la investigación de mercados como herramienta de apoyo a la toma de decisiones, enfocándose en el uso de información para comprender clientes, entornos y dinámicas de consumo. Es especialmente relevante para ingeniería administrativa, ingeniería industrial y otras ingenierías, al integrar el análisis de datos con la solución de problemas en contextos reales. Asimismo, es pertinente para estudiantes de ciencias sociales y ciencias básicas, al vincularse con procesos de investigación aplicada en diversos ámbitos. Durante el curso, los estudiantes comprenderán el proceso general de investigación de mercados y su relación con la toma de decisiones, con énfasis en el uso de herramientas digitales, analítica de datos y nuevas tecnologías para la recolección, organización e interpretación de información. Se promoverá el desarrollo de capacidades para interpretar datos provenientes de entornos digitales, reconocer patrones básicos y generar información útil en contextos actuales, incluyendo la realidad colombiana. Su aplicabilidad práctica se refleja en la capacidad de utilizar información para comprender mercados, apoyar decisiones y desarrollar un proyecto aplicado a problemáticas reales, fortaleciendo el perfil del estudiante como usuario de información en entornos tecnológicos y de mercado."
+  ],
+  [
+   "3007324",
+   "INVESTIGACIÓN DE OPERACIONES I",
+   "3",
+   "DISCIPLINAR OBLIGATORIA (C)",
+   "OBJETIVO Proporcionar herramientas avanzadas de investigación de operaciones que le permitan al ingeniero estudiar y planificar sistemas complejos con el fin de plantear alternativas que en lo posible sean óptimas para su adecuado funcionamiento tales como: programación lineal, programación dinámica y programación y control de proyectos."
+  ],
+  [
+   "3007325",
+   "INVESTIGACIÓN DE OPERACIONES II",
+   "3",
+   "DISCIPLINAR OPTATIVA (T)",
+   "OBJETIVOS - Proporcionar herramientas avanzadas en Investigación de Operaciones tales como: cadenas de Markov, Teorías de colas, toma de decisiones e inventarios para la optimización de diseños de procesos productivos y administrativos."
+  ],
+  [
+   "3006825",
+   "Laboratorio de química general",
+   "2",
+   "FUND. OPTATIVA (O)",
+   "OBJETIVOS: Enfatizar determinados conceptos químicos para lo cual se implementa un procedimiento sencillo y claro que les permita comprobar de forma experimental el tema de estudio. Promover un mejor conocimiento y comprensión de la Química y su tecnología, sus productos y métodos, y su importancia e impacto en el mundo actual. Desarrollar la capacidad de analizar, observar e interpretar los resultados, así como, desarrollar habilidades en ele manejo de materiales y equipos de laboratorio. METODOLOGÍA: - El profesor hará una presentación del tema (orientación) sobre la práctica a realizar. - Cada grupo de trabajo estará conformado por dos estudiantes. - La calificación del estudiante se basará: Preinforme (25%), Informe (50%), Examenes (15%) y Trabajo en el laboratorio (10%) El estudiante al llegar al laboratorio debe presentar el preinforme de la práctica a realizar y el informe de la práctica que ya ha realizado. Por lo tanto el estudiante debe leer cuidadosamente la practica que se va a realizar, aclarar dudas a tiempo, realizar el preinforme y llegar puntual al laboratorio."
+  ],
+  [
+   "1000002-M",
+   "LECTO-ESCRITURA",
+   "4",
+   "NIVELACIÓN (E)",
+   "La organización del curso se articula alrededor de cuatro estrategias esenciales orientadas a: 1. Analizar y comprender textos orales y escritos. 2. Aprender a redactar con cohesión y coherencia. 3. Dominar diversos formatos especializados de escritura dirigidos a diferentes públicos. 4. Potenciar la capacidad para hablar en público con seguridad y fluidez; para ello proponemos el siguiente objetivo: asumir actos de responsabilidad frente a los procesos comunicativos, esto es, la lectura y la producción oral y escrita. 5. Fomentar la lectura y escritura, entendiéndolas como actividades mentales complejas y como herramientas fundamentales, para el desempeño adecuado en la vida académica y el desempeño profesional. Se recomienda a los estudiantes que requieran esta nivelación inscribir el curso en la primera o segunda matrícula."
+  ],
+  [
+   "3008171",
+   "LECTO-ESCRITURA\nASIGNATURA SIN PROGRAMAR",
+   "4",
+   "NIVELACIÓN (E)",
+   "La organización del curso se articula alrededor de cuatro estrategias esenciales orientadas a: 1. Analizar y comprender textos orales y escritos. 2. Aprender a redactar con cohesión y coherencia. 3. Dominar diversos formatos especializados de escritura dirigidos a diferentes públicos. 4. Potenciar la capacidad para hablar en público con seguridad y fluidez; para ello se propone asumir actos de responsabilidad frente a los procesos comunicativos, esto es, la lectura y la producción oral y escrita. 5. Fomentar la lectura y escritura, entendiéndolas como actividades mentales complejas y como herramientas fundamentales, para el desempeño adecuado en la vida académica y el desempeño profesional."
+  ],
+  [
+   "1000001-M",
+   "MATEMÁTICAS BÁSICAS",
+   "4",
+   "NIVELACIÓN (E)",
+   "OBJETIVOS: Ofrecer al alumno con una formación matemática deficiente la oportunidad de asumir sus cursos posteriores en mejores condiciones, lo que puede de paso bajar los índices de repitencia a nivel de primer semestre. Presentar elementos básicos de lógica que permitan al estudiante incorporar formalismo y validez a sus argumentos. Desarrollar habilidades básicas para el manejo de operaciones aritméticas y entre conjuntos Lograr un manejo adecuado de las expresiones algebraicas. Familiarizar al alumno con la noción de función, su representación gráfica e interpretación, y trabajar con algunas funciones fundamentales tales como las lineales, cuadráticas, exponenciales, logarítmicas y trigonométricas. Repasar elementos de la geometría euclidiana básica y de la trigonometría elemental. METODOLOGÍA: La modalidad de cursos magistrales consiste de un sistema integrado de conferencias teóricas, talleres y asesorías. Cada curso magistral tiene dos conferencias teóricas a la semana, de dos horas cada una, y son atendidas por profesores de planta, por monitores académicos de posgrado y en casos excepcionales por docentes ocasionales. El estudiante de un curso magistral tiene la opción de asistir a un taller semanal de dos horas, que sirve de refuerzo a la clase teórica y que está a cargo de un monitor académico de posgrado o de pregrado. Así mismo el estudiante puede ser atendido de manera individual en las asesorías. Las asesorías son brinadadas, tanto por los profesores de planta como por los monitores académicos de posgrado y pregrado. En las asesorías el estudiante consulta las dudas teóricas y recibe orientación acerca de los ejercicios que no pudo resolver en su trabajo personal. La asistencia de los estudiantes a las asesorías es opcional."
+  ],
+  [
+   "3008170",
+   "MATEMÁTICAS BÁSICAS\nASIGNATURA SIN PROGRAMAR",
+   "4",
+   "NIVELACIÓN (E)",
+   "OBJETIVOS: Ofrecer al alumno con una formación matemática deficiente la oportunidad de asumir sus cursos posteriores en mejores condiciones, lo que puede de paso bajar los índices de repitencia a nivel de primer semestre. Presentar elementos básicos de lógica que permitan al estudiante incorporar formalismo y validez a sus argumentos. Desarrollar habilidades básicas para el manejo de operaciones aritméticas y entre conjuntos Lograr un manejo adecuado de las expresiones algebraicas. Familiarizar al alumno con la noción de función, su representación gráfica e interpretación, y trabajar con algunas funciones fundamentales tales como las lineales, cuadráticas, exponenciales, logarítmicas y trigonométricas. Repasar elementos de la geometría euclidiana básica y de la trigonometría elemental. METODOLOGÍA: La modalidad de cursos magistrales consiste de un sistema integrado de conferencias teóricas, talleres y asesorías. Cada curso magistral tiene dos conferencias teóricas a la semana, de dos horas cada una, y son atendidas por profesores de planta, por monitores académicos de posgrado y en casos excepcionales por docentes ocasionales. El estudiante de un curso magistral tiene la opción de asistir a un taller semanal de dos horas, que sirve de refuerzo a la clase teórica y que está a cargo de un monitor académico de posgrado o de pregrado. Así mismo el estudiante puede ser atendido de manera individual en las asesorías. Las asesorías son brinadadas, tanto por los profesores de planta como por los monitores académicos de posgrado y pregrado. En las asesorías el estudiante consulta las dudas teóricas y recibe orientación acerca de los ejercicios que no pudo resolver en su trabajo personal. La asistencia de los estudiantes a las asesorías es opcional."
+  ],
+  [
+   "3006906",
+   "MATEMÁTICAS DISCRETAS",
+   "4",
+   "FUND. OBLIGATORIA (B)",
+   "Objetivos generales: 1. Motivar al estudiante para que se familiarice con los métodos abstractos de razonamiento y de representación de la información. 2. Refinar la destreza matemática de los estudiantes, especialmente su habilidad para entender y escribir demostraciones y dividir problemas grandes en partes más manejables. 3. Mejorar el razonamiento matemático a través del estudio de estructuras discretas y análisis combinatorio y preparación de algoritmos. Objetivos específicos: 1. Introducir los primeros elementos de matemática discreta que permiten formar modelos y herramientas para analizar fenómenos del mundo real, que no pueden ser estudiados utilizando métodos del cálculo y el análisis. 2. Preparar al estudiante para la solución de problemas y prueba de algoritmos utilizando métodos que son apropiados para el uso del computador. 3. Destacar el papel de la teoría de grafos en la matemática y la informática. 4. Preparar al estudiante en métodos de demostración, entre los que se destaca la inducción matemática"
+  ],
+  [
+   "3006905",
+   "MATEMÁTICAS ESPECIALES",
+   "4",
+   "FUND. OPTATIVA (O)",
+   "En esta asignatura se estudian los problemas fundamentales de la física matemática (problemas de frontera que involucran ecuaciones diferenciales parciales) con el fin de que el estudiante esté en capacidad de formular modelos matemáticos apropiados para resolver problemas relacionados con su especialidad. Se pretende también que el estudiante alcance cierta destreza en la solución de los problemas asociados a dichos modelos. Este curso se dictará siguiendo la modalidad de Clases Magistrales en la cual se combinan conferencias teóricas, talleres y asesorías individuales. El estudiante debe tener presente que cada una de estas componentes es esencial en la metodología. Por lo tanto se espera que asista una vez por semana a los talleres programados y, regularmente, a las asesorías."
+  ],
+  [
+   "3006907",
+   "MÉTODOS NUMÉRICOS",
+   "4",
+   "FUND. OPTATIVA (O)",
+   "OBJETIVOS: Conseguir una comprensión integral de los métodos numéricos que incluya los teoremas en los que se basan, la forma como se definen y como se calcula con ellos en el computador. Utilizar MATLAB como herramienta principal para la computación. METODOLOGÍA: La modalidad de cursos magistrales consiste de un sistema integrado de conferencias teóricas, talleres y asesorías. Cada curso magistral tiene dos conferencias teóricas a la semana, de dos horas cada una, y son atendidas por profesores de planta, por monitores académicos de posgrado y en casos excepcionales por docentes ocasionales. El estudiante de un curso magistral tiene la opción de asistir a un taller semanal de dos horas, que sirve de refuerzo a la clase teórica y que está a cargo de un monitor académico de posgrado o de pregrado. Así mismo el estudiante puede ser atendido de manera individual en las asesorías. Las asesorías son brindadas, tanto por los profesores de planta como por los monitores académicos de posgrado y pregrado. En las asesorías el estudiante consulta las dudas teóricas y recibe orientación acerca de los ejercicios que no pudo resolver en su trabajo personal. La asistencia de los estudiantes a las asesorías es opcional."
+  ],
+  [
+   "3011175",
+   "Optimización heurística",
+   "3",
+   "DISCIPLINAR OPTATIVA (T)",
+   "Este curso brinda las herramientas conceptuales, algorítmicas y computacionales para hallar soluciones satisfactorias (no necesariamente óptimas) a problemas de optimización que, por su naturaleza combinatoria, no convexa, de gran tamaño o no bien definida, no pueden ser resueltos en un tiempo computacional aceptable por los métodos matemáticos y de investigación de operaciones tradicionales."
+  ],
+  [
+   "3010684",
+   "Práctica de Extensión",
+   "6",
+   "TRABAJO DE GRADO (P)",
+   "Asignatura de Carácter especial en la que le estudiante fortalece, aplica plica, emplea y desarrolla su capacidad investigativa, su creatividad y disciplina de trabajo en el tratamiento de un problema específico, mediante la aplicación de los conocimientos y métodos adquiridos en el desarrollo del plan de estudios. Tiene como objetivo fomentar la autonomía en la realización de trabajos científicos, científico-técnicos y de creación propios de su disciplina o profesión."
+  ],
+  [
+   "3011176",
+   "Procesamiento de lenguaje natural",
+   "3",
+   "DISCIPLINAR OPTATIVA (T)",
+   "El curso aborda la representación del lenguaje humano como un sistema computacional para ser empleado en tareas como la extracción de información, traducción, o el desarrollo de agentes conversacionales (chatBots). El campo del procesamiento de lenguaje natural (NPL, por sus siglas en inglés) o Computación Lingüística integra áreas como el aprendizaje de maquina (aprendizajes supervisados y redes neuronales) con la lingüística (sintaxis, semántica). El curso revisa diferentes modelos de lenguaje (probabilísticos, N-gram, neuronales), el análisis de sintaxis y semántico, así como aplicaciones del NPL (extracción de información, traducción, y una introducción a agentes conversacionales). El curso esta dirigido a estudiantes de pregrado o posgrado que dominen un lenguaje de programación de alto nivel, tengan conocimientos previos en teorías de lenguaje de programación (expresiones regulares), y conocimientos básicos de aprendizaje supervisado y redes neuronales."
+  ],
+  [
+   "3007744",
+   "PROGRAMACIÓN ORIENTADA A OBJETOS",
+   "3",
+   "DISCIPLINAR OBLIGATORIA (C)",
+   "OBJETIVOS: 1.1 GENERAL: Presentar al estudiante los conceptos y técnicas asociados al desarrollo de aplicaciones informáticas, con base en el paradigma de los objetos. 1.2 ESPECÍFICOS: - Presentar tanto los elementos conceptuales como ejemplos y aplicaciones del paradigma de los objetos. - Introducir los tópicos relacionados con el paradigma de los objetos con independencia del lenguaje de programación, haciendo énfasis en los aspectos conceptuales y en los aspectos arquitectónicos del diseño. - Usar el paradigma de los objetos, en el contexto de los diferentes modelos lingüísticos, a través de ejemplos y cumplimiento de objetivos de trabajo. (se trabajarán en particular el lenguaje C++ -Microsoft Visual C++- y el lenguaje SMALLTALK)."
+  ],
+  [
+   "3010439",
+   "Proyecto Integrado de Ingeniería",
+   "4",
+   "DISCIPLINAR OBLIGATORIA (C)",
+   "El objetivo principal de este curso, que utiliza la metodología de aprendizaje basado en proyectos, es desarrollar en el estudiante pensamiento crítico y habilidades para resolver problemas, mediante el análisis del entorno y la búsqueda del estado del arte en el tema a desarrollar, y plantear soluciones sostenibles a problemas reales. A través del trabajo en un proyecto de equipo, y del conocimiento de otros proyectos, el estudiante también desarrolla habilidades profesionales transversales, tales como la comunicación (escrita y oral), la toma de decisiones, el trabajo en equipo y la gestión de proyectos. Objetivos del curso. - Formular un proyecto de ingeniería dirigido a la solución de un problema real o al aprovechamiento de una oportunidad. - Adquirir habilidades de gestión y planeación de proyectos de ingeniería. - Adquirir conocimientos sobre métodos, estrategias y técnicas para el diseño en ingeniería. - Proponer y desarrollar una solución real aplicando conceptos de diseño en ingeniería a nivel técnico, ambiental y financiero. - Evaluar la viabilidad técnica, financiera y ambiental mediante técnicas de análisis, modelos y prototipos de funcionamiento. Autocoevaluación aplicada a la nota final del proyecto (100%), se aplicará un instrumento que permita la evaluación entre los integrantes del grupo y los equipos conformados a su interior. Las notas del equipo serán las correspondientes al integrante que menos saque. Cada nota es relacionada con el trabajo en equipo. PRÁCTICA: el desarrollo de los temas de la asignatura podrá tener como complemento el desarrollo de prácticas extramurales, visitas técnicas, salidas de campo; en la ciudad de Medellín o en los Municipios del departamento de Antioquia; las cuales estarán supeditadas al cumplimiento de los requerimientos definidos por la Universidad Nacional de Colombia. Tendrá una duración de 1 o máximo 2 días según el alcance de la práctica (CFM 5/12/24, Acta 33).Mod% inasistencia 25 a 20 (CFM 11/05/26 acta 13)"
+  ],
+  [
+   "3006829",
+   "Química general",
+   "3",
+   "FUND. OPTATIVA (O)",
+   "OBJETIVOS: 1) Adquirir conciencia de la Química como ciencia básica y soporte de diversas asignaturas profesionales, como también de numerosos procesos científicos y tecnológicos. 2) Propiciar el desarrollo de aptitudes y destrezas que permitan al estudiante explicar los fenómenos naturales con base en los principios de la química y de otras ciencias relacionadas con ella. 3) Adquirir conocimientos de la estructura atómica y molecular que permitan relacionarlos con las propiedades de la materia. METODOLOGÍA Y EVALUACIÓN: El profesor hará una presentación del tema mediante clases magistrales. La evaluación del estudiante se basará en: 1) Tres parciales de dos (2) horas cada uno, organizados por Escuela (25% c/u). 2) Pruebas cortas de seguimiento (mínimo tres quizzes) (25%)."
+  ],
+  [
+   "3009150",
+   "Redes Neuronales Artificiales y Algoritmos Bio-Inspirados",
+   "3",
+   "DISCIPLINAR OPTATIVA (T)",
+   "Presentar el paradigma de los sistemas conexionistas y los conceptos básicos necesarios para realizar aplicaciones exitosas de esta herramienta a problemas reales. El estudiante adquirirá el conocimiento suficiente para: lograr un entendimiento adecuado del paradigma, de tal forma que alcance una visión global que enmarque los tópicos objeto del curso y los conocimientos ya adquiridos en otras materias; identificar los aspectos fundamentales que deben considerarse para solucionar exitosamente un problema usando esta herramienta que le brinda la Inteligencia Artificial; lograr un entendimiento adecuado del proceso de desarrollo de soluciones computarizadas usando las herramientas presentadas; realizar una evaluación e integración efectivas de las consideraciones cuantitativas y cualitativas de las distintas herramientas. El estudiante dispondrá de las destrezas, habilidades y la experiencia suficiente para: analizar problemas relativamente complejos y determinar si es posible usar las herramientas presentadas como técnicas de solución; identificar los aspectos claves para realizar una solución exitosa; determinar los requerimientos de información para la solución de los problemas; usar adecuadamente las distintas metodologías presentadas; desarrollar prototipos de sistemas para la solución de problemas."
+  ],
+  [
+   "3007595",
+   "REDES TELEINFORMATICAS I",
+   "4",
+   "DISCIPLINAR OPTATIVA (T)",
+   "Este curso introduce la arquitectura, funciones, componentes y modelos de Internet y otras redes de computadores. Utiliza los modelos por capas OSI y TCP para examinar la naturaleza y roles de protocolos y servicios en las capas de aplicación, red, enlace de datos y física. Los principios y estructura del direccionamiento IP y las bases de conceptos, medios y operaciones de Ethernet son dados como base del curso. Los laboratorios utilizan un modelo Internet para analizar datos reales sin afectar el desempeño de la red. Actividades en el software Packet Tracer ayudan a analizar la operación de la red y de diferentes protocolos, además de construir pequeños ambientes simulados de redes. Al final del curso, los estudiantes construyen simples topologías LAN aplicando los conceptos básicos de cableado, realizando configuraciones básicas en dispositivos como switches y routers, así como la implementación de esquemas de direccionamiento. Modificación del porcentaje máximo de inasistencia a partir del periodo académico 2026-2S \"pasa de 20 a 25\". (Aprobado por el Consejo de la Facultad de Minas el 25 de mayo de 2026, Acta 14: oficio M-3-FM.1.004-2026-003111 del 26 de mayo de 2026)."
+  ],
+  [
+   "3007596",
+   "REDES TELEINFORMATICAS II",
+   "4",
+   "DISCIPLINAR OPTATIVA (T)",
+   "Este curso describe la arquitectura, componentes y operación de enrutadores, y explica los principios de enrutamiento y los protocolos asociados. Los estudiantes analizan, configuran, verifican y soluciona problemas con los principales protocolos de enrutamiento RIPv1, RIPv2, EIGRP y OSPF. Al finalizar el curso, los estudiantes estará capacitados para reconocer problemas acerca de enrutamiento. Cada capítulo encamina a los estudiantes a través de laboratorios que presentan configuraciones, implementaciones y solución de problemas. Las actividades realizadas en el software Packet Tracer refuerzan los conceptos vistos y permiten a los estudiantes los procesos de enrutamiento que pueden ser difíciles de entender. Modificación del porcentaje máximo de inasistencia a partir del periodo académico 2026-2S \"pasa de 20 a 21\". (Aprobado por el Consejo de la Facultad de Minas el 25 de mayo de 2026, Acta 14: oficio M-3-FM.1.004-2026-003111 del 26 de mayo de 2026)."
+  ],
+  [
+   "3007597",
+   "REDES TELEINFORMATICAS III",
+   "4",
+   "DISCIPLINAR OPTATIVA (T)",
+   "Este curso da un acercamiento teórico-práctico para aprender las tecnologías y protocolos necesarios para diseñar e implementar una red conmutada convergente. Los estudiantes aprenderán acerca del modelo jerárquico de diseño de redes y de cómo seleccionar los dispositivos para cada capa. Este curso explica como configurar un switch para funcionalidad básica, y de cómo implementar VLAN, VTP, y enrutamiento inter-VLAN en una red convergente. Las diferentes implementaciones de STP en una red convergente son presentadas, y los estudiantes desarrollan el conocimiento y habilidades necesarias para implementar WLAN en una red a escala pequeña y mediana."
+  ],
+  [
+   "3007865",
+   "REDES Y TELECOMUNICACIONES I",
+   "3",
+   "DISCIPLINAR OBLIGATORIA (C)",
+   "OBJETIVO GENERAL: Al finalizar el curso, el estudiante estará en capacidad de distinguir las distintas tipologías de redes para comunicar varios computadores y aplicar técnicas para desarrollar aplicaciones que utilicen una red; teniendo en cuenta las distintas arquitecturas en cada capa o nivel de abstracción. OBJETIVOS ESPECIFICOS: - Identificar los elementos involucrados en una red de computadores. - Diferenciar las capas o niveles para el establecimiento de una red. - Diseñar redes de telecomunicaciones. - Detectar y resolver problemas en la comunicación de datos entre dos máquinas conectadas."
+  ],
+  [
+   "3011034",
+   "Servicios en la nube",
+   "3",
+   "DISCIPLINAR OPTATIVA (T)",
+   "En esta asignatura, el/la estudiante aprenderá los conceptos básicos de la computación en la nube y llevará a cabo ejercicios prácticos en el contexto de los principales proveedores del mercado."
+  ],
+  [
+   "3007331",
+   "SIMULACIÓN DE SISTEMAS",
+   "3",
+   "DISCIPLINAR OBLIGATORIA (C)",
+   "OBJETIVOS: El objetivo general está compuesto por dos partes. En su primera parte se estudia la simulación de eventos discretos, sus fundamentos, aspectos metodológicos generales y un buen número de aplicaciones, casos y ejemplos; además, se exponen los elementos básicos de software específico para la simulación discreta SIMUL8. En su segunda parte se presentan otras aproximaciones para la simulación con Dinámica de Sistemas y Simulación Basada en Agentes."
+  ],
+  [
+   "3007872",
+   "SISTEMAS COMPLEJOS",
+   "3",
+   "DISCIPLINAR OPTATIVA (T)",
+   "OBJETIVOS Desarrollar habilidades para analizar los comportamientos de los sistemas a partir de la intuición y a partir de herramientas matemáticas cualitativas bajo condiciones variables y de no linealidad. PROGRAMA RESUMIDO Qué es complejidad. Algunos conceptos relacionados con la complejidad. Complejidad en la naturaleza. Aproximación al modelamiento de la complejidad. Algunas suposiciones y sus efectos. Análisis cualitatitivo y análisis de estabilidad de sistemas de ecuaciones diferenciales. Atractores y caos. Análisis de bifurcaciones y escalas de tiempo. Fractales. Algunos conceptos relacionados. Medidas y Dimensiones. Multifractales en la práctica. Fractales en los sistemas aleatorios. Autómatas celulares. Presentación e historia. Definiciones relacionadas. Aspectos teóricos, computación y dinámica de un autómata celular. Aplicaciones. Simulación basada en Agentes. Definición. Propiedades de los agentes. Técnicas de programación. Comparación entre la simulación basada en ecuaciones frente a simulación basada en agentes. Ejemplos y aplicaciones."
+  ],
+  [
+   "3007867",
+   "SISTEMAS OPERATIVOS",
+   "3",
+   "DISCIPLINAR OBLIGATORIA (C)",
+   "OBJETIVO GENERAL: Ofrecer a los alumnos una descripción, lo más detallada posible, de los conceptos fundamentales, estructura y funcionamiento de los sistemas operativos de computadores. OBJETIVOS ESPECÍFICOS: - Definir qué es un sistema operativo y los servicios que debe proporcionar. - Diferenciar los elementos básicos que componen un sistema operativo, cuáles operaciones se pueden realizar con ellos y su correspondencia con los elementos básicos de un computador como el procesador, la memoria RAM y los discos. - Capacitar al alumno como usuario y como programador en el entorno del sistema."
+  ],
+  [
+   "3007506",
+   "SUFICIENCIA IDIOMA ALEMÁN\nASIGNATURA SIN PROGRAMAR",
+   "12",
+   "NIVELACIÓN (E)",
+   ""
+  ],
+  [
+   "3007507",
+   "SUFICIENCIA IDIOMA FRANCÉS\nASIGNATURA SIN PROGRAMAR",
+   "12",
+   "NIVELACIÓN (E)",
+   ""
+  ],
+  [
+   "3007508",
+   "SUFICIENCIA IDIOMA INGLÉS\nASIGNATURA SIN PROGRAMAR",
+   "12",
+   "NIVELACIÓN (E)",
+   ""
+  ],
+  [
+   "3007509",
+   "SUFICIENCIA IDIOMA ITALIANO\nASIGNATURA SIN PROGRAMAR",
+   "12",
+   "NIVELACIÓN (E)",
+   ""
+  ],
+  [
+   "3007510",
+   "SUFICIENCIA IDIOMA JAPONÉS\nASIGNATURA SIN PROGRAMAR",
+   "12",
+   "NIVELACIÓN (E)",
+   ""
+  ],
+  [
+   "3007511",
+   "SUFICIENCIA IDIOMA PORTUGUÉS\nASIGNATURA SIN PROGRAMAR",
+   "12",
+   "NIVELACIÓN (E)",
+   ""
+  ],
+  [
+   "3010425",
+   "Teoría administrativa y organizacional",
+   "3",
+   "DISCIPLINAR OPTATIVA (T)",
+   "OBJETIVOS CENTRALES DEL CURSO : 1) Reflexionar sobre elementos asociados al concepto de organización social, a su estructura y su dinámica tanto interna como externa. 2) Estudiar la evolución de la teoría general de la administración . 3) Realizar un acercamiento a la noción de proceso administrativo . La metodología que se propone incluye las siguientes actividades : 1) Actividades con énfasis en la elaboración y manejo significativo de los conceptos . 2) Lectura y discusión de textos propuestos . 3) Exposición del profesor y los participantes . 4) Análisis crítico sobre los conceptos organización y sus principios, la teoría general de la administración y el proceso administrativo, todos relacionados con el contenido del curso . 5) Actividades de aplicación a la práctica del profesional . 6) Elaboración de un trabajo práctico en organizaciones, aplicando los contenidos tratados durante el curso. 7) Actividades de auto evaluación (reflexión personal sobre la planeación y desarrollo de las actividades; evaluación de los logros individuales). PRACTICA: visitas técnicas y empresariales y prácticas de laboratorio en la ciudad de Medellín, o fuera de la ciudad o en los Municipios del departamento de Antioquia o fuera del departamento de Antioquia las cuales estarán supeditadas al cumplimiento de los requerimientos definidos por la Universidad Nacional de Colombia. Tendrá una duración máxima de una (1) semana."
+  ],
+  [
+   "3010426",
+   "Teoría de lenguajes de programación",
+   "3",
+   "DISCIPLINAR OBLIGATORIA (C)",
+   "Descripción y Objetivos: Este curso tiene como objetivo general el desarrollo de conocimientos, habilidades y destrezas para el diseño e implementación de prototipos sencillos de intérpretes, compiladores y traductores. El curso es teórico-práctico. Al finalizar este curso, el estudiante estará en capacidad de: describir la operación detallada y la teoría subyacente de las principales partes de un compilador o intérprete; diseñar e implementar las componentes (analizares léxico, sintáctico y semántico; máquina virtual, generador de código) de un intérprete para un lenguaje de programación básico. Conceptos previos necesarios: En esta asignatura se utilizan conocimientos, habilidades y destrezas previamente desarrolladas en cursos previos de fundamentación, entre las que se incluyen: el diseño, implementación y depuración de programas en un lenguaje de programación (preferiblemente Python), gestión de estructuras de datos y recursión."
+  ],
+  [
+   "3009583",
+   "Teoría y Métodos de la Ingeniería de Software\nASIGNATURA SIN PROGRAMAR",
+   "3",
+   "DISCIPLINAR OPTATIVA (T)",
+   "OBJETIVO GENERAL: Definir y especificar los elementos que subyacen a cualquier método y práctica en ingeniería de software. OBJETIVOS ESPECIFICOS: - Establecer los elementos transversales que sirven para explicar los métodos y las prácticas en ingeniería de software y que hacen parte del núcleo de esa disciplina. - Generar las habilidades específicas para representar cualquier método y sus prácticas en el núcleo de la ingeniería de software. - Especificar cualquier método y sus prácticas en términos del lenguaje formal que subyace el núcleo de la ingeniería de software. - Reconocer y evaluar las herramientas que se emplean para elaborar representaciones del núcleo de la ingeniería de software. METODOLOGÍA Y EVALUACIÓN : Clases Magistrales Elaboración de un Trabajo Práctico por entregas Foros de Discusión Juegos basados en experiencias"
+  ],
+  [
+   "3011418",
+   "Testing de software",
+   "3",
+   "DISCIPLINAR OPTATIVA (T)",
+   "Este curso introduce los principios, técnicas y herramientas modernas del testing de software, cubriendo pruebas manuales, automatizadas y prácticas de aseguramiento de calidad dentro del ciclo de vida del software. Los estudiantes aprenderán a: Diseñar estrategias de prueba. Construir casos de prueba y suites de pruebas automatizadas. Integrar testing en pipelines de CI/CD. Aplicar pruebas en arquitecturas modernas (API, microservicios, aplicaciones web). Utilizar Inteligencia Artificial para apoyar el testing. El curso combina fundamentos teóricos con práctica intensiva basada en proyectos reales."
+  ],
+  [
+   "3007868",
+   "TRABAJO DE GRADO",
+   "6",
+   "TRABAJO DE GRADO (P)",
+   ""
+  ],
+  [
+   "3007862",
+   "VISIÓN ARTIFICIAL",
+   "3",
+   "DISCIPLINAR OPTATIVA (T)",
+   "El objetivo general de la asignatura es introducir al alumno en los aspectos fundamentales de la Visión Artificial y su problemática, así como proporcionar métodos y soluciones en dicho campo, haciendo énfasis en los aspectos prácticos de esta materia. El alumno después de cursar la asignatura debe: - Conocer las etapas de un sistema de visión artificial (SVA). - Entender la problemática y estudiar las técnicas fundamentales de las diferentes etapas (preprocesamiento, segmentación, extracción de características y reconocimiento), seguidas del análisis automático de imágenes digitales. - Ser capaz de aplicar las técnicas estudiadas para resolver problemas reales de interés práctico en visión artificial."
+  ]
+ ]
+}

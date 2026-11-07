@@ -1,0 +1,571 @@
+{
+ "umbral": 0.1186,
+ "f1": 0.8421,
+ "curva": [
+  {
+   "umbral": 0.0568,
+   "f1": 0.717,
+   "tp": 19,
+   "fp": 15,
+   "fn": 0
+  },
+  {
+   "umbral": 0.0609,
+   "f1": 0.7308,
+   "tp": 19,
+   "fp": 14,
+   "fn": 0
+  },
+  {
+   "umbral": 0.062,
+   "f1": 0.7451,
+   "tp": 19,
+   "fp": 13,
+   "fn": 0
+  },
+  {
+   "umbral": 0.0648,
+   "f1": 0.72,
+   "tp": 18,
+   "fp": 13,
+   "fn": 1
+  },
+  {
+   "umbral": 0.0717,
+   "f1": 0.7347,
+   "tp": 18,
+   "fp": 12,
+   "fn": 1
+  },
+  {
+   "umbral": 0.0769,
+   "f1": 0.75,
+   "tp": 18,
+   "fp": 11,
+   "fn": 1
+  },
+  {
+   "umbral": 0.0817,
+   "f1": 0.766,
+   "tp": 18,
+   "fp": 10,
+   "fn": 1
+  },
+  {
+   "umbral": 0.0878,
+   "f1": 0.7826,
+   "tp": 18,
+   "fp": 9,
+   "fn": 1
+  },
+  {
+   "umbral": 0.0958,
+   "f1": 0.7556,
+   "tp": 17,
+   "fp": 9,
+   "fn": 2
+  },
+  {
+   "umbral": 0.1033,
+   "f1": 0.7727,
+   "tp": 17,
+   "fp": 8,
+   "fn": 2
+  },
+  {
+   "umbral": 0.1048,
+   "f1": 0.7442,
+   "tp": 16,
+   "fp": 8,
+   "fn": 3
+  },
+  {
+   "umbral": 0.1058,
+   "f1": 0.7619,
+   "tp": 16,
+   "fp": 7,
+   "fn": 3
+  },
+  {
+   "umbral": 0.1066,
+   "f1": 0.7805,
+   "tp": 16,
+   "fp": 6,
+   "fn": 3
+  },
+  {
+   "umbral": 0.1106,
+   "f1": 0.8,
+   "tp": 16,
+   "fp": 5,
+   "fn": 3
+  },
+  {
+   "umbral": 0.1161,
+   "f1": 0.8205,
+   "tp": 16,
+   "fp": 4,
+   "fn": 3
+  },
+  {
+   "umbral": 0.1186,
+   "f1": 0.8421,
+   "tp": 16,
+   "fp": 3,
+   "fn": 3
+  },
+  {
+   "umbral": 0.12,
+   "f1": 0.8108,
+   "tp": 15,
+   "fp": 3,
+   "fn": 4
+  },
+  {
+   "umbral": 0.1254,
+   "f1": 0.7778,
+   "tp": 14,
+   "fp": 3,
+   "fn": 5
+  },
+  {
+   "umbral": 0.1315,
+   "f1": 0.7429,
+   "tp": 13,
+   "fp": 3,
+   "fn": 6
+  },
+  {
+   "umbral": 0.1381,
+   "f1": 0.7647,
+   "tp": 13,
+   "fp": 2,
+   "fn": 6
+  },
+  {
+   "umbral": 0.1471,
+   "f1": 0.7273,
+   "tp": 12,
+   "fp": 2,
+   "fn": 7
+  },
+  {
+   "umbral": 0.1646,
+   "f1": 0.6875,
+   "tp": 11,
+   "fp": 2,
+   "fn": 8
+  },
+  {
+   "umbral": 0.1806,
+   "f1": 0.6452,
+   "tp": 10,
+   "fp": 2,
+   "fn": 9
+  },
+  {
+   "umbral": 0.1827,
+   "f1": 0.6667,
+   "tp": 10,
+   "fp": 1,
+   "fn": 9
+  },
+  {
+   "umbral": 0.1844,
+   "f1": 0.6207,
+   "tp": 9,
+   "fp": 1,
+   "fn": 10
+  },
+  {
+   "umbral": 0.1859,
+   "f1": 0.5714,
+   "tp": 8,
+   "fp": 1,
+   "fn": 11
+  },
+  {
+   "umbral": 0.1889,
+   "f1": 0.5185,
+   "tp": 7,
+   "fp": 1,
+   "fn": 12
+  },
+  {
+   "umbral": 0.2058,
+   "f1": 0.5385,
+   "tp": 7,
+   "fp": 0,
+   "fn": 12
+  },
+  {
+   "umbral": 0.2327,
+   "f1": 0.48,
+   "tp": 6,
+   "fp": 0,
+   "fn": 13
+  },
+  {
+   "umbral": 0.2457,
+   "f1": 0.4167,
+   "tp": 5,
+   "fp": 0,
+   "fn": 14
+  },
+  {
+   "umbral": 0.2503,
+   "f1": 0.3478,
+   "tp": 4,
+   "fp": 0,
+   "fn": 15
+  },
+  {
+   "umbral": 0.2591,
+   "f1": 0.2727,
+   "tp": 3,
+   "fp": 0,
+   "fn": 16
+  },
+  {
+   "umbral": 0.2645,
+   "f1": 0.1905,
+   "tp": 2,
+   "fp": 0,
+   "fn": 17
+  },
+  {
+   "umbral": 0.3272,
+   "f1": 0.1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 18
+  }
+ ],
+ "n_pares": 35,
+ "positivos": 19,
+ "embeddings": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2@model_quint8_avx2.onnx+centrada-por-concepto",
+ "no_se": 5,
+ "fecha": "2026-11-07T11:08:14+00:00",
+ "juicios": [
+  {
+   "id": "p00",
+   "asignatura": "3007741",
+   "nombre": "Estructura de Datos",
+   "concepto": "ml_ia",
+   "score": 0.1022,
+   "respuesta": "no"
+  },
+  {
+   "id": "p01",
+   "asignatura": "3007854",
+   "nombre": "T\u00e9cnicas de Aprendizaje Estad\u00edstico",
+   "concepto": "programacion",
+   "score": 0.0611,
+   "respuesta": "no"
+  },
+  {
+   "id": "p02",
+   "asignatura": "3011173",
+   "nombre": "Dise\u00f1o de Experiencia de Usuario",
+   "concepto": "programacion",
+   "score": 0.1607,
+   "respuesta": "ns"
+  },
+  {
+   "id": "p03",
+   "asignatura": "3009150",
+   "nombre": "Redes Neuronales Artificiales y Algoritmos Bioinspirados",
+   "concepto": "ml_ia",
+   "score": 0.1045,
+   "respuesta": "si"
+  },
+  {
+   "id": "p04",
+   "asignatura": "3007852",
+   "nombre": "Ingenier\u00eda de Requisitos",
+   "concepto": "requisitos",
+   "score": 0.1194,
+   "respuesta": "si"
+  },
+  {
+   "id": "p05",
+   "asignatura": "3010415",
+   "nombre": "Introducci\u00f3n al An\u00e1lisis de Decisiones",
+   "concepto": "requisitos",
+   "score": 0.1067,
+   "respuesta": "no"
+  },
+  {
+   "id": "p06",
+   "asignatura": "3011173",
+   "nombre": "Dise\u00f1o de Experiencia de Usuario",
+   "concepto": "ingenieria_datos",
+   "score": 0.053,
+   "respuesta": "no"
+  },
+  {
+   "id": "p07",
+   "asignatura": "3007848",
+   "nombre": "Bases de Datos II",
+   "concepto": "backend",
+   "score": 0.1436,
+   "respuesta": "si"
+  },
+  {
+   "id": "p08",
+   "asignatura": "3010757",
+   "nombre": "Ciencias de la Computaci\u00f3n y Aplicaciones M\u00f3viles",
+   "concepto": "ingenieria_datos",
+   "score": 0.1352,
+   "respuesta": "ns"
+  },
+  {
+   "id": "p09",
+   "asignatura": "3011167",
+   "nombre": "Ciberseguridad",
+   "concepto": "seguridad",
+   "score": 0.3888,
+   "respuesta": "si"
+  },
+  {
+   "id": "p10",
+   "asignatura": "3007595",
+   "nombre": "Redes Teleinform\u00e1ticas I",
+   "concepto": "seguridad",
+   "score": 0.1303,
+   "respuesta": "si"
+  },
+  {
+   "id": "p11",
+   "asignatura": "3009137",
+   "nombre": "Estad\u00edstica III",
+   "concepto": "estadistica",
+   "score": 0.1858,
+   "respuesta": "si"
+  },
+  {
+   "id": "p12",
+   "asignatura": "3007851",
+   "nombre": "Gesti\u00f3n de Proyectos de Software",
+   "concepto": "requisitos",
+   "score": 0.1787,
+   "respuesta": "si"
+  },
+  {
+   "id": "p13",
+   "asignatura": "3011171",
+   "nombre": "Desarrollo M\u00f3vil",
+   "concepto": "ux_ui",
+   "score": 0.1583,
+   "respuesta": "ns"
+  },
+  {
+   "id": "p14",
+   "asignatura": "3007847",
+   "nombre": "Bases de Datos I",
+   "concepto": "gestion_agil",
+   "score": 0.077,
+   "respuesta": "no"
+  },
+  {
+   "id": "p15",
+   "asignatura": "3007854",
+   "nombre": "T\u00e9cnicas de Aprendizaje Estad\u00edstico",
+   "concepto": "gestion_agil",
+   "score": 0.1065,
+   "respuesta": "no"
+  },
+  {
+   "id": "p16",
+   "asignatura": "3009936",
+   "nombre": "Seguridad Web",
+   "concepto": "nube",
+   "score": 0.1564,
+   "respuesta": "ns"
+  },
+  {
+   "id": "p17",
+   "asignatura": "3009936",
+   "nombre": "Seguridad Web",
+   "concepto": "seguridad",
+   "score": 0.3843,
+   "respuesta": "ns"
+  },
+  {
+   "id": "p18",
+   "asignatura": "3007848",
+   "nombre": "Bases de Datos II",
+   "concepto": "infraestructura",
+   "score": 0.1326,
+   "respuesta": "no"
+  },
+  {
+   "id": "p19",
+   "asignatura": "3007862",
+   "nombre": "Visi\u00f3n Artificial",
+   "concepto": "estadistica",
+   "score": 0.0629,
+   "respuesta": "si"
+  },
+  {
+   "id": "p20",
+   "asignatura": "3011173",
+   "nombre": "Dise\u00f1o de Experiencia de Usuario",
+   "concepto": "arquitectura",
+   "score": 0.2456,
+   "respuesta": "si"
+  },
+  {
+   "id": "p21",
+   "asignatura": "3007311",
+   "nombre": "Din\u00e1mica de Sistemas",
+   "concepto": "ml_ia",
+   "score": 0.0666,
+   "respuesta": "no"
+  },
+  {
+   "id": "p22",
+   "asignatura": "3011173",
+   "nombre": "Dise\u00f1o de Experiencia de Usuario",
+   "concepto": "ux_ui",
+   "score": 0.2548,
+   "respuesta": "si"
+  },
+  {
+   "id": "p23",
+   "asignatura": "3010476",
+   "nombre": "Introducci\u00f3n a la Inteligencia Artificial",
+   "concepto": "ml_ia",
+   "score": 0.2458,
+   "respuesta": "si"
+  },
+  {
+   "id": "p24",
+   "asignatura": "3010836",
+   "nombre": "C\u00e1tedra de Sistemas: una Visi\u00f3n Hist\u00f3rico-Cultural de la Computaci\u00f3n",
+   "concepto": "arquitectura",
+   "score": 0.1918,
+   "respuesta": "no"
+  },
+  {
+   "id": "p25",
+   "asignatura": "3011172",
+   "nombre": "Desarrollo Web II",
+   "concepto": "nube",
+   "score": 0.1505,
+   "respuesta": "si"
+  },
+  {
+   "id": "p26",
+   "asignatura": "3007847",
+   "nombre": "Bases de Datos I",
+   "concepto": "erp",
+   "score": 0.0606,
+   "respuesta": "no"
+  },
+  {
+   "id": "p27",
+   "asignatura": "3010762",
+   "nombre": "Fundamentos de arquitectura de software",
+   "concepto": "programacion",
+   "score": 0.1859,
+   "respuesta": "si"
+  },
+  {
+   "id": "p28",
+   "asignatura": "3011021",
+   "nombre": "Programaci\u00f3n para Ingenier\u00eda",
+   "concepto": "gestion_agil",
+   "score": 0.183,
+   "respuesta": "si"
+  },
+  {
+   "id": "p29",
+   "asignatura": "3007847",
+   "nombre": "Bases de Datos I",
+   "concepto": "backend",
+   "score": 0.1205,
+   "respuesta": "si"
+  },
+  {
+   "id": "p30",
+   "asignatura": "3010836",
+   "nombre": "C\u00e1tedra de Sistemas: una Visi\u00f3n Hist\u00f3rico-Cultural de la Computaci\u00f3n",
+   "concepto": "frontend",
+   "score": 0.1052,
+   "respuesta": "no"
+  },
+  {
+   "id": "p31",
+   "asignatura": "3010836",
+   "nombre": "C\u00e1tedra de Sistemas: una Visi\u00f3n Hist\u00f3rico-Cultural de la Computaci\u00f3n",
+   "concepto": "nube",
+   "score": 0.1825,
+   "respuesta": "no"
+  },
+  {
+   "id": "p32",
+   "asignatura": "3011418",
+   "nombre": "Testing de software",
+   "concepto": "calidad",
+   "score": 0.2634,
+   "respuesta": "si"
+  },
+  {
+   "id": "p33",
+   "asignatura": "3011172",
+   "nombre": "Desarrollo Web II",
+   "concepto": "arquitectura",
+   "score": 0.0893,
+   "respuesta": "si"
+  },
+  {
+   "id": "p34",
+   "asignatura": "3010435",
+   "nombre": "Fundamentos de Programaci\u00f3n",
+   "concepto": "ml_ia",
+   "score": 0.1177,
+   "respuesta": "no"
+  },
+  {
+   "id": "p35",
+   "asignatura": "3010440",
+   "nombre": "Calidad de Software",
+   "concepto": "calidad",
+   "score": 0.2656,
+   "respuesta": "si"
+  },
+  {
+   "id": "p36",
+   "asignatura": "3011418",
+   "nombre": "Testing de software",
+   "concepto": "ml_ia",
+   "score": 0.0863,
+   "respuesta": "no"
+  },
+  {
+   "id": "p37",
+   "asignatura": "3007865",
+   "nombre": "Redes y Telecomunicaciones I",
+   "concepto": "bases_datos_sql",
+   "score": 0.0768,
+   "respuesta": "no"
+  },
+  {
+   "id": "p38",
+   "asignatura": "3010836",
+   "nombre": "C\u00e1tedra de Sistemas: una Visi\u00f3n Hist\u00f3rico-Cultural de la Computaci\u00f3n",
+   "concepto": "ingenieria_datos",
+   "score": 0.1144,
+   "respuesta": "no"
+  },
+  {
+   "id": "p39",
+   "asignatura": "3007741",
+   "nombre": "Estructura de Datos",
+   "concepto": "programacion",
+   "score": 0.2198,
+   "respuesta": "si"
+  }
+ ]
+}

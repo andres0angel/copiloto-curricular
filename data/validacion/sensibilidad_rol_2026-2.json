@@ -1,0 +1,1320 @@
+{
+ "semestre": 5,
+ "carga_max": 18,
+ "variantes": {
+  "con_especializacion": {
+   "beta": 1.0,
+   "roles": {
+    "analista_de_datos": {
+     "cobertura": 1.0,
+     "relevancia_optativas": 0.1749,
+     "semestres": 6,
+     "segundos": 0.49,
+     "libre_externa": 32,
+     "optativas": [
+      {
+       "codigo": "3007848",
+       "nombre": "Bases de Datos II",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.1021
+      },
+      {
+       "codigo": "3006927",
+       "nombre": "Estadística Descriptiva y Exploratoria",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.026
+      },
+      {
+       "codigo": "3011176",
+       "nombre": "Procesamiento de Lenguaje Natural",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.012
+      },
+      {
+       "codigo": "3010762",
+       "nombre": "Fundamentos de arquitectura de software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0093
+      },
+      {
+       "codigo": "3007595",
+       "nombre": "Redes Teleinformáticas I",
+       "creditos": 4,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0047
+      },
+      {
+       "codigo": "3007872",
+       "nombre": "Sistemas Complejos",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0047
+      },
+      {
+       "codigo": "3011034",
+       "nombre": "Servicios en la Nube",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0045
+      },
+      {
+       "codigo": "3011093",
+       "nombre": "Computación Paralela",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0044
+      },
+      {
+       "codigo": "3009137",
+       "nombre": "Estadística III",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0043
+      },
+      {
+       "codigo": "3006931",
+       "nombre": "Introducción al Manejo de Datos Estadísticos",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0028
+      },
+      {
+       "codigo": "3006915",
+       "nombre": "Estadística II",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      }
+     ]
+    },
+    "desarrollador_backend": {
+     "cobertura": 1.0,
+     "relevancia_optativas": 0.2084,
+     "semestres": 6,
+     "segundos": 0.31,
+     "libre_externa": 27,
+     "optativas": [
+      {
+       "codigo": "3007848",
+       "nombre": "Bases de Datos II",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0403
+      },
+      {
+       "codigo": "3010762",
+       "nombre": "Fundamentos de arquitectura de software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0396
+      },
+      {
+       "codigo": "3011019",
+       "nombre": "Desarrollo Web I",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0324
+      },
+      {
+       "codigo": "3011173",
+       "nombre": "Diseño de Experiencia de Usuario",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0221
+      },
+      {
+       "codigo": "3011176",
+       "nombre": "Procesamiento de Lenguaje Natural",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0171
+      },
+      {
+       "codigo": "3011034",
+       "nombre": "Servicios en la Nube",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0144
+      },
+      {
+       "codigo": "3007851",
+       "nombre": "Gestión de Proyectos de Software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0144
+      },
+      {
+       "codigo": "3007850",
+       "nombre": "Diseño y Construcción de Productos de Software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0141
+      },
+      {
+       "codigo": "3011174",
+       "nombre": "Integración y Despliegue de Software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0113
+      },
+      {
+       "codigo": "3006927",
+       "nombre": "Estadística Descriptiva y Exploratoria",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0027
+      },
+      {
+       "codigo": "3006829",
+       "nombre": "Química General",
+       "creditos": 3,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3006825",
+       "nombre": "Laboratorio de Química General",
+       "creditos": 2,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3006931",
+       "nombre": "Introducción al Manejo de Datos Estadísticos",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "1000009-M",
+       "nombre": "Biología General",
+       "creditos": 3,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      }
+     ]
+    },
+    "ingeniero_de_datos": {
+     "cobertura": 1.0,
+     "relevancia_optativas": 0.1883,
+     "semestres": 6,
+     "segundos": 0.91,
+     "libre_externa": 32,
+     "optativas": [
+      {
+       "codigo": "3007848",
+       "nombre": "Bases de Datos II",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.086
+      },
+      {
+       "codigo": "3011034",
+       "nombre": "Servicios en la Nube",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0301
+      },
+      {
+       "codigo": "3010762",
+       "nombre": "Fundamentos de arquitectura de software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0167
+      },
+      {
+       "codigo": "3007595",
+       "nombre": "Redes Teleinformáticas I",
+       "creditos": 4,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0149
+      },
+      {
+       "codigo": "3011176",
+       "nombre": "Procesamiento de Lenguaje Natural",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0125
+      },
+      {
+       "codigo": "3007850",
+       "nombre": "Diseño y Construcción de Productos de Software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0095
+      },
+      {
+       "codigo": "3006927",
+       "nombre": "Estadística Descriptiva y Exploratoria",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0091
+      },
+      {
+       "codigo": "3011173",
+       "nombre": "Diseño de Experiencia de Usuario",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.009
+      },
+      {
+       "codigo": "3009137",
+       "nombre": "Estadística III",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0003
+      },
+      {
+       "codigo": "3006931",
+       "nombre": "Introducción al Manejo de Datos Estadísticos",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0002
+      },
+      {
+       "codigo": "3006915",
+       "nombre": "Estadística II",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      }
+     ]
+    },
+    "desarrollador_frontend": {
+     "cobertura": 1.0,
+     "relevancia_optativas": 0.2098,
+     "semestres": 6,
+     "segundos": 1.05,
+     "libre_externa": 30,
+     "optativas": [
+      {
+       "codigo": "3011019",
+       "nombre": "Desarrollo Web I",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0658
+      },
+      {
+       "codigo": "3010762",
+       "nombre": "Fundamentos de arquitectura de software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0439
+      },
+      {
+       "codigo": "3007848",
+       "nombre": "Bases de Datos II",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0225
+      },
+      {
+       "codigo": "3011173",
+       "nombre": "Diseño de Experiencia de Usuario",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.02
+      },
+      {
+       "codigo": "3007851",
+       "nombre": "Gestión de Proyectos de Software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0155
+      },
+      {
+       "codigo": "3011176",
+       "nombre": "Procesamiento de Lenguaje Natural",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0143
+      },
+      {
+       "codigo": "3011174",
+       "nombre": "Integración y Despliegue de Software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0125
+      },
+      {
+       "codigo": "3011034",
+       "nombre": "Servicios en la Nube",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0092
+      },
+      {
+       "codigo": "3010391",
+       "nombre": "Geometría Aplicada",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0046
+      },
+      {
+       "codigo": "3006927",
+       "nombre": "Estadística Descriptiva y Exploratoria",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0015
+      },
+      {
+       "codigo": "1000006-M",
+       "nombre": "Cálculo en Varias Variables",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3006931",
+       "nombre": "Introducción al Manejo de Datos Estadísticos",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      }
+     ]
+    },
+    "ingeniero_de_machine_learning": {
+     "cobertura": 1.0,
+     "relevancia_optativas": 0.1506,
+     "semestres": 6,
+     "segundos": 0.72,
+     "libre_externa": 32,
+     "optativas": [
+      {
+       "codigo": "3011176",
+       "nombre": "Procesamiento de Lenguaje Natural",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.04
+      },
+      {
+       "codigo": "3007848",
+       "nombre": "Bases de Datos II",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0384
+      },
+      {
+       "codigo": "3010762",
+       "nombre": "Fundamentos de arquitectura de software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0162
+      },
+      {
+       "codigo": "3011034",
+       "nombre": "Servicios en la Nube",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0147
+      },
+      {
+       "codigo": "3006927",
+       "nombre": "Estadística Descriptiva y Exploratoria",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0117
+      },
+      {
+       "codigo": "3011173",
+       "nombre": "Diseño de Experiencia de Usuario",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.009
+      },
+      {
+       "codigo": "3011019",
+       "nombre": "Desarrollo Web I",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0077
+      },
+      {
+       "codigo": "3007595",
+       "nombre": "Redes Teleinformáticas I",
+       "creditos": 4,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0067
+      },
+      {
+       "codigo": "3009137",
+       "nombre": "Estadística III",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0038
+      },
+      {
+       "codigo": "3006931",
+       "nombre": "Introducción al Manejo de Datos Estadísticos",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0025
+      },
+      {
+       "codigo": "3006915",
+       "nombre": "Estadística II",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      }
+     ]
+    },
+    "desarrollador_full_stack": {
+     "cobertura": 1.0,
+     "relevancia_optativas": 0.201,
+     "semestres": 6,
+     "segundos": 0.45,
+     "libre_externa": 30,
+     "optativas": [
+      {
+       "codigo": "3011019",
+       "nombre": "Desarrollo Web I",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0538
+      },
+      {
+       "codigo": "3010762",
+       "nombre": "Fundamentos de arquitectura de software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0357
+      },
+      {
+       "codigo": "3007848",
+       "nombre": "Bases de Datos II",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0353
+      },
+      {
+       "codigo": "3011173",
+       "nombre": "Diseño de Experiencia de Usuario",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0155
+      },
+      {
+       "codigo": "3011034",
+       "nombre": "Servicios en la Nube",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0146
+      },
+      {
+       "codigo": "3007851",
+       "nombre": "Gestión de Proyectos de Software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0145
+      },
+      {
+       "codigo": "3011176",
+       "nombre": "Procesamiento de Lenguaje Natural",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0137
+      },
+      {
+       "codigo": "3007850",
+       "nombre": "Diseño y Construcción de Productos de Software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.012
+      },
+      {
+       "codigo": "3010391",
+       "nombre": "Geometría Aplicada",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0033
+      },
+      {
+       "codigo": "3006927",
+       "nombre": "Estadística Descriptiva y Exploratoria",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0024
+      },
+      {
+       "codigo": "3006931",
+       "nombre": "Introducción al Manejo de Datos Estadísticos",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3010334",
+       "nombre": "Fundamentos de Matemáticas",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      }
+     ]
+    }
+   },
+   "jaccard": {
+    "analista_de_datos|desarrollador_backend": 0.316,
+    "analista_de_datos|ingeniero_de_datos": 0.692,
+    "analista_de_datos|desarrollador_frontend": 0.353,
+    "analista_de_datos|ingeniero_de_machine_learning": 0.692,
+    "analista_de_datos|desarrollador_full_stack": 0.353,
+    "desarrollador_backend|ingeniero_de_datos": 0.471,
+    "desarrollador_backend|desarrollador_frontend": 0.625,
+    "desarrollador_backend|ingeniero_de_machine_learning": 0.471,
+    "desarrollador_backend|desarrollador_full_stack": 0.625,
+    "ingeniero_de_datos|desarrollador_frontend": 0.438,
+    "ingeniero_de_datos|ingeniero_de_machine_learning": 0.833,
+    "ingeniero_de_datos|desarrollador_full_stack": 0.533,
+    "desarrollador_frontend|ingeniero_de_machine_learning": 0.533,
+    "desarrollador_frontend|desarrollador_full_stack": 0.714,
+    "ingeniero_de_machine_learning|desarrollador_full_stack": 0.533
+   },
+   "relevancia_cruzada": {
+    "analista_de_datos": {
+     "analista_de_datos": 0.1749,
+     "desarrollador_backend": 0.1732,
+     "ingeniero_de_datos": 0.1731,
+     "desarrollador_frontend": 0.1723,
+     "ingeniero_de_machine_learning": 0.1739,
+     "desarrollador_full_stack": 0.1723
+    },
+    "desarrollador_backend": {
+     "analista_de_datos": 0.1355,
+     "desarrollador_backend": 0.2084,
+     "ingeniero_de_datos": 0.1636,
+     "desarrollador_frontend": 0.195,
+     "ingeniero_de_machine_learning": 0.1819,
+     "desarrollador_full_stack": 0.1978
+    },
+    "ingeniero_de_datos": {
+     "analista_de_datos": 0.1754,
+     "desarrollador_backend": 0.1858,
+     "ingeniero_de_datos": 0.1883,
+     "desarrollador_frontend": 0.1763,
+     "ingeniero_de_machine_learning": 0.1806,
+     "desarrollador_full_stack": 0.1827
+    },
+    "desarrollador_frontend": {
+     "analista_de_datos": 0.1078,
+     "desarrollador_backend": 0.2178,
+     "ingeniero_de_datos": 0.1336,
+     "desarrollador_frontend": 0.2098,
+     "ingeniero_de_machine_learning": 0.1868,
+     "desarrollador_full_stack": 0.21
+    },
+    "ingeniero_de_machine_learning": {
+     "analista_de_datos": 0.1428,
+     "desarrollador_backend": 0.1559,
+     "ingeniero_de_datos": 0.1493,
+     "desarrollador_frontend": 0.1507,
+     "ingeniero_de_machine_learning": 0.1506,
+     "desarrollador_full_stack": 0.1533
+    },
+    "desarrollador_full_stack": {
+     "analista_de_datos": 0.1194,
+     "desarrollador_backend": 0.207,
+     "ingeniero_de_datos": 0.1413,
+     "desarrollador_frontend": 0.1983,
+     "ingeniero_de_machine_learning": 0.1831,
+     "desarrollador_full_stack": 0.201
+    }
+   },
+   "jaccard_medio": 0.545,
+   "jaccard_min": 0.316,
+   "jaccard_max": 0.833
+  },
+  "solo_cobertura": {
+   "beta": 0.0,
+   "roles": {
+    "analista_de_datos": {
+     "cobertura": 1.0,
+     "relevancia_optativas": 0.0271,
+     "semestres": 6,
+     "segundos": 0.42,
+     "libre_externa": 32,
+     "optativas": [
+      {
+       "codigo": "3011176",
+       "nombre": "Procesamiento de Lenguaje Natural",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.012
+      },
+      {
+       "codigo": "3007595",
+       "nombre": "Redes Teleinformáticas I",
+       "creditos": 4,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0047
+      },
+      {
+       "codigo": "3007872",
+       "nombre": "Sistemas Complejos",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0047
+      },
+      {
+       "codigo": "3011093",
+       "nombre": "Computación Paralela",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0044
+      },
+      {
+       "codigo": "1000006-M",
+       "nombre": "Cálculo en Varias Variables",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0009
+      },
+      {
+       "codigo": "3011166",
+       "nombre": "Fundamentos de Sistemas de Información e Inteligencia de Negocios",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0004
+      },
+      {
+       "codigo": "1000007-M",
+       "nombre": "Ecuaciones Diferenciales",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "1000020-M",
+       "nombre": "Física de Oscilaciones, Ondas y Óptica",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3010334",
+       "nombre": "Fundamentos de Matemáticas",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3011175",
+       "nombre": "Optimización Heurística",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3007325",
+       "nombre": "Investigación de Operaciones II",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0
+      }
+     ]
+    },
+    "desarrollador_backend": {
+     "cobertura": 1.0,
+     "relevancia_optativas": 0.0394,
+     "semestres": 6,
+     "segundos": 0.42,
+     "libre_externa": 32,
+     "optativas": [
+      {
+       "codigo": "3011176",
+       "nombre": "Procesamiento de Lenguaje Natural",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0171
+      },
+      {
+       "codigo": "3007595",
+       "nombre": "Redes Teleinformáticas I",
+       "creditos": 4,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0133
+      },
+      {
+       "codigo": "3011093",
+       "nombre": "Computación Paralela",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0081
+      },
+      {
+       "codigo": "3011166",
+       "nombre": "Fundamentos de Sistemas de Información e Inteligencia de Negocios",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0009
+      },
+      {
+       "codigo": "1000007-M",
+       "nombre": "Ecuaciones Diferenciales",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "1000006-M",
+       "nombre": "Cálculo en Varias Variables",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "1000020-M",
+       "nombre": "Física de Oscilaciones, Ondas y Óptica",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3010334",
+       "nombre": "Fundamentos de Matemáticas",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3007872",
+       "nombre": "Sistemas Complejos",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3011175",
+       "nombre": "Optimización Heurística",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3007325",
+       "nombre": "Investigación de Operaciones II",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0
+      }
+     ]
+    },
+    "ingeniero_de_datos": {
+     "cobertura": 1.0,
+     "relevancia_optativas": 0.0337,
+     "semestres": 6,
+     "segundos": 0.42,
+     "libre_externa": 32,
+     "optativas": [
+      {
+       "codigo": "3007595",
+       "nombre": "Redes Teleinformáticas I",
+       "creditos": 4,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0149
+      },
+      {
+       "codigo": "3011176",
+       "nombre": "Procesamiento de Lenguaje Natural",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0125
+      },
+      {
+       "codigo": "3011093",
+       "nombre": "Computación Paralela",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0053
+      },
+      {
+       "codigo": "3011166",
+       "nombre": "Fundamentos de Sistemas de Información e Inteligencia de Negocios",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0006
+      },
+      {
+       "codigo": "3007872",
+       "nombre": "Sistemas Complejos",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0003
+      },
+      {
+       "codigo": "1000006-M",
+       "nombre": "Cálculo en Varias Variables",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0001
+      },
+      {
+       "codigo": "1000007-M",
+       "nombre": "Ecuaciones Diferenciales",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "1000020-M",
+       "nombre": "Física de Oscilaciones, Ondas y Óptica",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3010334",
+       "nombre": "Fundamentos de Matemáticas",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3011175",
+       "nombre": "Optimización Heurística",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3007325",
+       "nombre": "Investigación de Operaciones II",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0
+      }
+     ]
+    },
+    "desarrollador_frontend": {
+     "cobertura": 1.0,
+     "relevancia_optativas": 0.0916,
+     "semestres": 6,
+     "segundos": 0.76,
+     "libre_externa": 32,
+     "optativas": [
+      {
+       "codigo": "3010762",
+       "nombre": "Fundamentos de arquitectura de software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0439
+      },
+      {
+       "codigo": "3011173",
+       "nombre": "Diseño de Experiencia de Usuario",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.02
+      },
+      {
+       "codigo": "3011418",
+       "nombre": "Testing de software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0109
+      },
+      {
+       "codigo": "3007595",
+       "nombre": "Redes Teleinformáticas I",
+       "creditos": 4,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0096
+      },
+      {
+       "codigo": "3011093",
+       "nombre": "Computación Paralela",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0068
+      },
+      {
+       "codigo": "3011166",
+       "nombre": "Fundamentos de Sistemas de Información e Inteligencia de Negocios",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0005
+      },
+      {
+       "codigo": "1000007-M",
+       "nombre": "Ecuaciones Diferenciales",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3007311",
+       "nombre": "Dinámica de Sistemas",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "1000020-M",
+       "nombre": "Física de Oscilaciones, Ondas y Óptica",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3006905",
+       "nombre": "Matemáticas Especiales",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3010334",
+       "nombre": "Fundamentos de Matemáticas",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      }
+     ]
+    },
+    "ingeniero_de_machine_learning": {
+     "cobertura": 1.0,
+     "relevancia_optativas": 0.0567,
+     "semestres": 6,
+     "segundos": 0.45,
+     "libre_externa": 32,
+     "optativas": [
+      {
+       "codigo": "3011176",
+       "nombre": "Procesamiento de Lenguaje Natural",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.04
+      },
+      {
+       "codigo": "3007595",
+       "nombre": "Redes Teleinformáticas I",
+       "creditos": 4,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0067
+      },
+      {
+       "codigo": "3011093",
+       "nombre": "Computación Paralela",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0048
+      },
+      {
+       "codigo": "3007872",
+       "nombre": "Sistemas Complejos",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0041
+      },
+      {
+       "codigo": "1000006-M",
+       "nombre": "Cálculo en Varias Variables",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0008
+      },
+      {
+       "codigo": "3011166",
+       "nombre": "Fundamentos de Sistemas de Información e Inteligencia de Negocios",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0004
+      },
+      {
+       "codigo": "1000007-M",
+       "nombre": "Ecuaciones Diferenciales",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "1000020-M",
+       "nombre": "Física de Oscilaciones, Ondas y Óptica",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3010334",
+       "nombre": "Fundamentos de Matemáticas",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3011175",
+       "nombre": "Optimización Heurística",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3007325",
+       "nombre": "Investigación de Operaciones II",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0
+      }
+     ]
+    },
+    "desarrollador_full_stack": {
+     "cobertura": 1.0,
+     "relevancia_optativas": 0.0339,
+     "semestres": 6,
+     "segundos": 0.35,
+     "libre_externa": 32,
+     "optativas": [
+      {
+       "codigo": "3011173",
+       "nombre": "Diseño de Experiencia de Usuario",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0155
+      },
+      {
+       "codigo": "3007595",
+       "nombre": "Redes Teleinformáticas I",
+       "creditos": 4,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0119
+      },
+      {
+       "codigo": "3011093",
+       "nombre": "Computación Paralela",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0056
+      },
+      {
+       "codigo": "3011166",
+       "nombre": "Fundamentos de Sistemas de Información e Inteligencia de Negocios",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0009
+      },
+      {
+       "codigo": "1000017-M",
+       "nombre": "Física de Electricidad y Magnetismo",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3007202",
+       "nombre": "Fundamentos de Economía",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3007311",
+       "nombre": "Dinámica de Sistemas",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "1000006-M",
+       "nombre": "Cálculo en Varias Variables",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3006907",
+       "nombre": "Métodos Numéricos",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3009150",
+       "nombre": "Redes Neuronales Artificiales y Algoritmos Bioinspirados",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3010334",
+       "nombre": "Fundamentos de Matemáticas",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      }
+     ]
+    }
+   },
+   "jaccard": {
+    "analista_de_datos|desarrollador_backend": 1.0,
+    "analista_de_datos|ingeniero_de_datos": 1.0,
+    "analista_de_datos|desarrollador_frontend": 0.375,
+    "analista_de_datos|ingeniero_de_machine_learning": 1.0,
+    "analista_de_datos|desarrollador_full_stack": 0.294,
+    "desarrollador_backend|ingeniero_de_datos": 1.0,
+    "desarrollador_backend|desarrollador_frontend": 0.375,
+    "desarrollador_backend|ingeniero_de_machine_learning": 1.0,
+    "desarrollador_backend|desarrollador_full_stack": 0.294,
+    "ingeniero_de_datos|desarrollador_frontend": 0.375,
+    "ingeniero_de_datos|ingeniero_de_machine_learning": 1.0,
+    "ingeniero_de_datos|desarrollador_full_stack": 0.294,
+    "desarrollador_frontend|ingeniero_de_machine_learning": 0.375,
+    "desarrollador_frontend|desarrollador_full_stack": 0.375,
+    "ingeniero_de_machine_learning|desarrollador_full_stack": 0.294
+   },
+   "relevancia_cruzada": {
+    "analista_de_datos": {
+     "analista_de_datos": 0.0271,
+     "desarrollador_backend": 0.0271,
+     "ingeniero_de_datos": 0.0271,
+     "desarrollador_frontend": 0.025,
+     "ingeniero_de_machine_learning": 0.0271,
+     "desarrollador_full_stack": 0.0158
+    },
+    "desarrollador_backend": {
+     "analista_de_datos": 0.0394,
+     "desarrollador_backend": 0.0394,
+     "ingeniero_de_datos": 0.0394,
+     "desarrollador_frontend": 0.092,
+     "ingeniero_de_machine_learning": 0.0394,
+     "desarrollador_full_stack": 0.0443
+    },
+    "ingeniero_de_datos": {
+     "analista_de_datos": 0.0337,
+     "desarrollador_backend": 0.0337,
+     "ingeniero_de_datos": 0.0337,
+     "desarrollador_frontend": 0.0482,
+     "ingeniero_de_machine_learning": 0.0337,
+     "desarrollador_full_stack": 0.0299
+    },
+    "desarrollador_frontend": {
+     "analista_de_datos": 0.0311,
+     "desarrollador_backend": 0.0311,
+     "ingeniero_de_datos": 0.0311,
+     "desarrollador_frontend": 0.0916,
+     "ingeniero_de_machine_learning": 0.0311,
+     "desarrollador_full_stack": 0.0368
+    },
+    "ingeniero_de_machine_learning": {
+     "analista_de_datos": 0.0567,
+     "desarrollador_backend": 0.0567,
+     "ingeniero_de_datos": 0.0567,
+     "desarrollador_frontend": 0.0386,
+     "ingeniero_de_machine_learning": 0.0567,
+     "desarrollador_full_stack": 0.0216
+    },
+    "desarrollador_full_stack": {
+     "analista_de_datos": 0.0321,
+     "desarrollador_backend": 0.0321,
+     "ingeniero_de_datos": 0.0321,
+     "desarrollador_frontend": 0.0772,
+     "ingeniero_de_machine_learning": 0.0321,
+     "desarrollador_full_stack": 0.0339
+    }
+   },
+   "jaccard_medio": 0.603,
+   "jaccard_min": 0.294,
+   "jaccard_max": 1.0
+  }
+ },
+ "robustez_d17": {
+  "casos": [
+   {
+    "caso": "C01",
+    "semestres_con": 7,
+    "semestres_sin": 7,
+    "excedente_usado_con": 0,
+    "relevancia_con": 0.1749,
+    "relevancia_sin": 0.1749,
+    "cumple_sin": true
+   },
+   {
+    "caso": "C02",
+    "semestres_con": 4,
+    "semestres_sin": 4,
+    "excedente_usado_con": 0,
+    "relevancia_con": 0.1704,
+    "relevancia_sin": 0.1704,
+    "cumple_sin": true
+   },
+   {
+    "caso": "C03",
+    "semestres_con": 6,
+    "semestres_sin": 6,
+    "excedente_usado_con": 5,
+    "relevancia_con": 0.2084,
+    "relevancia_sin": 0.2084,
+    "cumple_sin": true
+   },
+   {
+    "caso": "C04",
+    "semestres_con": 5,
+    "semestres_sin": 5,
+    "excedente_usado_con": 9,
+    "relevancia_con": 0.149,
+    "relevancia_sin": 0.149,
+    "cumple_sin": true
+   },
+   {
+    "caso": "C05",
+    "semestres_con": 5,
+    "semestres_sin": 5,
+    "excedente_usado_con": 0,
+    "relevancia_con": 0.1791,
+    "relevancia_sin": 0.1791,
+    "cumple_sin": true
+   },
+   {
+    "caso": "C06",
+    "semestres_con": 6,
+    "semestres_sin": 6,
+    "excedente_usado_con": 2,
+    "relevancia_con": 0.2098,
+    "relevancia_sin": 0.2098,
+    "cumple_sin": true
+   },
+   {
+    "caso": "C07",
+    "semestres_con": 5,
+    "semestres_sin": 5,
+    "excedente_usado_con": 0,
+    "relevancia_con": 0.1477,
+    "relevancia_sin": 0.1477,
+    "cumple_sin": true
+   },
+   {
+    "caso": "C08",
+    "semestres_con": 7,
+    "semestres_sin": 7,
+    "excedente_usado_con": 0,
+    "relevancia_con": 0.1506,
+    "relevancia_sin": 0.1506,
+    "cumple_sin": true
+   },
+   {
+    "caso": "C09",
+    "semestres_con": 4,
+    "semestres_sin": 4,
+    "excedente_usado_con": 2,
+    "relevancia_con": 0.1863,
+    "relevancia_sin": 0.1863,
+    "cumple_sin": true
+   },
+   {
+    "caso": "C10",
+    "semestres_con": 9,
+    "semestres_sin": 9,
+    "excedente_usado_con": 2,
+    "relevancia_con": 0.201,
+    "relevancia_sin": 0.201,
+    "cumple_sin": true
+   }
+  ],
+  "iguales_en_semestres": 10,
+  "cumplen": 10,
+  "max_dif_relevancia": 0.0
+ }
+}

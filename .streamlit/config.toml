@@ -1,0 +1,13 @@
+# Interfaz local: sin telemetría ni conexiones externas (RNF-01).
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+headless = false
+runOnSave = false
+
+[theme]
+primaryColor = "#94002b"

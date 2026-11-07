@@ -1,0 +1,152 @@
+periodo: "2026-2"
+lote: "2026-2"
+plan_codigo: "3534"               # D1: SIA, Pregrado · Sede Medellín · Facultad de Minas (ver docs/fuentes_de_datos.md)
+db_path: "data/copiloto.db"
+
+embeddings:                       # D4 — src/modelo/embeddings.py
+  backend: "onnx"                 # onnx (sistema entregado) | tfidf (solo pruebas)
+  repo: "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+  carpeta: "paraphrase-multilingual-MiniLM-L12-v2"   # en data/models/embeddings/
+  max_tokens: 128                 # ventana del modelo; los textos largos se parten en ventanas
+  permitir_respaldo_tfidf: false
+
+gemini:                           # D5 — solo desarrollo; src/etiquetado/gemini.py
+  # 07-11-2026: los modelos 2.5 ya no se abren a cuentas nuevas. Flash más reciente según la página de
+  # deprecaciones de la Gemini API (22-10-2026). Si un modelo da 404 o agota su cuota del día, se pasa al
+  # siguiente; cada etiqueta guarda el modelo que la produjo.
+  modelo: "gemini-3.8-flash"      # extracción con esquema cerrado: Flash basta
+  modelos_alternativos: ["gemini-3.6-flash", "gemini-flash-latest", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]
+  temperature: 0.0                # RNF-05 (modelos 2.5)
+  temperature_gemini3: 1.0        # 3.x: Google recomienda no bajarla (riesgo de bucles); las etiquetas quedan guardadas
+  thinking_budget: 0              # modelos 2.5: sin razonamiento extendido
+  thinking_level: "low"           # modelos 3.x: razonamiento mínimo (tarea de extracción, menor costo)
+  vacantes_por_peticion: 30       # ~112 peticiones para el entrenamiento: rinde la cuota gratuita diaria
+  pausa_segundos: 7.0             # < 10 peticiones por minuto
+  reintentos: 6
+  timeout_s: 240                  # tiempo máximo por petición; si se agota, se reintenta
+
+clasificador:                     # src/modelo/entrenar.py
+  random_state: 42
+  min_positivos_por_clase: 5
+  fraccion_validacion: 0.15       # el umbral se elige en validación, nunca en la prueba
+  umbral_decision: 0.5            # D7 — valor inicial; el elegido queda en data/models/clasificador_<lote>.json
+  representacion: "embeddings+tfidf"  # D20: elegida en validación (ver src/modelo/entrenar.py y la ablación del resumen)
+  C: 16.0                         # regularización para tfidf y embeddings+tfidf (rejilla 1, 4, 16 en validación)
+  C_embeddings: 1.0               # para la variante solo embeddings (ablación)
+  tfidf_min_df: 3
+  tfidf_max_features: 40000
+
+vinculo:                          # src/vinculo/vincular.py
+  escala: "centrada"              # similitud menos la media del concepto (ver vincular.centrar_por_concepto)
+  umbral_similitud: 0.20          # D8 — valor inicial (similitud centrada); se calibra con la muestra revisada
+  n_muestra_calibracion: 20       # pares juzgados a mano, en la zona de decisión (ver muestra_calibracion)
+  n_muestra_revision: 20          # desacuerdos humano–Gemini que Andrés adjudica (10 en la primera tanda, 10 en la segunda)
+
+planificador:
+  carga_max_creditos: 18          # preferencia del estudiante; el Estatuto (Acuerdo 008/2008 CSU) no fija
+                                  # máximo por periodo. 18 = carga más alta de la malla sugerida.
+  carga_min_creditos: 10          # Acuerdo 008/2008 CSU, art. 10. Excepción autorizable (parágrafo):
+                                  # se permite por debajo solo en el último periodo.
+  horizonte_extra: 1               # H = H_min + horizonte_extra
+  penalizacion_tiempo: 0.05        # λ (D12): fracción del peso total del rol que "cuesta" un semestre más
+  penalizacion_no_ofertada: 0.002  # desempate contra optativas que no se ofrecieron en el periodo capturado
+  exigir_cupos: false              # D15: los cupos capturados son de mitad del periodo
+  excedente_optativo_a_libre: true # D17: créditos optativos de más cuentan como libre elección (sin efecto en los casos)
+  excluir_fuera_de_sia: true       # D16: no recomendar asignaturas que el SIA ya no asocia al plan
+  peso_especializacion: 1.0       # β (D21): peso de la relevancia de las optativas para el rol frente a la cobertura
+  relevancia_minima_libre: 0.25    # ρ (D21): una optativa de más (libre elección) se propone solo si su relevancia
+                                   # por crédito supera esta fracción de la mejor optativa del rol
+  holgura_creditos: 2              # exceso tolerado sobre los créditos exigidos (créditos "en bloque")
+  tiempo_limite_s: 30              # RNF-03
+  tiempo_determinista_etapa1: 20   # límites deterministas de CP-SAT (mismo plan en cualquier equipo)
+  tiempo_determinista_etapa2: 5
+
+# D9 — Créditos exigidos por tipología, según el plan publicado
+# (data/malla/topes.yaml, generado por el extractor). Cerrada el 07-11-2026: se usan los créditos
+# exigidos de la tabla de agrupaciones; la malla por semestres del mismo PDF suma 161 y ubica 23 créditos
+# de optativas de Tecnologías, contra 22 exigidos.
+topes_reglamento:
+  libre_eleccion: 32
+  fundamentacion_optativa: 16
+  disciplinar_optativa: 22
+
+roles_objetivo:
+  - "analista_de_datos"
+  - "desarrollador_backend"
+  - "ingeniero_de_datos"
+  - "desarrollador_frontend"
+  - "ingeniero_de_machine_learning"
+  - "desarrollador_full_stack"     # agregado el 2026-10-17, ver docs/decisiones.md
+
+scraping:
+  user_agent: "PAE-UNAL-investigacion-academica (adieza@unal.edu.co)"
+  pausa_segundos: 2.0
+
+# Malla curricular — fuente y procedencia en docs/fuentes_de_datos.md
+malla:
+  urls:   # se prueban en orden; la Facultad está migrando su sitio (oct. 2026)
+    - "https://old-minas.medellin.unal.edu.co/images/Mallas-Actualizadas/Programa_curricular_Ingenieria_de_Sistemas_e_Informatica-2.pdf"
+    - "https://minas.medellin.unal.edu.co/images/Mallas-Actualizadas/Programa_curricular_Ingenieria_de_Sistemas_e_Informatica-2.pdf"
+    - "https://scda.medellin.unal.edu.co/images/Mallas-Actualizadas/Programa_curricular_Ingenieria_de_Sistemas_e_Informatica-2.pdf"
+  pagina_programa: "https://minas.medellin.unal.edu.co/ingenieria-de-sistemas"
+  creditos_totales_plan: 160     # publicado en la página del programa
+  dir_crudos: "data/raw/malla"
+  dir_salida: "data/malla"
+  correcciones: "data/malla/correcciones.yaml"
+
+# Vacantes — selección de fuentes y evidencia en docs/seleccion_fuente_vacantes.md
+vacantes:
+  dir_crudos: "data/raw/vacantes"
+  dir_salida: "data/vacantes"
+  meta_por_rol: 300
+  minimo_por_rol: 150
+  meta_total: 1500
+  terminos_spe:             # Servicio Público de Empleo: un CSV exportado por término
+    - "desarrollador"
+    - "programador"
+    - "developer"
+    - "ingeniero de sistemas"
+    - "ingeniero de software"
+    - "software"
+    - "backend"
+    - "frontend"
+    - "full stack"
+    - "javascript"
+    - "java"
+    - "python"
+    - ".net"
+    - "node"
+    - "react"
+    - "angular"
+    - "sql"
+    - "analista de datos"
+    - "business intelligence"
+    - "power bi"
+    - "ingeniero de datos"
+    - "data engineer"
+    - "etl"
+    - "big data"
+    - "cientifico de datos"
+    - "data scientist"
+    - "machine learning"
+    - "inteligencia artificial"
+    - "devops"
+    - "cloud"
+    - "qa"
+    - "arquitecto de software"
+  categorias_getonbrd:      # Get on Board: categorías de tecnología de su API pública
+    - "programming"
+    - "data-science-analytics"
+    - "machine-learning-ai"
+    - "sysadmin-devops-qa"
+    - "mobile-developer"
+    - "cybersecurity"
+
+# Oferta y contenidos — SIA, Buscador de cursos público (src/scrapers/sia.py)
+sia:
+  consulta:
+    nivel: "Pregrado"
+    sede: "1102 SEDE MEDELLÍN"
+    facultad: "3068 FACULTAD DE MINAS"
+    plan: "3534 INGENIERÍA DE SISTEMAS E INFORMÁTICA"
+    tipologia: "TODAS MENOS LIBRE ELECCIÓN"

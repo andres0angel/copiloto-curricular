@@ -1,0 +1,841 @@
+# BORRADOR del catálogo de competencias — lote 2026-2.
+# Generado por src/catalogo/frecuencias.py. NO es el catálogo final:
+# revísalo con data/catalogo/revision_catalogo.md y guarda tu versión como
+# data/catalogo/catalogo.yaml (sin las claves `frecuencia` ni `DECIDIR`).
+
+apis:
+  etiqueta: APIs y servicios web (REST, SOAP)
+  categoria: arquitectura
+  patrones:
+  - \bapi ?rest\b
+  - \brest ?apis?\b
+  - \brestful\b
+  - \bservicios rest\b
+  - \brest services?\b
+  - \bapis?\b
+  - \bservicios web\b
+  - \bweb ?services?\b
+  - \bsoap\b
+  - \bopenapi\b
+  - \bswagger\b
+  - \bpostman\b
+  frecuencia: 24.6% del total; 67% en desarrollador_backend
+bases_de_datos:
+  etiqueta: Bases de datos (genérico)
+  categoria: base_de_datos
+  patrones:
+  - \bbases? de datos\b
+  - \bdatabases?\b
+  frecuencia: 23.8% del total; 43% en desarrollador_full_stack
+  DECIDIR: Genérico; se solapa con SQL y con cada motor. ¿Se conserva para el vínculo con Bases de Datos I/II?
+sql:
+  etiqueta: SQL
+  categoria: lenguaje
+  patrones:
+  - \bsql\b
+  - \bplsql\b
+  - \btsql\b
+  - \bprocedimientos almacenados\b
+  - \bstored procedures?\b
+  frecuencia: 23.0% del total; 58% en ingeniero_de_datos
+nube_generico:
+  etiqueta: Computación en la nube (genérico)
+  categoria: nube_devops
+  patrones:
+  - \bcloud\b
+  - \bnube\b
+  - \bcloud computing\b
+  - \bsaas\b
+  - \bpaas\b
+  - \biaas\b
+  frecuencia: 20.1% del total; 51% en ingeniero_de_datos
+  DECIDIR: Genérico; se solapa con AWS, Azure y GCP. Útil para el vínculo con "Servicios en la Nube".
+ia_generico:
+  etiqueta: Inteligencia artificial (genérico)
+  categoria: datos_ia
+  patrones:
+  - \binteligencia artificial\b
+  - \bartificial intelligence\b
+  - \bia\b
+  - \bai\b
+  frecuencia: 17.6% del total; 82% en ingeniero_de_machine_learning
+  DECIDIR: Genérico; se solapa con ML e IA generativa. Propuesta, descartarlo y quedarse con las específicas.
+redes:
+  etiqueta: Redes y telecomunicaciones
+  categoria: seguridad
+  patrones:
+  - \bredes\b(?! sociales| neuronales)
+  - \bnetworking\b
+  - \btcp ?/ ?ip\b
+  - \bcisco\b
+  - \bccna\b
+  - \benrutamiento\b
+  - \brouting\b
+  - \bswitching\b
+  - \bvpn\b
+  - \bdns\b
+  - \bfirewalls?\b
+  - \bfortinet\b
+  - \btelecomunicaciones\b
+  frecuencia: 17.2% del total; 8% en desarrollador_backend
+devops_cicd:
+  etiqueta: DevOps e integración y despliegue continuos (CI/CD)
+  categoria: nube_devops
+  patrones:
+  - \bci ?/ ?cd\b
+  - \bcicd\b
+  - \bci cd\b
+  - \bintegracion continua\b
+  - \bentrega continua\b
+  - \bdespliegue continuo\b
+  - \bcontinuous (integration|delivery|deployment)\b
+  - \bjenkins\b
+  - \bgithub actions\b
+  - \bgitlab ci\b
+  - \bazure devops\b
+  - \bargo ?cd\b
+  - \bdevops\b
+  - \bdevsecops\b
+  - \bsre\b
+  frecuencia: 16.2% del total; 45% en desarrollador_full_stack
+python:
+  etiqueta: Python
+  categoria: lenguaje
+  patrones:
+  - \bpython\b
+  - \bpyton\b
+  - \bphyton\b
+  - \bpyspark\b
+  frecuencia: 16.0% del total; 49% en ingeniero_de_datos
+soporte_ti:
+  etiqueta: Soporte técnico y mesa de ayuda (ITIL)
+  categoria: soporte
+  patrones:
+  - \bsoporte tecnico\b
+  - \bmesa de ayuda\b
+  - \bhelp ?desk\b
+  - \bservice ?desk\b
+  - \bitil\b
+  - \bsoporte (de )?(primer|segundo|tercer) nivel\b
+  - \bmantenimiento (preventivo|correctivo)\b
+  - \bhardware\b
+  frecuencia: 15.3% del total; 2% en desarrollador_backend
+git:
+  etiqueta: Git y control de versiones
+  categoria: herramienta
+  patrones:
+  - \bgit\b
+  - \bgithub\b
+  - \bgitlab\b
+  - \bbitbucket\b
+  - \bcontrol de versiones\b
+  - \bversion control\b
+  - \bgitflow\b
+  frecuencia: 13.2% del total; 41% en desarrollador_full_stack
+aws:
+  etiqueta: AWS
+  categoria: nube_devops
+  patrones:
+  - \baws\b
+  - \bamazon web services\b
+  - \bec2\b
+  - \bs3\b
+  - \bcloudformation\b
+  - \baws lambda\b
+  frecuencia: 12.7% del total; 28% en ingeniero_de_datos
+agil:
+  etiqueta: Metodologías ágiles (Scrum, Kanban)
+  categoria: practica
+  patrones:
+  - \bmetodologias? agiles?\b
+  - \bmarcos? agiles?\b
+  - \bmetodologia agil\b
+  - \bentornos? agiles?\b
+  - \bequipos? agiles?\b
+  - \bagile\b
+  - \bscrum\b
+  - \bkanban\b
+  - \bsprints?\b
+  frecuencia: 12.1% del total; 30% en desarrollador_full_stack
+analisis_datos:
+  etiqueta: Análisis de datos
+  categoria: datos_ia
+  patrones:
+  - \banalisis de datos\b
+  - \banalitica de datos\b
+  - \bdata analy(sis|tics)\b
+  - \banalisis de (la )?informacion\b
+  frecuencia: 11.2% del total; 57% en analista_de_datos
+azure:
+  etiqueta: Microsoft Azure
+  categoria: nube_devops
+  patrones:
+  - \bazure\b
+  frecuencia: 11.1% del total; 30% en ingeniero_de_datos
+ingles:
+  etiqueta: Inglés
+  categoria: idioma
+  patrones:
+  - \bingles\b
+  - \benglish\b
+  - \bbilingue\b
+  - \bbilingual\b
+  - \bb2\b
+  - \bc1\b
+  - \btoefl\b
+  - \bielts\b
+  frecuencia: 10.7% del total; 21% en ingeniero_de_datos
+  DECIDIR: Muy pedido, pero ninguna asignatura del plan lo cubre; en el planificador siempre quedaría como faltante. ¿Entra
+    al catálogo solo para el mapa de mercado?
+power_bi:
+  etiqueta: Power BI
+  categoria: herramienta
+  patrones:
+  - \bpower ?bi\b
+  - \bdax\b
+  - \bpower query\b
+  frecuencia: 10.0% del total; 54% en analista_de_datos
+excel:
+  etiqueta: Excel
+  categoria: herramienta
+  patrones:
+  - \bexcel\b
+  - \btablas dinamicas\b
+  - \bmacros?\b
+  - \bvba\b
+  - \bhojas? de calculo\b
+  frecuencia: 9.9% del total; 46% en analista_de_datos
+visualizacion:
+  etiqueta: Visualización de datos y tableros
+  categoria: datos_ia
+  patrones:
+  - \bvisualizacion de (datos|informacion)\b
+  - \bdata ?viz\b
+  - \bdata visualization\b
+  - \bdashboards?\b
+  - \btableros?\b
+  - \blooker\b
+  - \bqlik
+  - \bstorytelling\b
+  frecuencia: 9.3% del total; 48% en analista_de_datos
+java:
+  etiqueta: Java
+  categoria: lenguaje
+  patrones:
+  - \bjava\b(?!\s*script)
+  - \bjava ?(ee|se|8|11|17|21)\b
+  frecuencia: 8.8% del total; 42% en desarrollador_backend
+estadistica:
+  etiqueta: Estadística
+  categoria: datos_ia
+  patrones:
+  - \bestadistic[ao]s?\b
+  - \bstatistic(s|al)\b
+  - \bprobabilidad(es)?\b
+  - \binferencia\b
+  - (?<!pruebas de )\bregresion(es)?\b
+  - \bpruebas de hipotesis\b
+  - \bseries de tiempo\b
+  - \btime series\b
+  frecuencia: 8.5% del total; 32% en analista_de_datos
+microservicios:
+  etiqueta: Microservicios
+  categoria: arquitectura
+  patrones:
+  - \bmicro ?servicios?\b
+  - \bmicro ?services?\b
+  - \bmicroservice
+  frecuencia: 8.1% del total; 35% en desarrollador_backend
+qa_funcional:
+  etiqueta: QA y pruebas funcionales
+  categoria: calidad
+  patrones:
+  - \bpruebas funcionales\b
+  - \bfunctional testing\b
+  - \bpruebas manuales\b
+  - \bmanual testing\b
+  - \bcasos de prueba\b
+  - \btest cases\b
+  - \bplan(es)? de pruebas?\b
+  - \baseguramiento de (la )?calidad\b
+  - \bquality assurance\b
+  - \b(analista|ingeniero|lider|tester) (de )?qa\b
+  - \bqa (analyst|engineer|manual|funcional|tester)\b
+  - \btester\b
+  - \bpruebas de (integracion|regresion|aceptacion|sistema)\b
+  - \bregression testing\b
+  - \btestlink\b
+  - \bxray\b
+  - \bzephyr\b
+  frecuencia: 8.1% del total; 6% en desarrollador_full_stack
+arquitectura_software:
+  etiqueta: Arquitectura de software
+  categoria: arquitectura
+  patrones:
+  - \barquitectura de software\b
+  - \bsoftware architecture\b
+  - \barquitecturas? (hexagonal|limpia|de soluciones|orientada a servicios|serverless|distribuidas?)\b
+  - \bclean architecture\b
+  - \bhexagonal\b
+  - \bddd\b
+  - \bdomain driven design\b
+  - \bsoa\b
+  - \bserverless\b
+  - \bsistemas distribuidos\b
+  - \bdistributed systems\b
+  - \barquitecto de software\b
+  frecuencia: 8.0% del total; 21% en desarrollador_backend
+javascript:
+  etiqueta: JavaScript
+  categoria: lenguaje
+  patrones:
+  - \bjavascript\b
+  - \bjava script\b
+  - \becmascript\b
+  - \bes6\b
+  - \bvanilla js\b
+  frecuencia: 8.0% del total; 34% en desarrollador_frontend
+diseno_software:
+  etiqueta: Patrones de diseño, SOLID y código limpio
+  categoria: practica
+  patrones:
+  - \bpatrones de diseno\b
+  - \bdesign patterns?\b
+  - \bprincipios solid\b
+  - \bsolid principles\b
+  - \bsolid (y |/ )?(clean|dry|kiss|patrones|design)\b
+  - \b(clean code|patrones de diseno|design patterns|dry|kiss) (y |/ )?solid\b
+  - \bclean code\b
+  - \bcodigo limpio\b
+  - \bbuenas practicas de (programacion|desarrollo|codigo)\b
+  - \brefactor(ing|izacion)\b
+  frecuencia: 7.7% del total; 29% en desarrollador_full_stack
+react:
+  etiqueta: React
+  categoria: framework
+  patrones:
+  - \breact(\.?js)?\b(?!\s*native)
+  - \breactjs\b
+  - \bredux\b
+  frecuencia: 7.6% del total; 43% en desarrollador_full_stack
+ia_generativa:
+  etiqueta: IA generativa y LLM
+  categoria: datos_ia
+  patrones:
+  - \bllms?\b
+  - \blarge language models?\b
+  - \bia generativa\b
+  - \binteligencia artificial generativa\b
+  - \bgenerative ai\b
+  - \bgen ?ai\b
+  - \brag\b
+  - \bprompt engineering\b
+  - \bingenieria de prompts?\b
+  - \blangchain\b
+  - \blanggraph\b
+  - \bopenai\b
+  - \bgpt
+  - \bagentes? de (ia|inteligencia artificial)\b
+  - \bai agents?\b
+  - \bembeddings?\b
+  - \bbases de datos vectoriales\b
+  - \bvector (database|db|stores?)\b
+  - \bllamaindex\b
+  frecuencia: 7.2% del total; 48% en ingeniero_de_machine_learning
+docker:
+  etiqueta: Docker y contenedores
+  categoria: nube_devops
+  patrones:
+  - \bdocker\b
+  - \bcontenedores\b
+  - \bcontainers?\b
+  - \bpodman\b
+  frecuencia: 7.0% del total; 26% en desarrollador_full_stack
+ciberseguridad:
+  etiqueta: Ciberseguridad
+  categoria: seguridad
+  patrones:
+  - \bciberseguridad\b
+  - \bcybersecurity\b
+  - \bseguridad (informatica|de la informacion|de redes|en la nube|ofensiva)\b
+  - \bsiem\b
+  - \bsoc\b
+  - \bpentest(ing)?\b
+  - \bpruebas de penetracion\b
+  - \bethical hacking\b
+  - \bhacking etico\b
+  - \bvulnerabilidad(es)?\b
+  - \bvulnerability\b
+  - \biso ?27001\b
+  - \bnist\b
+  frecuencia: 7.0% del total; 4% en desarrollador_frontend
+nodejs:
+  etiqueta: Node.js
+  categoria: framework
+  patrones:
+  - \bnode(\.?js)?\b
+  - \bnodejs\b
+  - \bexpress\.?js\b
+  - \bnest\.?js\b
+  - \bnestjs\b
+  frecuencia: 6.9% del total; 35% en desarrollador_full_stack
+etl:
+  etiqueta: ETL / integración de datos
+  categoria: datos_ia
+  patrones:
+  - \betl\b
+  - \belt\b
+  - \bssis\b
+  - \bpentaho\b
+  - \btalend\b
+  - \bdatastage\b
+  - \bpowercenter\b
+  - \bdata ?factory\b
+  - \bpipelines? de datos\b
+  - \bdata pipelines?\b
+  - \bintegracion de datos\b
+  - \bdata integration\b
+  frecuencia: 6.9% del total; 71% en ingeniero_de_datos
+angular:
+  etiqueta: Angular
+  categoria: framework
+  patrones:
+  - \bangular(\.?js)?\b
+  frecuencia: 6.7% del total; 54% en desarrollador_frontend
+inteligencia_negocios:
+  etiqueta: Inteligencia de negocios (BI)
+  categoria: datos_ia
+  patrones:
+  - \binteligencia de negocios\b
+  - \bbusiness intelligence\b
+  - (?<!power )\bbi\b
+  frecuencia: 6.6% del total; 34% en analista_de_datos
+typescript:
+  etiqueta: TypeScript
+  categoria: lenguaje
+  patrones:
+  - \btypescript\b
+  frecuencia: 6.4% del total; 41% en desarrollador_frontend
+postgresql:
+  etiqueta: PostgreSQL
+  categoria: base_de_datos
+  patrones:
+  - \bpostgre(s|sql)?\b
+  - \bpsql\b
+  frecuencia: 6.1% del total; 24% en desarrollador_full_stack
+sql_server:
+  etiqueta: SQL Server
+  categoria: base_de_datos
+  patrones:
+  - \bsql server\b
+  - \bsqlserver\b
+  - \bmssql\b
+  - \bssms\b
+  frecuencia: 5.9% del total; 14% en desarrollador_full_stack
+dotnet:
+  etiqueta: .NET
+  categoria: framework
+  patrones:
+  - (?<![a-z0-9])\.net\b
+  - \bdotnet\b
+  - \basp\.net\b
+  - \bnet core\b
+  - \bnet framework\b
+  - \bvb\.net\b
+  - \bblazor\b
+  - \bentity framework\b
+  frecuencia: 5.7% del total; 20% en desarrollador_full_stack
+gcp:
+  etiqueta: Google Cloud Platform
+  categoria: nube_devops
+  patrones:
+  - \bgcp\b
+  - \bgoogle cloud\b
+  - \bcloud run\b
+  - \bgke\b
+  frecuencia: 5.6% del total; 13% en ingeniero_de_datos
+pruebas_automatizadas:
+  etiqueta: Automatización de pruebas
+  categoria: calidad
+  patrones:
+  - \bautomatizacion de pruebas\b
+  - \bpruebas automatizadas\b
+  - \btest automation\b
+  - \bautomated testing\b
+  - \bqa automation\b
+  - \bselenium\b
+  - \bcypress\b
+  - \bplaywright\b
+  - \bappium\b
+  - \bcucumber\b
+  - \bgherkin\b
+  - \bbdd\b
+  - \brobot framework\b
+  - \bserenity\b
+  - \bkatalon\b
+  - \bwebdriver\b
+  frecuencia: 5.4% del total; 7% en desarrollador_backend
+requisitos:
+  etiqueta: Ingeniería de requisitos y análisis funcional
+  categoria: practica
+  patrones:
+  - \blevantamiento de (requ?erimientos|requisitos|informacion)\b
+  - \bingenieria de requisitos\b
+  - \banalisis de (requ?erimientos|requisitos)\b
+  - \brequirements? (gathering|engineering|analysis)\b
+  - \bhistorias de usuario\b
+  - \buser stories\b
+  - \bcasos de uso\b
+  - \buml\b
+  - \banalisis funcional\b
+  - \bbusiness analysis\b
+  - \bbpmn\b
+  frecuencia: 5.4% del total; 8% en desarrollador_full_stack
+pruebas_unitarias:
+  etiqueta: Pruebas unitarias y TDD
+  categoria: calidad
+  patrones:
+  - \bpruebas unitarias\b
+  - \bunit test(s|ing)?\b
+  - \bjunit\b
+  - \bjest\b
+  - \bpytest\b
+  - \bmockito\b
+  - \btdd\b
+  - \btest driven\b
+  - \bxunit\b
+  - \bnunit\b
+  - \bjasmine\b
+  - \bkarma\b
+  - \bmocha\b
+  - \bvitest\b
+  frecuencia: 5.4% del total; 19% en desarrollador_frontend
+erp:
+  etiqueta: ERP (SAP, Odoo, Dynamics)
+  categoria: plataforma
+  patrones:
+  - \bsap\b
+  - \babap\b
+  - \bs/?4 ?hana\b
+  - \bhana\b
+  - \bfiori\b
+  - \bodoo\b
+  - \berp\b
+  - \bdynamics 365\b
+  - \bsiesa\b
+  - \bjd edwards\b
+  frecuencia: 5.4% del total; 8% en analista_de_datos
+infraestructura:
+  etiqueta: Infraestructura y servidores (Windows Server, virtualización)
+  categoria: nube_devops
+  patrones:
+  - \bwindows server\b
+  - \bvirtualizacion\b
+  - \bvmware\b
+  - \bhyper ?v\b
+  - \bservidores\b
+  - (?<!sql )\bservers?\b
+  - \bdirectorio activo\b
+  - \bactive directory\b
+  frecuencia: 5.3% del total; 5% en desarrollador_backend
+oracle_db:
+  etiqueta: Oracle Database
+  categoria: base_de_datos
+  patrones:
+  - \boracle\b
+  frecuencia: 5.2% del total; 11% en desarrollador_full_stack
+observabilidad:
+  etiqueta: Monitoreo y observabilidad
+  categoria: nube_devops
+  patrones:
+  - \bobservabilidad\b
+  - \bobservability\b
+  - \bmonitoreo (de )?(aplicaciones|servicios|infraestructura|sistemas|plataformas|logs|metricas|rendimiento|servidores|redes|procesos
+    de datos)\b
+  - \b(application|infrastructure|cloud|performance) monitoring\b
+  - \bapm\b
+  - \bgrafana\b
+  - \bprometheus\b
+  - \bdatadog\b
+  - \bnew relic\b
+  - \bdynatrace\b
+  - \belk\b
+  - \belasticsearch\b
+  - \bkibana\b
+  - \bsplunk\b
+  - \bopentelemetry\b
+  frecuencia: 5.1% del total; 13% en desarrollador_backend
+kubernetes:
+  etiqueta: Kubernetes
+  categoria: nube_devops
+  patrones:
+  - \bkubernetes\b
+  - \bk8s\b
+  - \beks\b
+  - \baks\b
+  - \bopenshift\b
+  - \bhelm\b
+  frecuencia: 4.7% del total; 18% en desarrollador_backend
+machine_learning:
+  etiqueta: Machine learning
+  categoria: datos_ia
+  patrones:
+  - \bmachine learning\b
+  - \baprendizaje (automatico|de maquina|supervisado|no supervisado)\b
+  - \bmodelos? predictivos?\b
+  - \bmodelos? de (clasificacion|regresion|ml)\b
+  - \bscikit ?learn\b
+  - \bsklearn\b
+  - \bxgboost\b
+  - \blightgbm\b
+  - \bclustering\b
+  - \bml\b
+  frecuencia: 4.5% del total; 54% en ingeniero_de_machine_learning
+autenticacion:
+  etiqueta: Autenticación y control de acceso (OAuth, JWT, IAM)
+  categoria: seguridad
+  patrones:
+  - \boauth2?\b
+  - \bjwt\b
+  - \bopenid\b
+  - \bkeycloak\b
+  - \bsso\b
+  - \biam\b
+  - \bautenticacion\b
+  - \bauthentication\b
+  - \bldap\b
+  - \bsaml\b
+  frecuencia: 4.5% del total; 14% en desarrollador_full_stack
+css:
+  etiqueta: CSS
+  categoria: lenguaje
+  patrones:
+  - \bcss3?\b
+  - \bsass\b
+  - \bscss\b
+  - \btailwind
+  - \bbootstrap\b
+  - \bresponsive\b
+  - \bdiseno adaptable\b
+  frecuencia: 4.4% del total; 31% en desarrollador_frontend
+almacen_datos:
+  etiqueta: Almacenes de datos (data warehouse, data lake)
+  categoria: datos_ia
+  patrones:
+  - \bdata ?warehous
+  - \bdwh\b
+  - \bbodegas? de datos\b
+  - \bdata ?marts?\b
+  - \bsnowflake\b
+  - \bredshift\b
+  - \bbigquery\b
+  - \bsynapse\b
+  - \bdata ?lake
+  - \blakehouse\b
+  frecuencia: 4.4% del total; 55% en ingeniero_de_datos
+spring:
+  etiqueta: Spring / Spring Boot
+  categoria: framework
+  patrones:
+  - \bspring\b
+  - \bspringboot\b
+  frecuencia: 4.3% del total; 30% en desarrollador_backend
+big_data:
+  etiqueta: Big data (Spark, Hadoop, Databricks)
+  categoria: datos_ia
+  patrones:
+  - \bspark\b
+  - \bpyspark\b
+  - \bhadoop\b
+  - \bbig data\b
+  - \bhive\b
+  - \bdatabricks\b
+  - \bhdfs\b
+  frecuencia: 4.3% del total; 52% en ingeniero_de_datos
+linux:
+  etiqueta: Linux
+  categoria: nube_devops
+  patrones:
+  - \blinux\b
+  - \bunix\b
+  - \bubuntu\b
+  - \bcentos\b
+  - \bred ?hat\b
+  - \brhel\b
+  - \bdebian\b
+  frecuencia: 4.3% del total; 3% en desarrollador_backend
+html:
+  etiqueta: HTML
+  categoria: lenguaje
+  patrones:
+  - \bhtml5?\b
+  frecuencia: 4.3% del total; 25% en desarrollador_frontend
+mysql:
+  etiqueta: MySQL / MariaDB
+  categoria: base_de_datos
+  patrones:
+  - \bmysql\b
+  - \bmariadb\b
+  frecuencia: 4.3% del total; 10% en desarrollador_full_stack
+mensajeria:
+  etiqueta: Mensajería y eventos (Kafka, RabbitMQ)
+  categoria: arquitectura
+  patrones:
+  - \bkafka\b
+  - \brabbitmq\b
+  - \bpub ?/ ?sub\b
+  - \bpubsub\b
+  - \bsqs\b
+  - \bevent ?driven\b
+  - \barquitectura (orientada a|dirigida por|basada en) eventos\b
+  - \bcolas de mensajes\b
+  - \bjms\b
+  - \bactivemq\b
+  - \bmensajeria\b
+  frecuencia: 4.2% del total; 21% en desarrollador_backend
+modelado_datos:
+  etiqueta: Modelado de datos
+  categoria: base_de_datos
+  patrones:
+  - \bmodelado de datos\b
+  - \bmodelamiento de datos\b
+  - \bmodelos? de datos\b
+  - \bdata model(l)?ing\b
+  - \bmodelado dimensional\b
+  - \bentidad relacion\b
+  - \bmodelo relacional\b
+  frecuencia: 4.1% del total; 24% en ingeniero_de_datos
+nosql:
+  etiqueta: NoSQL (genérico)
+  categoria: base_de_datos
+  patrones:
+  - \bnosql\b
+  - \bcassandra\b
+  - \bdynamodb\b
+  - \bcouchbase\b
+  - \bfirestore\b
+  - \bredis\b
+  frecuencia: 4.1% del total; 17% en desarrollador_backend
+gobierno_datos:
+  etiqueta: Gobierno y calidad de datos
+  categoria: datos_ia
+  patrones:
+  - \bgobierno de (datos|la informacion)\b
+  - \bgobernanza de datos\b
+  - \bdata governance\b
+  - \bcalidad de (los )?datos\b
+  - \bdata quality\b
+  - \bmetadatos\b
+  - \blinaje\b
+  frecuencia: 4.1% del total; 33% en ingeniero_de_datos
+iac:
+  etiqueta: Infraestructura como código (Terraform)
+  categoria: nube_devops
+  patrones:
+  - \bterraform\b
+  - \binfraestructura como codigo\b
+  - \binfrastructure as code\b
+  - \biac\b
+  - \bansible\b
+  - \bpulumi\b
+  frecuencia: 3.9% del total; 8% en ingeniero_de_datos
+csharp:
+  etiqueta: C#
+  categoria: lenguaje
+  patrones:
+  - \bc#
+  - \bc sharp\b
+  - \bcsharp\b
+  frecuencia: 3.5% del total; 13% en desarrollador_backend
+ux_ui:
+  etiqueta: Diseño UX/UI
+  categoria: diseno
+  patrones:
+  - \bux\b
+  - \bui ?/ ?ux\b
+  - \bdiseno ui\b
+  - \bui design\b
+  - \bfigma\b
+  - \bexperiencia de usuario\b
+  - \buser experience\b
+  - \bdiseno de interfaces\b
+  - \busabilidad\b
+  - \bwireframes?\b
+  - \badobe xd\b
+  frecuencia: 3.2% del total; 25% en desarrollador_frontend
+mongodb:
+  etiqueta: MongoDB
+  categoria: base_de_datos
+  patrones:
+  - \bmongo(db)?\b
+  frecuencia: 2.3% del total; 10% en desarrollador_full_stack
+desarrollo_seguro:
+  etiqueta: Desarrollo seguro (OWASP)
+  categoria: seguridad
+  patrones:
+  - \bowasp\b
+  - \bdesarrollo seguro\b
+  - \bsecure coding\b
+  - \bsast\b
+  - \bdast\b
+  - \bsonarqube\b
+  - \bsonar\b
+  - \bcheckmarx\b
+  - \bfortify\b
+  frecuencia: 2.2% del total; 10% en desarrollador_full_stack
+movil_multiplataforma:
+  etiqueta: Desarrollo móvil multiplataforma (Flutter, React Native)
+  categoria: movil
+  patrones:
+  - \bflutter\b
+  - \bdart\b
+  - \breact\s*native\b
+  - \bionic\b
+  - \bxamarin\b
+  - \b\.net maui\b
+  frecuencia: 2.2% del total; 14% en desarrollador_frontend
+nextjs:
+  etiqueta: Next.js
+  categoria: framework
+  patrones:
+  - \bnext\.?js\b
+  - \bnextjs\b
+  frecuencia: 1.9% del total; 13% en desarrollador_full_stack
+algoritmos:
+  etiqueta: Estructuras de datos y algoritmos
+  categoria: fundamento
+  patrones:
+  - \bestructuras de datos\b
+  - \bdata structures\b
+  - \balgoritmos\b
+  - \balgorithms\b
+  - \bcomplejidad algoritmica\b
+  frecuencia: 1.9% del total; 10% en ingeniero_de_machine_learning
+vue:
+  etiqueta: Vue
+  categoria: framework
+  patrones:
+  - \bvue(\.?js)?\b
+  - \bnuxt
+  frecuencia: 1.4% del total; 12% en desarrollador_frontend
+mlops:
+  etiqueta: MLOps
+  categoria: datos_ia
+  patrones:
+  - \bmlops\b
+  - \bmlflow\b
+  - \bkubeflow\b
+  - \bsagemaker\b
+  - \bvertex ai\b
+  - \bdespliegue de modelos\b
+  - \bmodel deployment\b
+  frecuencia: 1.2% del total; 16% en ingeniero_de_machine_learning
+orquestacion_datos:
+  etiqueta: Orquestación de flujos de datos (Airflow)
+  categoria: datos_ia
+  patrones:
+  - \bairflow\b
+  - \bprefect\b
+  - \bdagster\b
+  - \bcloud composer\b
+  frecuencia: 1.0% del total; 15% en ingeniero_de_datos

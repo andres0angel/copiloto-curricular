@@ -1,0 +1,148 @@
+{
+ "desacuerdos": 493,
+ "muestra": 20,
+ "juzgados": 20,
+ "acierta_gemini": 16,
+ "juicios": [
+  {
+   "vid": "85ca34b9ce643339",
+   "concepto": "ofimatica",
+   "marcado_por": "humano",
+   "respuesta": "no",
+   "acierta_gemini": true
+  },
+  {
+   "vid": "09f7bbef7a9b69c1",
+   "concepto": "ml_ia",
+   "marcado_por": "gemini",
+   "respuesta": "no",
+   "acierta_gemini": false
+  },
+  {
+   "vid": "f302339e119391b5",
+   "concepto": "bases_datos_sql",
+   "marcado_por": "gemini",
+   "respuesta": "si",
+   "acierta_gemini": true
+  },
+  {
+   "vid": "e53c36fa7c29a109",
+   "concepto": "analisis_bi",
+   "marcado_por": "humano",
+   "respuesta": "si",
+   "acierta_gemini": false
+  },
+  {
+   "vid": "57256d5fe511a11d",
+   "concepto": "estadistica",
+   "marcado_por": "humano",
+   "respuesta": "no",
+   "acierta_gemini": true
+  },
+  {
+   "vid": "b54525add3e5ca02",
+   "concepto": "backend",
+   "marcado_por": "gemini",
+   "respuesta": "si",
+   "acierta_gemini": true
+  },
+  {
+   "vid": "38f5f628911f7aac",
+   "concepto": "programacion",
+   "marcado_por": "gemini",
+   "respuesta": "si",
+   "acierta_gemini": true
+  },
+  {
+   "vid": "ccd984a1aaa9341e",
+   "concepto": "erp",
+   "marcado_por": "gemini",
+   "respuesta": "si",
+   "acierta_gemini": true
+  },
+  {
+   "vid": "364f2797bd459374",
+   "concepto": "calidad",
+   "marcado_por": "humano",
+   "respuesta": "no",
+   "acierta_gemini": true
+  },
+  {
+   "vid": "940a12ad87813ec3",
+   "concepto": "nube",
+   "marcado_por": "humano",
+   "respuesta": "no",
+   "acierta_gemini": true
+  },
+  {
+   "vid": "d80d759ff8441571",
+   "concepto": "ia_generativa",
+   "marcado_por": "humano",
+   "respuesta": "no",
+   "acierta_gemini": true
+  },
+  {
+   "vid": "d978a94fd93290ae",
+   "concepto": "ingenieria_datos",
+   "marcado_por": "humano",
+   "respuesta": "si",
+   "acierta_gemini": false
+  },
+  {
+   "vid": "39c94f33dd8e9b7c",
+   "concepto": "nube",
+   "marcado_por": "gemini",
+   "respuesta": "si",
+   "acierta_gemini": true
+  },
+  {
+   "vid": "668072554ff2d4c5",
+   "concepto": "requisitos",
+   "marcado_por": "gemini",
+   "respuesta": "si",
+   "acierta_gemini": true
+  },
+  {
+   "vid": "364f2797bd459374",
+   "concepto": "frontend",
+   "marcado_por": "gemini",
+   "respuesta": "si",
+   "acierta_gemini": true
+  },
+  {
+   "vid": "a03aa3d0e7769610",
+   "concepto": "requisitos",
+   "marcado_por": "humano",
+   "respuesta": "si",
+   "acierta_gemini": false
+  },
+  {
+   "vid": "03af1b26152b90a7",
+   "concepto": "gestion_agil",
+   "marcado_por": "humano",
+   "respuesta": "no",
+   "acierta_gemini": true
+  },
+  {
+   "vid": "6a6d7cb8dc1bbc01",
+   "concepto": "ux_ui",
+   "marcado_por": "humano",
+   "respuesta": "no",
+   "acierta_gemini": true
+  },
+  {
+   "vid": "13dba49226ddba35",
+   "concepto": "arquitectura",
+   "marcado_por": "gemini",
+   "respuesta": "si",
+   "acierta_gemini": true
+  },
+  {
+   "vid": "df50846cbc7d3446",
+   "concepto": "movil",
+   "marcado_por": "gemini",
+   "respuesta": "si",
+   "acierta_gemini": true
+  }
+ ]
+}

@@ -1,0 +1,400 @@
+# Competencias candidatas para el catálogo (ESPECIFICACION §9.8).
+#
+# Origen: etiquetas de tecnologías de Get on Board (1 011 etiquetas curadas, con
+# sinónimos) más términos en español frecuentes en el Servicio Público de Empleo.
+# `patrones` son expresiones regulares que se aplican al título y la descripción
+# normalizados (minúsculas, sin tildes, conservando + # . /). Sirven para medir
+# frecuencias y como línea base por diccionario; el modelo final aprende de las
+# etiquetas, no de estos patrones.
+#
+# `nota` marca las candidatas que requieren una decisión de Andrés.
+
+# --- Lenguajes ---------------------------------------------------------------
+python:
+  etiqueta: Python
+  categoria: lenguaje
+  patrones: ['\bpython\b', '\bpyton\b', '\bphyton\b', '\bpyspark\b']
+java:
+  etiqueta: Java
+  categoria: lenguaje
+  patrones: ['\bjava\b(?!\s*script)', '\bjava ?(ee|se|8|11|17|21)\b']
+javascript:
+  etiqueta: JavaScript
+  categoria: lenguaje
+  patrones: ['\bjavascript\b', '\bjava script\b', '\becmascript\b', '\bes6\b', '\bvanilla js\b']
+typescript:
+  etiqueta: TypeScript
+  categoria: lenguaje
+  patrones: ['\btypescript\b']
+csharp:
+  etiqueta: C#
+  categoria: lenguaje
+  patrones: ['\bc#', '\bc sharp\b', '\bcsharp\b']
+dotnet:
+  etiqueta: .NET
+  categoria: framework
+  patrones: ['(?<![a-z0-9])\.net\b', '\bdotnet\b', '\basp\.net\b', '\bnet core\b', '\bnet framework\b', '\bvb\.net\b', '\bblazor\b', '\bentity framework\b']
+php:
+  etiqueta: PHP
+  categoria: lenguaje
+  patrones: ['\bphp\b', '\blaravel\b', '\bsymfony\b', '\bcodeigniter\b']
+golang:
+  etiqueta: Go
+  categoria: lenguaje
+  patrones: ['\bgolang\b', '\b(lenguaje|lenguajes|programacion en|desarrollo en|experiencia en) go\b', '\bgo (y |o |/ ?)?(python|java|rust|node|kotlin|c\+\+)\b', '\b(python|java|rust|node|kotlin|c\+\+|typescript) (y |o |/ ?)?go\b']
+kotlin:
+  etiqueta: Kotlin
+  categoria: lenguaje
+  patrones: ['\bkotlin\b']
+cpp:
+  etiqueta: C++
+  categoria: lenguaje
+  patrones: ['\bc\+\+']
+lenguaje_r:
+  etiqueta: R
+  categoria: lenguaje
+  patrones: ['\b(python|sql|sas|spss|stata|scala|matlab) (y |o |/ ?)?r\b', '\br (y |o |/ ?)?(python|sql|sas|spss|stata|matlab)\b', '\blenguaje r\b', '\brstudio\b', '\bshiny\b', '\btidyverse\b', '\bggplot2?\b']
+sql:
+  etiqueta: SQL
+  categoria: lenguaje
+  patrones: ['\bsql\b', '\bplsql\b', '\btsql\b', '\bprocedimientos almacenados\b', '\bstored procedures?\b']
+bash:
+  etiqueta: Bash / scripting de shell
+  categoria: lenguaje
+  patrones: ['\bbash\b', '\bshell scripting\b', '\bshell script', '\bpowershell\b']
+html:
+  etiqueta: HTML
+  categoria: lenguaje
+  patrones: ['\bhtml5?\b']
+css:
+  etiqueta: CSS
+  categoria: lenguaje
+  patrones: ['\bcss3?\b', '\bsass\b', '\bscss\b', '\btailwind', '\bbootstrap\b', '\bresponsive\b', '\bdiseno adaptable\b']
+
+# --- Frameworks ----------------------------------------------------------------
+react:
+  etiqueta: React
+  categoria: framework
+  patrones: ['\breact(\.?js)?\b(?!\s*native)', '\breactjs\b', '\bredux\b']
+angular:
+  etiqueta: Angular
+  categoria: framework
+  patrones: ['\bangular(\.?js)?\b']
+vue:
+  etiqueta: Vue
+  categoria: framework
+  patrones: ['\bvue(\.?js)?\b', '\bnuxt']
+nextjs:
+  etiqueta: Next.js
+  categoria: framework
+  patrones: ['\bnext\.?js\b', '\bnextjs\b']
+nodejs:
+  etiqueta: Node.js
+  categoria: framework
+  patrones: ['\bnode(\.?js)?\b', '\bnodejs\b', '\bexpress\.?js\b', '\bnest\.?js\b', '\bnestjs\b']
+spring:
+  etiqueta: Spring / Spring Boot
+  categoria: framework
+  patrones: ['\bspring\b', '\bspringboot\b']
+python_web:
+  etiqueta: Frameworks web de Python (Django, Flask, FastAPI)
+  categoria: framework
+  patrones: ['\bdjango\b', '\bflask\b', '\bfastapi\b']
+python_datos:
+  etiqueta: Ecosistema de datos de Python (pandas, NumPy)
+  categoria: datos_ia
+  patrones: ['\bpandas\b', '\bnumpy\b', '\bscipy\b', '\bpolars\b', '\bjupyter\b', '\bmatplotlib\b', '\bseaborn\b']
+
+# --- Bases de datos --------------------------------------------------------------
+bases_de_datos:
+  etiqueta: Bases de datos (genérico)
+  categoria: base_de_datos
+  patrones: ['\bbases? de datos\b', '\bdatabases?\b']
+  nota: Genérico; se solapa con SQL y con cada motor. ¿Se conserva para el vínculo con Bases de Datos I/II?
+modelado_datos:
+  etiqueta: Modelado de datos
+  categoria: base_de_datos
+  patrones: ['\bmodelado de datos\b', '\bmodelamiento de datos\b', '\bmodelos? de datos\b', '\bdata model(l)?ing\b', '\bmodelado dimensional\b', '\bentidad relacion\b', '\bmodelo relacional\b']
+postgresql:
+  etiqueta: PostgreSQL
+  categoria: base_de_datos
+  patrones: ['\bpostgre(s|sql)?\b', '\bpsql\b']
+mysql:
+  etiqueta: MySQL / MariaDB
+  categoria: base_de_datos
+  patrones: ['\bmysql\b', '\bmariadb\b']
+sql_server:
+  etiqueta: SQL Server
+  categoria: base_de_datos
+  patrones: ['\bsql server\b', '\bsqlserver\b', '\bmssql\b', '\bssms\b']
+oracle_db:
+  etiqueta: Oracle Database
+  categoria: base_de_datos
+  patrones: ['\boracle\b']
+mongodb:
+  etiqueta: MongoDB
+  categoria: base_de_datos
+  patrones: ['\bmongo(db)?\b']
+nosql:
+  etiqueta: NoSQL (genérico)
+  categoria: base_de_datos
+  patrones: ['\bnosql\b', '\bcassandra\b', '\bdynamodb\b', '\bcouchbase\b', '\bfirestore\b', '\bredis\b']
+
+# --- Datos e IA --------------------------------------------------------------------
+excel:
+  etiqueta: Excel
+  categoria: herramienta
+  patrones: ['\bexcel\b', '\btablas dinamicas\b', '\bmacros?\b', '\bvba\b', '\bhojas? de calculo\b']
+power_bi:
+  etiqueta: Power BI
+  categoria: herramienta
+  patrones: ['\bpower ?bi\b', '\bdax\b', '\bpower query\b']
+tableau:
+  etiqueta: Tableau
+  categoria: herramienta
+  patrones: ['\btableau\b']
+visualizacion:
+  etiqueta: Visualización de datos y tableros
+  categoria: datos_ia
+  patrones: ['\bvisualizacion de (datos|informacion)\b', '\bdata ?viz\b', '\bdata visualization\b', '\bdashboards?\b', '\btableros?\b', '\blooker\b', '\bqlik', '\bstorytelling\b']
+inteligencia_negocios:
+  etiqueta: Inteligencia de negocios (BI)
+  categoria: datos_ia
+  patrones: ['\binteligencia de negocios\b', '\bbusiness intelligence\b', '(?<!power )\bbi\b']
+analisis_datos:
+  etiqueta: Análisis de datos
+  categoria: datos_ia
+  patrones: ['\banalisis de datos\b', '\banalitica de datos\b', '\bdata analy(sis|tics)\b', '\banalisis de (la )?informacion\b']
+estadistica:
+  etiqueta: Estadística
+  categoria: datos_ia
+  patrones: ['\bestadistic[ao]s?\b', '\bstatistic(s|al)\b', '\bprobabilidad(es)?\b', '\binferencia\b', '(?<!pruebas de )\bregresion(es)?\b', '\bpruebas de hipotesis\b', '\bseries de tiempo\b', '\btime series\b']
+etl:
+  etiqueta: ETL / integración de datos
+  categoria: datos_ia
+  patrones: ['\betl\b', '\belt\b', '\bssis\b', '\bpentaho\b', '\btalend\b', '\bdatastage\b', '\bpowercenter\b', '\bdata ?factory\b', '\bpipelines? de datos\b', '\bdata pipelines?\b', '\bintegracion de datos\b', '\bdata integration\b']
+almacen_datos:
+  etiqueta: Almacenes de datos (data warehouse, data lake)
+  categoria: datos_ia
+  patrones: ['\bdata ?warehous', '\bdwh\b', '\bbodegas? de datos\b', '\bdata ?marts?\b', '\bsnowflake\b', '\bredshift\b', '\bbigquery\b', '\bsynapse\b', '\bdata ?lake', '\blakehouse\b']
+big_data:
+  etiqueta: Big data (Spark, Hadoop, Databricks)
+  categoria: datos_ia
+  patrones: ['\bspark\b', '\bpyspark\b', '\bhadoop\b', '\bbig data\b', '\bhive\b', '\bdatabricks\b', '\bhdfs\b']
+orquestacion_datos:
+  etiqueta: Orquestación de flujos de datos (Airflow)
+  categoria: datos_ia
+  patrones: ['\bairflow\b', '\bprefect\b', '\bdagster\b', '\bcloud composer\b']
+gobierno_datos:
+  etiqueta: Gobierno y calidad de datos
+  categoria: datos_ia
+  patrones: ['\bgobierno de (datos|la informacion)\b', '\bgobernanza de datos\b', '\bdata governance\b', '\bcalidad de (los )?datos\b', '\bdata quality\b', '\bmetadatos\b', '\blinaje\b']
+machine_learning:
+  etiqueta: Machine learning
+  categoria: datos_ia
+  patrones: ['\bmachine learning\b', '\baprendizaje (automatico|de maquina|supervisado|no supervisado)\b', '\bmodelos? predictivos?\b', '\bmodelos? de (clasificacion|regresion|ml)\b', '\bscikit ?learn\b', '\bsklearn\b', '\bxgboost\b', '\blightgbm\b', '\bclustering\b', '\bml\b']
+deep_learning:
+  etiqueta: Deep learning (TensorFlow, PyTorch)
+  categoria: datos_ia
+  patrones: ['\bdeep learning\b', '\baprendizaje profundo\b', '\bredes neuronales\b', '\bneural networks?\b', '\btensorflow\b', '\bpytorch\b', '\bkeras\b']
+nlp:
+  etiqueta: Procesamiento de lenguaje natural
+  categoria: datos_ia
+  patrones: ['\bnlp\b', '\bprocesamiento de lenguaje natural\b', '\bnatural language processing\b', '\bnlu\b', '\bchatbots?\b', '\bspacy\b', '\bnltk\b']
+vision_computador:
+  etiqueta: Visión por computador
+  categoria: datos_ia
+  patrones: ['\bvision (por computador(a)?|artificial|computacional)\b', '\bcomputer vision\b', '\bopencv\b', '\byolo\b', '\bprocesamiento de imagenes\b']
+ia_generativa:
+  etiqueta: IA generativa y LLM
+  categoria: datos_ia
+  patrones: ['\bllms?\b', '\blarge language models?\b', '\bia generativa\b', '\binteligencia artificial generativa\b', '\bgenerative ai\b', '\bgen ?ai\b', '\brag\b', '\bprompt engineering\b', '\bingenieria de prompts?\b', '\blangchain\b', '\blanggraph\b', '\bopenai\b', '\bgpt', '\bagentes? de (ia|inteligencia artificial)\b', '\bai agents?\b', '\bembeddings?\b', '\bbases de datos vectoriales\b', '\bvector (database|db|stores?)\b', '\bllamaindex\b']
+mlops:
+  etiqueta: MLOps
+  categoria: datos_ia
+  patrones: ['\bmlops\b', '\bmlflow\b', '\bkubeflow\b', '\bsagemaker\b', '\bvertex ai\b', '\bdespliegue de modelos\b', '\bmodel deployment\b']
+ia_generico:
+  etiqueta: Inteligencia artificial (genérico)
+  categoria: datos_ia
+  patrones: ['\binteligencia artificial\b', '\bartificial intelligence\b', '\bia\b', '\bai\b']
+  nota: Genérico; se solapa con ML e IA generativa. Propuesta, descartarlo y quedarse con las específicas.
+
+# --- Nube y DevOps ----------------------------------------------------------------
+aws:
+  etiqueta: AWS
+  categoria: nube_devops
+  patrones: ['\baws\b', '\bamazon web services\b', '\bec2\b', '\bs3\b', '\bcloudformation\b', '\baws lambda\b']
+azure:
+  etiqueta: Microsoft Azure
+  categoria: nube_devops
+  patrones: ['\bazure\b']
+gcp:
+  etiqueta: Google Cloud Platform
+  categoria: nube_devops
+  patrones: ['\bgcp\b', '\bgoogle cloud\b', '\bcloud run\b', '\bgke\b']
+nube_generico:
+  etiqueta: Computación en la nube (genérico)
+  categoria: nube_devops
+  patrones: ['\bcloud\b', '\bnube\b', '\bcloud computing\b', '\bsaas\b', '\bpaas\b', '\biaas\b']
+  nota: Genérico; se solapa con AWS, Azure y GCP. Útil para el vínculo con "Servicios en la Nube".
+docker:
+  etiqueta: Docker y contenedores
+  categoria: nube_devops
+  patrones: ['\bdocker\b', '\bcontenedores\b', '\bcontainers?\b', '\bpodman\b']
+kubernetes:
+  etiqueta: Kubernetes
+  categoria: nube_devops
+  patrones: ['\bkubernetes\b', '\bk8s\b', '\beks\b', '\baks\b', '\bopenshift\b', '\bhelm\b']
+devops_cicd:
+  etiqueta: DevOps e integración y despliegue continuos (CI/CD)
+  categoria: nube_devops
+  patrones: ['\bci ?/ ?cd\b', '\bcicd\b', '\bci cd\b', '\bintegracion continua\b', '\bentrega continua\b', '\bdespliegue continuo\b', '\bcontinuous (integration|delivery|deployment)\b', '\bjenkins\b', '\bgithub actions\b', '\bgitlab ci\b', '\bazure devops\b', '\bargo ?cd\b', '\bdevops\b', '\bdevsecops\b', '\bsre\b']
+iac:
+  etiqueta: Infraestructura como código (Terraform)
+  categoria: nube_devops
+  patrones: ['\bterraform\b', '\binfraestructura como codigo\b', '\binfrastructure as code\b', '\biac\b', '\bansible\b', '\bpulumi\b']
+linux:
+  etiqueta: Linux
+  categoria: nube_devops
+  patrones: ['\blinux\b', '\bunix\b', '\bubuntu\b', '\bcentos\b', '\bred ?hat\b', '\brhel\b', '\bdebian\b']
+git:
+  etiqueta: Git y control de versiones
+  categoria: herramienta
+  patrones: ['\bgit\b', '\bgithub\b', '\bgitlab\b', '\bbitbucket\b', '\bcontrol de versiones\b', '\bversion control\b', '\bgitflow\b']
+observabilidad:
+  etiqueta: Monitoreo y observabilidad
+  categoria: nube_devops
+  patrones: ['\bobservabilidad\b', '\bobservability\b', '\bmonitoreo (de )?(aplicaciones|servicios|infraestructura|sistemas|plataformas|logs|metricas|rendimiento|servidores|redes|procesos de datos)\b', '\b(application|infrastructure|cloud|performance) monitoring\b', '\bapm\b', '\bgrafana\b', '\bprometheus\b', '\bdatadog\b', '\bnew relic\b', '\bdynatrace\b', '\belk\b', '\belasticsearch\b', '\bkibana\b', '\bsplunk\b', '\bopentelemetry\b']
+infraestructura:
+  etiqueta: Infraestructura y servidores (Windows Server, virtualización)
+  categoria: nube_devops
+  patrones: ['\bwindows server\b', '\bvirtualizacion\b', '\bvmware\b', '\bhyper ?v\b', '\bservidores\b', '(?<!sql )\bservers?\b', '\bdirectorio activo\b', '\bactive directory\b']
+
+# --- Arquitectura y desarrollo -------------------------------------------------------
+apis:
+  etiqueta: APIs y servicios web (REST, SOAP)
+  categoria: arquitectura
+  patrones: ['\bapi ?rest\b', '\brest ?apis?\b', '\brestful\b', '\bservicios rest\b', '\brest services?\b', '\bapis?\b', '\bservicios web\b', '\bweb ?services?\b', '\bsoap\b', '\bopenapi\b', '\bswagger\b', '\bpostman\b']
+graphql:
+  etiqueta: GraphQL
+  categoria: arquitectura
+  patrones: ['\bgraphql\b']
+microservicios:
+  etiqueta: Microservicios
+  categoria: arquitectura
+  patrones: ['\bmicro ?servicios?\b', '\bmicro ?services?\b', '\bmicroservice']
+mensajeria:
+  etiqueta: Mensajería y eventos (Kafka, RabbitMQ)
+  categoria: arquitectura
+  patrones: ['\bkafka\b', '\brabbitmq\b', '\bpub ?/ ?sub\b', '\bpubsub\b', '\bsqs\b', '\bevent ?driven\b', '\barquitectura (orientada a|dirigida por|basada en) eventos\b', '\bcolas de mensajes\b', '\bjms\b', '\bactivemq\b', '\bmensajeria\b']
+arquitectura_software:
+  etiqueta: Arquitectura de software
+  categoria: arquitectura
+  patrones: ['\barquitectura de software\b', '\bsoftware architecture\b', '\barquitecturas? (hexagonal|limpia|de soluciones|orientada a servicios|serverless|distribuidas?)\b', '\bclean architecture\b', '\bhexagonal\b', '\bddd\b', '\bdomain driven design\b', '\bsoa\b', '\bserverless\b', '\bsistemas distribuidos\b', '\bdistributed systems\b', '\barquitecto de software\b']
+diseno_software:
+  etiqueta: Patrones de diseño, SOLID y código limpio
+  categoria: practica
+  patrones: ['\bpatrones de diseno\b', '\bdesign patterns?\b', '\bprincipios solid\b', '\bsolid principles\b', '\bsolid (y |/ )?(clean|dry|kiss|patrones|design)\b', '\b(clean code|patrones de diseno|design patterns|dry|kiss) (y |/ )?solid\b', '\bclean code\b', '\bcodigo limpio\b', '\bbuenas practicas de (programacion|desarrollo|codigo)\b', '\brefactor(ing|izacion)\b']
+poo:
+  etiqueta: Programación orientada a objetos
+  categoria: fundamento
+  patrones: ['\bprogramacion orientada a objetos\b', '\borientad[ao] a objetos\b', '\bpoo\b', '\boop\b', '\bobject oriented\b']
+algoritmos:
+  etiqueta: Estructuras de datos y algoritmos
+  categoria: fundamento
+  patrones: ['\bestructuras de datos\b', '\bdata structures\b', '\balgoritmos\b', '\balgorithms\b', '\bcomplejidad algoritmica\b']
+
+# --- Calidad de software -------------------------------------------------------------
+pruebas_automatizadas:
+  etiqueta: Automatización de pruebas
+  categoria: calidad
+  patrones: ['\bautomatizacion de pruebas\b', '\bpruebas automatizadas\b', '\btest automation\b', '\bautomated testing\b', '\bqa automation\b', '\bselenium\b', '\bcypress\b', '\bplaywright\b', '\bappium\b', '\bcucumber\b', '\bgherkin\b', '\bbdd\b', '\brobot framework\b', '\bserenity\b', '\bkatalon\b', '\bwebdriver\b']
+pruebas_unitarias:
+  etiqueta: Pruebas unitarias y TDD
+  categoria: calidad
+  patrones: ['\bpruebas unitarias\b', '\bunit test(s|ing)?\b', '\bjunit\b', '\bjest\b', '\bpytest\b', '\bmockito\b', '\btdd\b', '\btest driven\b', '\bxunit\b', '\bnunit\b', '\bjasmine\b', '\bkarma\b', '\bmocha\b', '\bvitest\b']
+qa_funcional:
+  etiqueta: QA y pruebas funcionales
+  categoria: calidad
+  patrones: ['\bpruebas funcionales\b', '\bfunctional testing\b', '\bpruebas manuales\b', '\bmanual testing\b', '\bcasos de prueba\b', '\btest cases\b', '\bplan(es)? de pruebas?\b', '\baseguramiento de (la )?calidad\b', '\bquality assurance\b', '\b(analista|ingeniero|lider|tester) (de )?qa\b', '\bqa (analyst|engineer|manual|funcional|tester)\b', '\btester\b', '\bpruebas de (integracion|regresion|aceptacion|sistema)\b', '\bregression testing\b', '\btestlink\b', '\bxray\b', '\bzephyr\b']
+pruebas_rendimiento:
+  etiqueta: Pruebas de rendimiento
+  categoria: calidad
+  patrones: ['\bpruebas de (rendimiento|carga|estres|performance)\b', '\bperformance testing\b', '\bload testing\b', '\bjmeter\b', '\bk6\b', '\bgatling\b', '\bloadrunner\b', '\bblazemeter\b']
+
+# --- Gestión y requisitos ---------------------------------------------------------------
+agil:
+  etiqueta: Metodologías ágiles (Scrum, Kanban)
+  categoria: practica
+  patrones: ['\bmetodologias? agiles?\b', '\bmarcos? agiles?\b', '\bmetodologia agil\b', '\bentornos? agiles?\b', '\bequipos? agiles?\b', '\bagile\b', '\bscrum\b', '\bkanban\b', '\bsprints?\b']
+jira:
+  etiqueta: Herramientas de gestión ágil (Jira, Confluence)
+  categoria: herramienta
+  patrones: ['\bjira\b', '\bconfluence\b', '\btrello\b', '\bazure boards\b']
+gestion_proyectos:
+  etiqueta: Gestión de proyectos
+  categoria: practica
+  patrones: ['\bgestion de proyectos\b', '\bproject management\b', '\bpmp\b', '\bpmbok\b', '\bgerencia de proyectos\b', '\bdireccion de proyectos\b']
+requisitos:
+  etiqueta: Ingeniería de requisitos y análisis funcional
+  categoria: practica
+  patrones: ['\blevantamiento de (requ?erimientos|requisitos|informacion)\b', '\bingenieria de requisitos\b', '\banalisis de (requ?erimientos|requisitos)\b', '\brequirements? (gathering|engineering|analysis)\b', '\bhistorias de usuario\b', '\buser stories\b', '\bcasos de uso\b', '\buml\b', '\banalisis funcional\b', '\bbusiness analysis\b', '\bbpmn\b']
+
+# --- Seguridad e infraestructura de red ------------------------------------------------------
+ciberseguridad:
+  etiqueta: Ciberseguridad
+  categoria: seguridad
+  patrones: ['\bciberseguridad\b', '\bcybersecurity\b', '\bseguridad (informatica|de la informacion|de redes|en la nube|ofensiva)\b', '\bsiem\b', '\bsoc\b', '\bpentest(ing)?\b', '\bpruebas de penetracion\b', '\bethical hacking\b', '\bhacking etico\b', '\bvulnerabilidad(es)?\b', '\bvulnerability\b', '\biso ?27001\b', '\bnist\b']
+desarrollo_seguro:
+  etiqueta: Desarrollo seguro (OWASP)
+  categoria: seguridad
+  patrones: ['\bowasp\b', '\bdesarrollo seguro\b', '\bsecure coding\b', '\bsast\b', '\bdast\b', '\bsonarqube\b', '\bsonar\b', '\bcheckmarx\b', '\bfortify\b']
+autenticacion:
+  etiqueta: Autenticación y control de acceso (OAuth, JWT, IAM)
+  categoria: seguridad
+  patrones: ['\boauth2?\b', '\bjwt\b', '\bopenid\b', '\bkeycloak\b', '\bsso\b', '\biam\b', '\bautenticacion\b', '\bauthentication\b', '\bldap\b', '\bsaml\b']
+redes:
+  etiqueta: Redes y telecomunicaciones
+  categoria: seguridad
+  patrones: ['\bredes\b(?! sociales| neuronales)', '\bnetworking\b', '\btcp ?/ ?ip\b', '\bcisco\b', '\bccna\b', '\benrutamiento\b', '\brouting\b', '\bswitching\b', '\bvpn\b', '\bdns\b', '\bfirewalls?\b', '\bfortinet\b', '\btelecomunicaciones\b']
+soporte_ti:
+  etiqueta: Soporte técnico y mesa de ayuda (ITIL)
+  categoria: soporte
+  patrones: ['\bsoporte tecnico\b', '\bmesa de ayuda\b', '\bhelp ?desk\b', '\bservice ?desk\b', '\bitil\b', '\bsoporte (de )?(primer|segundo|tercer) nivel\b', '\bmantenimiento (preventivo|correctivo)\b', '\bhardware\b']
+
+# --- Plataformas empresariales y móvil ------------------------------------------------------------
+movil_nativo:
+  etiqueta: Desarrollo móvil nativo (Android, iOS)
+  categoria: movil
+  patrones: ['\bandroid\b', '\bios\b', '\bswift\b', '\bswiftui\b', '\bjetpack compose\b', '\bxcode\b']
+movil_multiplataforma:
+  etiqueta: Desarrollo móvil multiplataforma (Flutter, React Native)
+  categoria: movil
+  patrones: ['\bflutter\b', '\bdart\b', '\breact\s*native\b', '\bionic\b', '\bxamarin\b', '\b\.net maui\b']
+ux_ui:
+  etiqueta: Diseño UX/UI
+  categoria: diseno
+  patrones: ['\bux\b', '\bui ?/ ?ux\b', '\bdiseno ui\b', '\bui design\b', '\bfigma\b', '\bexperiencia de usuario\b', '\buser experience\b', '\bdiseno de interfaces\b', '\busabilidad\b', '\bwireframes?\b', '\badobe xd\b']
+erp:
+  etiqueta: ERP (SAP, Odoo, Dynamics)
+  categoria: plataforma
+  patrones: ['\bsap\b', '\babap\b', '\bs/?4 ?hana\b', '\bhana\b', '\bfiori\b', '\bodoo\b', '\berp\b', '\bdynamics 365\b', '\bsiesa\b', '\bjd edwards\b']
+crm_salesforce:
+  etiqueta: CRM (Salesforce)
+  categoria: plataforma
+  patrones: ['\bsalesforce\b', '\bapex\b', '\blwc\b', '\bcrm\b', '\bhubspot\b']
+rpa_lowcode:
+  etiqueta: RPA y low-code (UiPath, Power Platform)
+  categoria: plataforma
+  patrones: ['\brpa\b', '\buipath\b', '\bautomation anywhere\b', '\bblue prism\b', '\bpower automate\b', '\bpower apps\b', '\bpower platform\b', '\boutsystems\b', '\blow ?code\b', '\brocketbot\b', '\bappian\b']
+mainframe:
+  etiqueta: Mainframe (COBOL, AS/400)
+  categoria: plataforma
+  patrones: ['\bcobol\b', '\bmainframe\b', '\bas/?400\b', '\bjcl\b', '\bcics\b', '\bdb2\b', '\brpg\b']
+
+# --- Transversal (no curricular) ---------------------------------------------------------------------
+ingles:
+  etiqueta: Inglés
+  categoria: idioma
+  patrones: ['\bingles\b', '\benglish\b', '\bbilingue\b', '\bbilingual\b', '\bb2\b', '\bc1\b', '\btoefl\b', '\bielts\b']
+  nota: Muy pedido, pero ninguna asignatura del plan lo cubre; en el planificador siempre quedaría como faltante. ¿Entra al catálogo solo para el mapa de mercado?
