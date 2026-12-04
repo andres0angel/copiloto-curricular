@@ -3,7 +3,9 @@
 Práctica Académica Especial · Facultad de Minas · Universidad Nacional de Colombia, Sede Medellín
 Autor: Andrés Felipe Díez Ángel · Director: Jaime Alberto Guzmán Luna · Datos del periodo 2026-2
 
-[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/andres0angel/copiloto-curricular/blob/main/notebooks/copiloto_end_to_end.ipynb)
+[![Abrir la app](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://copiloto-curricular-unal.streamlit.app) [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/andres0angel/copiloto-curricular/blob/main/notebooks/copiloto_end_to_end.ipynb)
+
+**Usar el copiloto en la nube, sin instalar nada:** https://copiloto-curricular-unal.streamlit.app (Streamlit Community Cloud; si estuvo inactiva, tarda un minuto en despertar).
 
 ## Qué hace
 

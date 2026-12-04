@@ -19,7 +19,8 @@ scikit-learn>=1.5
 joblib>=1.4
 
 # Recomendador e interfaz local
-ortools>=9.10,<9.15  # planificador (CP-SAT). 9.15 lo bloquea Smart App Control de Windows
+ortools>=9.10,<9.15; sys_platform == "win32"   # planificador (CP-SAT). En Windows, Smart App Control bloquea la 9.15
+ortools>=9.10; sys_platform != "win32"          # en Linux (Colab, Streamlit Cloud con Python 3.14) sirve la 9.15
 pandas>=2.2
 streamlit>=1.50
 altair>=5.0                 # gráficos de la interfaz (viene con streamlit)
