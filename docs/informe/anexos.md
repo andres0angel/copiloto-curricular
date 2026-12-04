@@ -513,31 +513,31 @@ Los diez casos se generan con `scripts/validar_casos.py`; cada plan pasa por el 
 ### C01. Analista de datos, avance hasta el semestre 4
 
 - Entrada: 15 asignaturas aprobadas, optativas aprobadas: ninguna, libre elección aprobada: 0 créditos, carga máxima 18.
-- Salida: 7 semestres (H mín. 7), cobertura 100 %, relevancia de las optativas 17,5, estado óptimo, 1,4 s.
+- Salida: 7 semestres (H mín. 7), cobertura 100 %, relevancia de las optativas 18,3, estado óptimo, 1,3 s.
 - Verificación: todas las restricciones se cumplen.
 
 | Sem. | Código | Asignatura | Créd. | Tipología | Horario (sem. 1) | Aporte al rol |
-| ------- | ------- | ------------------ | -----: | -------------- | -------------- | -------------------- |
+| ------- | ------- | ------------------ | -----: | -------------- | ------------- | -------------------- |
 | 1 | 3007331 | Simulación de Sistemas | 3 | disciplinar obligatoria | Martes 14:00–16:00, Miércoles 08:00–10:00 | — |
 | 1 | 3007847 | Bases de Datos I | 3 | disciplinar obligatoria | Martes 16:00–18:00, Jueves 16:00–18:00 | Nuevos: Computación en la nube, Desarrollo backend y APIs |
 | 1 | 3007852 | Ingeniería de Requisitos | 3 | disciplinar obligatoria | Martes 18:00–20:00, Jueves 18:00–20:00 | — |
 | 1 | 3007865 | Redes y Telecomunicaciones I | 3 | disciplinar obligatoria | Martes 08:00–10:00, Jueves 08:00–10:00 | Nuevos: Redes |
 | 1 | 3010408 | Fundamentos de Proyectos en Ingeniería | 3 | disciplinar obligatoria | Martes 10:00–12:00, Jueves 10:00–12:00 | — |
-| 1 | 3011093 | Computación Paralela | 3 | disciplinar optativa | Miércoles 14:00–16:00, Viernes 14:00–16:00 | Relevancia 0,4 |
+| 1 | 3010762 | Fundamentos de arquitectura de software | 3 | disciplinar optativa | Martes 12:00–14:00, Jueves 12:00–14:00 | Relevancia 0,9 |
 | 2 (tent.) | 3010440 | Calidad de Software | 3 | disciplinar obligatoria |  | Nuevos: Seguridad informática, Calidad y pruebas de software |
 | 2 (tent.) | 3010476 | Introducción a la Inteligencia Artificial | 3 | disciplinar obligatoria |  | Nuevos: Machine learning e IA |
-| 2 (tent.) | 3006915 | Estadística II | 4 | fundamentacion optativa |  | Relevancia 0,0 |
+| 2 (tent.) | 3006915 | Estadística II | 4 | fundamentacion optativa |  | Relevancia 0,3 |
 | 2 (tent.) | 3006931 | Introducción al Manejo de Datos Estadísticos | 4 | fundamentacion optativa |  | Relevancia 0,3 |
 | 2 (tent.) | 3007595 | Redes Teleinformáticas I | 4 | disciplinar optativa |  | Relevancia 0,5 |
 | 3 (tent.) | 3010415 | Introducción al Análisis de Decisiones | 3 | disciplinar obligatoria |  | — |
 | 3 (tent.) | 3011020 | Fundamentos de Analítica | 3 | disciplinar obligatoria |  | — |
 | 3 (tent.) | 3010407 | Estructuración y Evaluación de Proyectos de Ingeniería | 3 | disciplinar obligatoria |  | — |
-| 3 (tent.) | 3007872 | Sistemas Complejos | 3 | disciplinar optativa |  | Relevancia 0,5 |
-| 3 (tent.) | 3010762 | Fundamentos de arquitectura de software | 3 | disciplinar optativa |  | Relevancia 0,9 |
+| 3 (tent.) | 3007848 | Bases de Datos II | 3 | disciplinar optativa |  | Relevancia 10,2 |
+| 3 (tent.) | 3007850 | Diseño y Construcción de Productos de Software | 3 | disciplinar optativa |  | Relevancia 0,9 |
 | 3 (tent.) | 3011034 | Servicios en la Nube | 3 | disciplinar optativa |  | Relevancia 0,4 |
 | 4 (tent.) | 3006927 | Estadística Descriptiva y Exploratoria | 4 | fundamentacion optativa |  | Relevancia 2,6 |
-| 4 (tent.) | 3007848 | Bases de Datos II | 3 | disciplinar optativa |  | Relevancia 10,2 |
-| 4 (tent.) | 3009137 | Estadística III | 4 | fundamentacion optativa |  | Relevancia 0,4 |
+| 4 (tent.) | 3007872 | Sistemas Complejos | 3 | disciplinar optativa |  | Relevancia 0,5 |
+| 4 (tent.) | 3009137 | Estadística III | 4 | fundamentacion optativa |  | Relevancia 0,5 |
 | 4 (tent.) | 3011176 | Procesamiento de Lenguaje Natural | 3 | disciplinar optativa |  | Relevancia 1,2 |
 | 4 (tent.) | — | Libre elección a escogencia del estudiante | 4 | libre elección |  | — |
 | 5 (tent.) | 3010439 | Proyecto Integrado de Ingeniería | 4 | disciplinar obligatoria |  | — |
@@ -548,145 +548,143 @@ Los diez casos se generan con `scripts/validar_casos.py`; cada plan pasa por el 
 ### C02. Analista de datos, avance hasta el semestre 7
 
 - Entrada: 25 asignaturas aprobadas, optativas aprobadas: 3006915, 3007311, libre elección aprobada: 9 créditos, carga máxima 18.
-- Salida: 4 semestres (H mín. 4), cobertura 100 %, relevancia de las optativas 17,0, estado óptimo, 0,1 s.
+- Salida: 4 semestres (H mín. 4), cobertura 100 %, relevancia de las optativas 17,6, estado óptimo, 0,1 s.
 - Verificación: todas las restricciones se cumplen.
 
 | Sem. | Código | Asignatura | Créd. | Tipología | Horario (sem. 1) | Aporte al rol |
 | ------- | ------- | ------------------ | -----: | -------------- | ------------------- | ---------- |
-| 1 | 3010408 | Fundamentos de Proyectos en Ingeniería | 3 | disciplinar obligatoria | Martes 10:00–12:00, Jueves 10:00–12:00 | — |
+| 1 | 3010408 | Fundamentos de Proyectos en Ingeniería | 3 | disciplinar obligatoria | Miércoles 08:00–10:00, Viernes 08:00–10:00 | — |
 | 1 | 3007595 | Redes Teleinformáticas I | 4 | disciplinar optativa | Lunes 16:00–18:00, Martes 16:00–18:00, Jueves 16:00–18:00 | Relevancia 0,5 |
 | 1 | 3007872 | Sistemas Complejos | 3 | disciplinar optativa | Lunes 14:00–16:00, Miércoles 14:00–16:00 | Relevancia 0,5 |
 | 1 | 3010762 | Fundamentos de arquitectura de software | 3 | disciplinar optativa | Martes 12:00–14:00, Jueves 12:00–14:00 | Relevancia 0,9 |
-| 1 | 3011034 | Servicios en la Nube | 3 | disciplinar optativa | Miércoles 08:00–12:00 | Relevancia 0,4 |
+| 1 | 3011176 | Procesamiento de Lenguaje Natural | 3 | disciplinar optativa | Miércoles 16:00–20:00 | Relevancia 1,2 |
 | 1 | — | Libre elección a escogencia del estudiante | 2 | libre elección |  | — |
 | 2 (tent.) | 3010407 | Estructuración y Evaluación de Proyectos de Ingeniería | 3 | disciplinar obligatoria |  | — |
 | 2 (tent.) | 3006931 | Introducción al Manejo de Datos Estadísticos | 4 | fundamentacion optativa |  | Relevancia 0,3 |
 | 2 (tent.) | 3007848 | Bases de Datos II | 3 | disciplinar optativa |  | Relevancia 10,2 |
-| 2 (tent.) | 3009137 | Estadística III | 4 | fundamentacion optativa |  | Relevancia 0,4 |
-| 2 (tent.) | 3011176 | Procesamiento de Lenguaje Natural | 3 | disciplinar optativa |  | Relevancia 1,2 |
-| 2 (tent.) | — | Libre elección a escogencia del estudiante | 1 | libre elección |  | — |
+| 2 (tent.) | 3007850 | Diseño y Construcción de Productos de Software | 3 | disciplinar optativa |  | Relevancia 0,9 |
+| 2 (tent.) | 3009137 | Estadística III | 4 | fundamentacion optativa |  | Relevancia 0,5 |
 | 3 (tent.) | 3006927 | Estadística Descriptiva y Exploratoria | 4 | fundamentacion optativa |  | Relevancia 2,6 |
 | 3 (tent.) | — | Libre elección a escogencia del estudiante | 14 | libre elección |  | — |
 | 4 (tent.) | 3007868 | Trabajo de Grado | 6 | disciplinar obligatoria |  | — |
 | 4 (tent.) | 3010439 | Proyecto Integrado de Ingeniería | 4 | disciplinar obligatoria |  | — |
-| 4 (tent.) | — | Libre elección a escogencia del estudiante | 6 | libre elección |  | — |
+| 4 (tent.) | — | Libre elección a escogencia del estudiante | 7 | libre elección |  | — |
 
 ### C03. Desarrollador backend, avance hasta el semestre 5
 
 - Entrada: 19 asignaturas aprobadas, optativas aprobadas: ninguna, libre elección aprobada: 3 créditos, carga máxima 18.
-- Salida: 6 semestres (H mín. 6), cobertura 100 %, relevancia de las optativas 20,8, estado óptimo, 0,3 s.
+- Salida: 6 semestres (H mín. 6), cobertura 100 %, relevancia de las optativas 23,4, estado óptimo, 0,3 s.
 - Verificación: todas las restricciones se cumplen.
 
 | Sem. | Código | Asignatura | Créd. | Tipología | Horario (sem. 1) | Aporte al rol |
-| ------- | --------- | ------------------ | -----: | -------------- | ------------- | -------------------- |
-| 1 | 3010415 | Introducción al Análisis de Decisiones | 3 | disciplinar obligatoria | Martes 14:00–16:00, Miércoles 16:00–18:00 | — |
+| ------- | ------- | ------------------ | -----: | -------------- | ------------ | -------------------- |
 | 1 | 3010440 | Calidad de Software | 3 | disciplinar obligatoria | Martes 16:00–18:00, Jueves 16:00–18:00 | Nuevos: Calidad y pruebas de software, Seguridad informática |
 | 1 | 3010476 | Introducción a la Inteligencia Artificial | 3 | disciplinar obligatoria | Martes 10:00–12:00, Jueves 10:00–12:00 | Nuevos: Machine learning e IA |
 | 1 | 3010408 | Fundamentos de Proyectos en Ingeniería | 3 | disciplinar obligatoria | Martes 08:00–10:00, Jueves 08:00–10:00 | — |
-| 1 | 3011019 | Desarrollo Web I | 3 | disciplinar optativa | Sábado 08:00–12:00 | Relevancia 3,2 |
+| 1 | 3010762 | Fundamentos de arquitectura de software | 3 | disciplinar optativa | Martes 12:00–14:00, Jueves 12:00–14:00 | Relevancia 4,0 |
 | 1 | 3011034 | Servicios en la Nube | 3 | disciplinar optativa | Miércoles 08:00–12:00 | Relevancia 1,4 |
+| 1 | 3011418 | Testing de software | 3 | disciplinar optativa | Miércoles 14:00–18:00 | Relevancia 2,1 |
 | 2 (tent.) | 3010407 | Estructuración y Evaluación de Proyectos de Ingeniería | 3 | disciplinar obligatoria |  | — |
-| 2 (tent.) | 1000017-M | Física de Electricidad y Magnetismo | 4 | fundamentacion optativa |  | Relevancia 0,0 |
-| 2 (tent.) | 3006907 | Métodos Numéricos | 4 | fundamentacion optativa |  | Relevancia 0,0 |
+| 2 (tent.) | 3006915 | Estadística II | 4 | fundamentacion optativa |  | Relevancia 0,0 |
 | 2 (tent.) | 3006931 | Introducción al Manejo de Datos Estadísticos | 4 | fundamentacion optativa |  | Relevancia 0,0 |
-| 2 (tent.) | 3011174 | Integración y Despliegue de Software | 3 | disciplinar optativa |  | Relevancia 1,1 |
-| 3 (tent.) | 3006927 | Estadística Descriptiva y Exploratoria | 4 | fundamentacion optativa |  | Relevancia 0,3 |
+| 2 (tent.) | 3007850 | Diseño y Construcción de Productos de Software | 3 | disciplinar optativa |  | Relevancia 1,8 |
+| 2 (tent.) | 3011019 | Desarrollo Web I | 3 | disciplinar optativa |  | Relevancia 3,2 |
+| 3 (tent.) | 3010415 | Introducción al Análisis de Decisiones | 3 | disciplinar obligatoria |  | — |
+| 3 (tent.) | 3011020 | Fundamentos de Analítica | 3 | disciplinar obligatoria |  | — |
 | 3 (tent.) | 3007848 | Bases de Datos II | 3 | disciplinar optativa |  | Relevancia 4,0 |
-| 3 (tent.) | 3007850 | Diseño y Construcción de Productos de Software | 3 | disciplinar optativa |  | Relevancia 1,4 |
-| 3 (tent.) | 3007851 | Gestión de Proyectos de Software | 3 | disciplinar optativa |  | Relevancia 1,4 |
+| 3 (tent.) | 3011173 | Diseño de Experiencia de Usuario | 3 | disciplinar optativa |  | Relevancia 2,2 |
+| 3 (tent.) | 3011174 | Integración y Despliegue de Software | 3 | disciplinar optativa |  | Relevancia 1,1 |
 | 3 (tent.) | 3011176 | Procesamiento de Lenguaje Natural | 3 | disciplinar optativa |  | Relevancia 1,7 |
-| 3 (tent.) | — | Libre elección a escogencia del estudiante | 2 | libre elección |  | — |
-| 4 (tent.) | 3011020 | Fundamentos de Analítica | 3 | disciplinar obligatoria |  | — |
-| 4 (tent.) | 3010439 | Proyecto Integrado de Ingeniería | 4 | disciplinar obligatoria |  | — |
-| 4 (tent.) | 3010762 | Fundamentos de arquitectura de software | 3 | disciplinar optativa |  | Relevancia 4,0 |
-| 4 (tent.) | 3011173 | Diseño de Experiencia de Usuario | 3 | disciplinar optativa |  | Relevancia 2,2 |
-| 4 (tent.) | — | Libre elección a escogencia del estudiante | 5 | libre elección |  | — |
-| 5 (tent.) | — | Libre elección a escogencia del estudiante | 17 | libre elección |  | — |
+| 4 (tent.) | 3006927 | Estadística Descriptiva y Exploratoria | 4 | fundamentacion optativa |  | Relevancia 0,3 |
+| 4 (tent.) | 3007851 | Gestión de Proyectos de Software | 3 | disciplinar optativa |  | Relevancia 1,4 |
+| 4 (tent.) | 3009137 | Estadística III | 4 | fundamentacion optativa |  | Relevancia 0,0 |
+| 4 (tent.) | — | Libre elección a escogencia del estudiante | 7 | libre elección |  | — |
+| 5 (tent.) | 3010439 | Proyecto Integrado de Ingeniería | 4 | disciplinar obligatoria |  | — |
+| 5 (tent.) | — | Libre elección a escogencia del estudiante | 14 | libre elección |  | — |
 | 6 (tent.) | 3007868 | Trabajo de Grado | 6 | disciplinar obligatoria |  | — |
 
 ### C04. Desarrollador backend, avance hasta el semestre 8
 
 - Entrada: 26 asignaturas aprobadas, optativas aprobadas: 3011019, 3007848, libre elección aprobada: 12 créditos, carga máxima 15.
-- Salida: 5 semestres (H mín. 5), cobertura 100 %, relevancia de las optativas 14,9, estado óptimo, 0,3 s.
+- Salida: 5 semestres (H mín. 5), cobertura 100 %, relevancia de las optativas 17,5, estado óptimo, 0,3 s.
 - Verificación: todas las restricciones se cumplen.
 
 | Sem. | Código | Asignatura | Créd. | Tipología | Horario (sem. 1) | Aporte al rol |
-| ------- | --------- | ------------------ | -----: | -------------- | -------------------- | ---------- |
-| 1 | 3010407 | Estructuración y Evaluación de Proyectos de Ingeniería | 3 | disciplinar obligatoria | Martes 18:00–20:00, Jueves 18:00–20:00 | — |
-| 1 | 3006907 | Métodos Numéricos | 4 | fundamentacion optativa | Martes 16:00–18:00, Jueves 16:00–18:00 | Relevancia 0,0 |
-| 1 | 3007595 | Redes Teleinformáticas I | 4 | disciplinar optativa | Lunes 12:00–14:00, Miércoles 12:00–14:00, Viernes 12:00–14:00 | Relevancia 1,3 |
+| ------- | ------- | ------------------ | -----: | -------------- | ------------------- | ---------- |
+| 1 | 3010407 | Estructuración y Evaluación de Proyectos de Ingeniería | 3 | disciplinar obligatoria | Martes 08:00–10:00, Jueves 08:00–10:00 | — |
+| 1 | 3007595 | Redes Teleinformáticas I | 4 | disciplinar optativa | Lunes 16:00–18:00, Martes 16:00–18:00, Jueves 16:00–18:00 | Relevancia 1,3 |
 | 1 | 3011034 | Servicios en la Nube | 3 | disciplinar optativa | Miércoles 08:00–12:00 | Relevancia 1,4 |
-| 1 | — | Libre elección a escogencia del estudiante | 1 | libre elección |  | — |
-| 2 (tent.) | 1000006-M | Cálculo en Varias Variables | 4 | fundamentacion optativa |  | Relevancia 0,0 |
+| 1 | 3011176 | Procesamiento de Lenguaje Natural | 3 | disciplinar optativa | Miércoles 16:00–20:00 | Relevancia 1,7 |
+| 1 | — | Libre elección a escogencia del estudiante | 2 | libre elección |  | — |
+| 2 (tent.) | 3006915 | Estadística II | 4 | fundamentacion optativa |  | Relevancia 0,0 |
 | 2 (tent.) | 3006931 | Introducción al Manejo de Datos Estadísticos | 4 | fundamentacion optativa |  | Relevancia 0,0 |
 | 2 (tent.) | 3010762 | Fundamentos de arquitectura de software | 3 | disciplinar optativa |  | Relevancia 4,0 |
-| 2 (tent.) | 3011174 | Integración y Despliegue de Software | 3 | disciplinar optativa |  | Relevancia 1,1 |
-| 2 (tent.) | — | Libre elección a escogencia del estudiante | 1 | libre elección |  | — |
+| 2 (tent.) | 3011173 | Diseño de Experiencia de Usuario | 3 | disciplinar optativa |  | Relevancia 2,2 |
 | 3 (tent.) | 3006927 | Estadística Descriptiva y Exploratoria | 4 | fundamentacion optativa |  | Relevancia 0,3 |
-| 3 (tent.) | 3007850 | Diseño y Construcción de Productos de Software | 3 | disciplinar optativa |  | Relevancia 1,4 |
 | 3 (tent.) | 3007851 | Gestión de Proyectos de Software | 3 | disciplinar optativa |  | Relevancia 1,4 |
-| 3 (tent.) | 3011176 | Procesamiento de Lenguaje Natural | 3 | disciplinar optativa |  | Relevancia 1,7 |
-| 3 (tent.) | — | Libre elección a escogencia del estudiante | 2 | libre elección |  | — |
+| 3 (tent.) | 3009137 | Estadística III | 4 | fundamentacion optativa |  | Relevancia 0,0 |
+| 3 (tent.) | 3011174 | Integración y Despliegue de Software | 3 | disciplinar optativa |  | Relevancia 1,1 |
 | 4 (tent.) | 3010439 | Proyecto Integrado de Ingeniería | 4 | disciplinar obligatoria |  | — |
-| 4 (tent.) | 3011173 | Diseño de Experiencia de Usuario | 3 | disciplinar optativa |  | Relevancia 2,2 |
-| 4 (tent.) | — | Libre elección a escogencia del estudiante | 7 | libre elección |  | — |
+| 4 (tent.) | 3007850 | Diseño y Construcción de Productos de Software | 3 | disciplinar optativa |  | Relevancia 1,8 |
+| 4 (tent.) | 3011418 | Testing de software | 3 | disciplinar optativa |  | Relevancia 2,1 |
+| 4 (tent.) | — | Libre elección a escogencia del estudiante | 4 | libre elección |  | — |
 | 5 (tent.) | 3007868 | Trabajo de Grado | 6 | disciplinar obligatoria |  | — |
+| 5 (tent.) | — | Libre elección a escogencia del estudiante | 2 | libre elección |  | — |
 
 ### C05. Ingeniero de datos, avance hasta el semestre 6
 
 - Entrada: 24 asignaturas aprobadas, optativas aprobadas: 3006927, libre elección aprobada: 6 créditos, carga máxima 18.
-- Salida: 5 semestres (H mín. 5), cobertura 100 %, relevancia de las optativas 17,9, estado óptimo, 0,2 s.
+- Salida: 5 semestres (H mín. 5), cobertura 100 %, relevancia de las optativas 18,6, estado óptimo, 0,2 s.
 - Verificación: todas las restricciones se cumplen.
 
 | Sem. | Código | Asignatura | Créd. | Tipología | Horario (sem. 1) | Aporte al rol |
-| ------- | ------- | ------------------ | -----: | -------------- | -------------------- | ---------- |
-| 1 | 3010408 | Fundamentos de Proyectos en Ingeniería | 3 | disciplinar obligatoria | Martes 16:00–18:00, Jueves 16:00–18:00 | — |
-| 1 | 3007595 | Redes Teleinformáticas I | 4 | disciplinar optativa | Lunes 12:00–14:00, Miércoles 12:00–14:00, Viernes 12:00–14:00 | Relevancia 1,5 |
+| ------- | ------- | ------------------ | -----: | -------------- | ------------------- | ---------- |
+| 1 | 3010408 | Fundamentos de Proyectos en Ingeniería | 3 | disciplinar obligatoria | Martes 14:00–16:00, Jueves 14:00–16:00 | — |
+| 1 | 3007595 | Redes Teleinformáticas I | 4 | disciplinar optativa | Lunes 16:00–18:00, Martes 16:00–18:00, Jueves 16:00–18:00 | Relevancia 1,5 |
 | 1 | 3010762 | Fundamentos de arquitectura de software | 3 | disciplinar optativa | Martes 12:00–14:00, Jueves 12:00–14:00 | Relevancia 1,7 |
 | 1 | 3011034 | Servicios en la Nube | 3 | disciplinar optativa | Miércoles 08:00–12:00 | Relevancia 3,0 |
 | 1 | 3011176 | Procesamiento de Lenguaje Natural | 3 | disciplinar optativa | Miércoles 16:00–20:00 | Relevancia 1,2 |
 | 1 | — | Libre elección a escogencia del estudiante | 2 | libre elección |  | — |
 | 2 (tent.) | 3010407 | Estructuración y Evaluación de Proyectos de Ingeniería | 3 | disciplinar obligatoria |  | — |
-| 2 (tent.) | 3006915 | Estadística II | 4 | fundamentacion optativa |  | Relevancia 0,0 |
+| 2 (tent.) | 3006915 | Estadística II | 4 | fundamentacion optativa |  | Relevancia 0,1 |
 | 2 (tent.) | 3006931 | Introducción al Manejo de Datos Estadísticos | 4 | fundamentacion optativa |  | Relevancia 0,0 |
-| 2 (tent.) | 3007848 | Bases de Datos II | 3 | disciplinar optativa |  | Relevancia 8,6 |
+| 2 (tent.) | 3007850 | Diseño y Construcción de Productos de Software | 3 | disciplinar optativa |  | Relevancia 1,5 |
 | 2 (tent.) | 3011173 | Diseño de Experiencia de Usuario | 3 | disciplinar optativa |  | Relevancia 0,9 |
-| 2 (tent.) | — | Libre elección a escogencia del estudiante | 1 | libre elección |  | — |
-| 3 (tent.) | 3007850 | Diseño y Construcción de Productos de Software | 3 | disciplinar optativa |  | Relevancia 0,9 |
-| 3 (tent.) | 3009137 | Estadística III | 4 | fundamentacion optativa |  | Relevancia 0,0 |
+| 3 (tent.) | 3007848 | Bases de Datos II | 3 | disciplinar optativa |  | Relevancia 8,6 |
+| 3 (tent.) | 3009137 | Estadística III | 4 | fundamentacion optativa |  | Relevancia 0,1 |
 | 3 (tent.) | — | Libre elección a escogencia del estudiante | 11 | libre elección |  | — |
 | 4 (tent.) | 3010439 | Proyecto Integrado de Ingeniería | 4 | disciplinar obligatoria |  | — |
-| 4 (tent.) | — | Libre elección a escogencia del estudiante | 12 | libre elección |  | — |
+| 4 (tent.) | — | Libre elección a escogencia del estudiante | 13 | libre elección |  | — |
 | 5 (tent.) | 3007868 | Trabajo de Grado | 6 | disciplinar obligatoria |  | — |
 
 ### C06. Desarrollador frontend, avance hasta el semestre 5
 
 - Entrada: 19 asignaturas aprobadas, optativas aprobadas: ninguna, libre elección aprobada: 0 créditos, carga máxima 18.
-- Salida: 6 semestres (H mín. 6), cobertura 100 %, relevancia de las optativas 21,0, estado óptimo, 1,0 s.
+- Salida: 6 semestres (H mín. 6), cobertura 100 %, relevancia de las optativas 22,3, estado óptimo, 0,4 s.
 - Verificación: todas las restricciones se cumplen.
 
 | Sem. | Código | Asignatura | Créd. | Tipología | Horario (sem. 1) | Aporte al rol |
-| ------- | --------- | ------------------ | -----: | -------------- | ------------ | -------------------- |
-| 1 | 3010440 | Calidad de Software | 3 | disciplinar obligatoria | Martes 16:00–18:00, Jueves 16:00–18:00 | Nuevos: Calidad y pruebas de software, Seguridad informática |
+| ------- | ------- | ------------------ | -----: | -------------- | ------------- | -------------------- |
+| 1 | 3010415 | Introducción al Análisis de Decisiones | 3 | disciplinar obligatoria | Martes 16:00–18:00, Miércoles 16:00–18:00 | — |
+| 1 | 3010440 | Calidad de Software | 3 | disciplinar obligatoria | Martes 14:00–16:00, Jueves 14:00–16:00 | Nuevos: Calidad y pruebas de software, Seguridad informática |
 | 1 | 3010476 | Introducción a la Inteligencia Artificial | 3 | disciplinar obligatoria | Martes 10:00–12:00, Jueves 10:00–12:00 | — |
 | 1 | 3010408 | Fundamentos de Proyectos en Ingeniería | 3 | disciplinar obligatoria | Martes 08:00–10:00, Jueves 08:00–10:00 | — |
 | 1 | 3010762 | Fundamentos de arquitectura de software | 3 | disciplinar optativa | Martes 12:00–14:00, Jueves 12:00–14:00 | Relevancia 4,4 |
 | 1 | 3011019 | Desarrollo Web I | 3 | disciplinar optativa | Sábado 08:00–12:00 | Relevancia 6,6 |
-| 1 | 3011034 | Servicios en la Nube | 3 | disciplinar optativa | Miércoles 08:00–12:00 | Relevancia 0,9 |
 | 2 (tent.) | 3010407 | Estructuración y Evaluación de Proyectos de Ingeniería | 3 | disciplinar obligatoria |  | — |
-| 2 (tent.) | 1000006-M | Cálculo en Varias Variables | 4 | fundamentacion optativa |  | Relevancia 0,0 |
+| 2 (tent.) | 3006907 | Métodos Numéricos | 4 | fundamentacion optativa |  | Relevancia 0,0 |
 | 2 (tent.) | 3006931 | Introducción al Manejo de Datos Estadísticos | 4 | fundamentacion optativa |  | Relevancia 0,0 |
 | 2 (tent.) | 3010391 | Geometría Aplicada | 4 | fundamentacion optativa |  | Relevancia 0,5 |
-| 2 (tent.) | 3011173 | Diseño de Experiencia de Usuario | 3 | disciplinar optativa |  | Relevancia 2,0; nuevos: Desarrollo móvil |
-| 3 (tent.) | 3010415 | Introducción al Análisis de Decisiones | 3 | disciplinar obligatoria |  | — |
+| 2 (tent.) | 3011176 | Procesamiento de Lenguaje Natural | 3 | disciplinar optativa |  | Relevancia 1,4 |
 | 3 (tent.) | 3011020 | Fundamentos de Analítica | 3 | disciplinar obligatoria |  | — |
 | 3 (tent.) | 3006927 | Estadística Descriptiva y Exploratoria | 4 | fundamentacion optativa |  | Relevancia 0,1 |
-| 3 (tent.) | 3011174 | Integración y Despliegue de Software | 3 | disciplinar optativa |  | Relevancia 1,2 |
-| 3 (tent.) | 3011176 | Procesamiento de Lenguaje Natural | 3 | disciplinar optativa |  | Relevancia 1,4 |
+| 3 (tent.) | 3007848 | Bases de Datos II | 3 | disciplinar optativa |  | Relevancia 2,2 |
+| 3 (tent.) | 3007850 | Diseño y Construcción de Productos de Software | 3 | disciplinar optativa |  | Relevancia 1,5 |
+| 3 (tent.) | 3011173 | Diseño de Experiencia de Usuario | 3 | disciplinar optativa |  | Relevancia 2,0; nuevos: Desarrollo móvil |
 | 3 (tent.) | — | Libre elección a escogencia del estudiante | 2 | libre elección |  | — |
 | 4 (tent.) | 3010439 | Proyecto Integrado de Ingeniería | 4 | disciplinar obligatoria |  | — |
-| 4 (tent.) | 3007848 | Bases de Datos II | 3 | disciplinar optativa |  | Relevancia 2,2 |
 | 4 (tent.) | 3007851 | Gestión de Proyectos de Software | 3 | disciplinar optativa |  | Relevancia 1,6 |
+| 4 (tent.) | 3011418 | Testing de software | 3 | disciplinar optativa |  | Relevancia 2,0 |
 | 4 (tent.) | — | Libre elección a escogencia del estudiante | 8 | libre elección |  | — |
 | 5 (tent.) | — | Libre elección a escogencia del estudiante | 18 | libre elección |  | — |
 | 6 (tent.) | 3007868 | Trabajo de Grado | 6 | disciplinar obligatoria |  | — |
@@ -695,34 +693,33 @@ Los diez casos se generan con `scripts/validar_casos.py`; cada plan pasa por el 
 ### C07. Ingeniero de ML, avance hasta el semestre 6
 
 - Entrada: 24 asignaturas aprobadas, optativas aprobadas: 3009137, libre elección aprobada: 6 créditos, carga máxima 18.
-- Salida: 5 semestres (H mín. 5), cobertura 100 %, relevancia de las optativas 14,8, estado óptimo, 0,2 s.
+- Salida: 5 semestres (H mín. 5), cobertura 100 %, relevancia de las optativas 16,9, estado óptimo, 0,2 s.
 - Verificación: todas las restricciones se cumplen.
 
 | Sem. | Código | Asignatura | Créd. | Tipología | Horario (sem. 1) | Aporte al rol |
-| ------- | --------- | ------------------ | -----: | -------------- | -------------------- | ---------- |
-| 1 | 3010408 | Fundamentos de Proyectos en Ingeniería | 3 | disciplinar obligatoria | Martes 10:00–12:00, Jueves 10:00–12:00 | — |
-| 1 | 1000006-M | Cálculo en Varias Variables | 4 | fundamentacion optativa | Martes 12:00–14:00, Jueves 12:00–14:00 | Relevancia 0,1 |
-| 1 | 3007595 | Redes Teleinformáticas I | 4 | disciplinar optativa | Lunes 12:00–14:00, Miércoles 12:00–14:00, Viernes 12:00–14:00 | Relevancia 0,7 |
+| ------- | ------- | ------------------ | -----: | -------------- | ------------ | ---------- |
+| 1 | 3010408 | Fundamentos de Proyectos en Ingeniería | 3 | disciplinar obligatoria | Martes 08:00–10:00, Jueves 08:00–10:00 | — |
+| 1 | 3009150 | Redes Neuronales Artificiales y Algoritmos Bioinspirados | 3 | disciplinar optativa | Martes 18:00–20:00, Jueves 18:00–20:00 | Relevancia 1,1 |
+| 1 | 3010762 | Fundamentos de arquitectura de software | 3 | disciplinar optativa | Martes 12:00–14:00, Jueves 12:00–14:00 | Relevancia 1,6 |
+| 1 | 3011019 | Desarrollo Web I | 3 | disciplinar optativa | Sábado 08:00–12:00 | Relevancia 0,8 |
 | 1 | 3011034 | Servicios en la Nube | 3 | disciplinar optativa | Miércoles 08:00–12:00 | Relevancia 1,5 |
 | 1 | 3011176 | Procesamiento de Lenguaje Natural | 3 | disciplinar optativa | Miércoles 16:00–20:00 | Relevancia 4,0 |
-| 1 | — | Libre elección a escogencia del estudiante | 1 | libre elección |  | — |
 | 2 (tent.) | 3010407 | Estructuración y Evaluación de Proyectos de Ingeniería | 3 | disciplinar obligatoria |  | — |
+| 2 (tent.) | 3006915 | Estadística II | 4 | fundamentacion optativa |  | Relevancia 0,9 |
 | 2 (tent.) | 3006931 | Introducción al Manejo de Datos Estadísticos | 4 | fundamentacion optativa |  | Relevancia 0,2 |
-| 2 (tent.) | 3010762 | Fundamentos de arquitectura de software | 3 | disciplinar optativa |  | Relevancia 1,6 |
-| 2 (tent.) | 3011019 | Desarrollo Web I | 3 | disciplinar optativa |  | Relevancia 0,8 |
+| 2 (tent.) | 3007848 | Bases de Datos II | 3 | disciplinar optativa |  | Relevancia 3,8 |
 | 2 (tent.) | 3011173 | Diseño de Experiencia de Usuario | 3 | disciplinar optativa |  | Relevancia 0,9 |
-| 2 (tent.) | — | Libre elección a escogencia del estudiante | 2 | libre elección |  | — |
 | 3 (tent.) | 3006927 | Estadística Descriptiva y Exploratoria | 4 | fundamentacion optativa |  | Relevancia 1,2 |
-| 3 (tent.) | 3007848 | Bases de Datos II | 3 | disciplinar optativa |  | Relevancia 3,8 |
+| 3 (tent.) | 3007850 | Diseño y Construcción de Productos de Software | 3 | disciplinar optativa |  | Relevancia 0,9 |
 | 3 (tent.) | — | Libre elección a escogencia del estudiante | 11 | libre elección |  | — |
 | 4 (tent.) | 3010439 | Proyecto Integrado de Ingeniería | 4 | disciplinar obligatoria |  | — |
-| 4 (tent.) | — | Libre elección a escogencia del estudiante | 12 | libre elección |  | — |
+| 4 (tent.) | — | Libre elección a escogencia del estudiante | 13 | libre elección |  | — |
 | 5 (tent.) | 3007868 | Trabajo de Grado | 6 | disciplinar obligatoria |  | — |
 
 ### C08. Ingeniero de ML, avance hasta el semestre 3
 
 - Entrada: 10 asignaturas aprobadas, optativas aprobadas: ninguna, libre elección aprobada: 0 créditos, carga máxima 20.
-- Salida: 7 semestres (H mín. 7), cobertura 100 %, relevancia de las optativas 15,1, estado óptimo, 0,6 s.
+- Salida: 7 semestres (H mín. 7), cobertura 100 %, relevancia de las optativas 17,9, estado óptimo, 0,4 s.
 - Verificación: todas las restricciones se cumplen.
 
 | Sem. | Código | Asignatura | Créd. | Tipología | Horario (sem. 1) | Aporte al rol |
@@ -740,50 +737,50 @@ Los diez casos se generan con `scripts/validar_casos.py`; cada plan pasa por el 
 | 2 (tent.) | 3007865 | Redes y Telecomunicaciones I | 3 | disciplinar obligatoria |  | Nuevos: Redes |
 | 2 (tent.) | 3010407 | Estructuración y Evaluación de Proyectos de Ingeniería | 3 | disciplinar obligatoria |  | — |
 | 2 (tent.) | 3006931 | Introducción al Manejo de Datos Estadísticos | 4 | fundamentacion optativa |  | Relevancia 0,2 |
-| 2 (tent.) | — | Libre elección a escogencia del estudiante | 1 | libre elección |  | — |
 | 3 (tent.) | 3007331 | Simulación de Sistemas | 3 | disciplinar obligatoria |  | — |
 | 3 (tent.) | 3010440 | Calidad de Software | 3 | disciplinar obligatoria |  | Nuevos: Seguridad informática, Calidad y pruebas de software |
 | 3 (tent.) | 3010476 | Introducción a la Inteligencia Artificial | 3 | disciplinar obligatoria |  | Nuevos: Machine learning e IA |
-| 3 (tent.) | 3006915 | Estadística II | 4 | fundamentacion optativa |  | Relevancia 0,0 |
-| 3 (tent.) | 3007595 | Redes Teleinformáticas I | 4 | disciplinar optativa |  | Relevancia 0,7 |
+| 3 (tent.) | 3006915 | Estadística II | 4 | fundamentacion optativa |  | Relevancia 0,9 |
 | 3 (tent.) | 3011019 | Desarrollo Web I | 3 | disciplinar optativa |  | Relevancia 0,8 |
-| 4 (tent.) | 3011020 | Fundamentos de Analítica | 3 | disciplinar obligatoria |  | — |
+| 3 (tent.) | 3011034 | Servicios en la Nube | 3 | disciplinar optativa |  | Relevancia 1,5 |
 | 4 (tent.) | 3006927 | Estadística Descriptiva y Exploratoria | 4 | fundamentacion optativa |  | Relevancia 1,2 |
 | 4 (tent.) | 3007848 | Bases de Datos II | 3 | disciplinar optativa |  | Relevancia 3,8 |
-| 4 (tent.) | 3009137 | Estadística III | 4 | fundamentacion optativa |  | Relevancia 0,4 |
-| 4 (tent.) | 3011034 | Servicios en la Nube | 3 | disciplinar optativa |  | Relevancia 1,5 |
+| 4 (tent.) | 3007850 | Diseño y Construcción de Productos de Software | 3 | disciplinar optativa |  | Relevancia 0,9 |
+| 4 (tent.) | 3009137 | Estadística III | 4 | fundamentacion optativa |  | Relevancia 1,1 |
+| 4 (tent.) | 3011173 | Diseño de Experiencia de Usuario | 3 | disciplinar optativa |  | Relevancia 0,9 |
 | 4 (tent.) | 3011176 | Procesamiento de Lenguaje Natural | 3 | disciplinar optativa |  | Relevancia 4,0 |
 | 5 (tent.) | 3010415 | Introducción al Análisis de Decisiones | 3 | disciplinar obligatoria |  | — |
+| 5 (tent.) | 3011020 | Fundamentos de Analítica | 3 | disciplinar obligatoria |  | — |
 | 5 (tent.) | 3010439 | Proyecto Integrado de Ingeniería | 4 | disciplinar obligatoria |  | — |
-| 5 (tent.) | 3011173 | Diseño de Experiencia de Usuario | 3 | disciplinar optativa |  | Relevancia 0,9 |
-| 5 (tent.) | — | Libre elección a escogencia del estudiante | 10 | libre elección |  | — |
+| 5 (tent.) | 3009150 | Redes Neuronales Artificiales y Algoritmos Bioinspirados | 3 | disciplinar optativa |  | Relevancia 1,1 |
+| 5 (tent.) | — | Libre elección a escogencia del estudiante | 7 | libre elección |  | — |
 | 6 (tent.) | — | Libre elección a escogencia del estudiante | 19 | libre elección |  | — |
 | 7 (tent.) | 3007868 | Trabajo de Grado | 6 | disciplinar obligatoria |  | — |
+| 7 (tent.) | — | Libre elección a escogencia del estudiante | 2 | libre elección |  | — |
 
 ### C09. Desarrollador full stack, avance hasta el semestre 7
 
 - Entrada: 24 asignaturas aprobadas, optativas aprobadas: 3011034, libre elección aprobada: 15 créditos, carga máxima 18.
-- Salida: 4 semestres (H mín. 4), cobertura 100 %, relevancia de las optativas 18,6, estado óptimo, 0,3 s.
+- Salida: 4 semestres (H mín. 4), cobertura 100 %, relevancia de las optativas 19,3, estado óptimo, 0,1 s.
 - Verificación: todas las restricciones se cumplen.
 
 | Sem. | Código | Asignatura | Créd. | Tipología | Horario (sem. 1) | Aporte al rol |
-| ------- | ------- | ------------------ | -----: | -------------- | -------------- | ------------- |
-| 1 | 3010408 | Fundamentos de Proyectos en Ingeniería | 3 | disciplinar obligatoria | Miércoles 08:00–10:00, Viernes 08:00–10:00 | — |
-| 1 | 3006907 | Métodos Numéricos | 4 | fundamentacion optativa | Martes 16:00–18:00, Jueves 16:00–18:00 | Relevancia 0,0 |
+| ------- | ------- | ------------------ | -----: | -------------- | ------------ | ------------- |
+| 1 | 3010408 | Fundamentos de Proyectos en Ingeniería | 3 | disciplinar obligatoria | Martes 14:00–16:00, Jueves 14:00–16:00 | — |
 | 1 | 3010762 | Fundamentos de arquitectura de software | 3 | disciplinar optativa | Martes 12:00–14:00, Jueves 12:00–14:00 | Relevancia 3,6 |
 | 1 | 3011019 | Desarrollo Web I | 3 | disciplinar optativa | Sábado 08:00–12:00 | Relevancia 5,4 |
-| 1 | 3011176 | Procesamiento de Lenguaje Natural | 3 | disciplinar optativa | Miércoles 16:00–20:00 | Relevancia 1,4 |
-| 1 | — | Libre elección a escogencia del estudiante | 2 | libre elección |  | — |
+| 1 | 3011418 | Testing de software | 3 | disciplinar optativa | Miércoles 14:00–18:00 | Relevancia 1,8 |
+| 1 | — | Libre elección a escogencia del estudiante | 6 | libre elección |  | — |
 | 2 (tent.) | 3010407 | Estructuración y Evaluación de Proyectos de Ingeniería | 3 | disciplinar obligatoria |  | — |
+| 2 (tent.) | 3006915 | Estadística II | 4 | fundamentacion optativa |  | Relevancia 0,0 |
 | 2 (tent.) | 3006931 | Introducción al Manejo de Datos Estadísticos | 4 | fundamentacion optativa |  | Relevancia 0,0 |
-| 2 (tent.) | 3007848 | Bases de Datos II | 3 | disciplinar optativa |  | Relevancia 3,5 |
+| 2 (tent.) | 3007850 | Diseño y Construcción de Productos de Software | 3 | disciplinar optativa |  | Relevancia 1,6 |
 | 2 (tent.) | 3010391 | Geometría Aplicada | 4 | fundamentacion optativa |  | Relevancia 0,3 |
-| 2 (tent.) | 3011173 | Diseño de Experiencia de Usuario | 3 | disciplinar optativa |  | Relevancia 1,6; nuevos: Desarrollo móvil |
-| 2 (tent.) | — | Libre elección a escogencia del estudiante | 1 | libre elección |  | — |
 | 3 (tent.) | 3006927 | Estadística Descriptiva y Exploratoria | 4 | fundamentacion optativa |  | Relevancia 0,2 |
-| 3 (tent.) | 3007850 | Diseño y Construcción de Productos de Software | 3 | disciplinar optativa |  | Relevancia 1,2 |
-| 3 (tent.) | 3007851 | Gestión de Proyectos de Software | 3 | disciplinar optativa |  | Relevancia 1,5 |
-| 3 (tent.) | — | Libre elección a escogencia del estudiante | 8 | libre elección |  | — |
+| 3 (tent.) | 3007848 | Bases de Datos II | 3 | disciplinar optativa |  | Relevancia 3,5 |
+| 3 (tent.) | 3011173 | Diseño de Experiencia de Usuario | 3 | disciplinar optativa |  | Relevancia 1,6; nuevos: Desarrollo móvil |
+| 3 (tent.) | 3011176 | Procesamiento de Lenguaje Natural | 3 | disciplinar optativa |  | Relevancia 1,4 |
+| 3 (tent.) | — | Libre elección a escogencia del estudiante | 5 | libre elección |  | — |
 | 4 (tent.) | 3007868 | Trabajo de Grado | 6 | disciplinar obligatoria |  | — |
 | 4 (tent.) | 3010439 | Proyecto Integrado de Ingeniería | 4 | disciplinar obligatoria |  | — |
 | 4 (tent.) | — | Libre elección a escogencia del estudiante | 4 | libre elección |  | — |
@@ -791,22 +788,21 @@ Los diez casos se generan con `scripts/validar_casos.py`; cada plan pasa por el 
 ### C10. Desarrollador full stack, avance hasta el semestre 0
 
 - Entrada: 0 asignaturas aprobadas, optativas aprobadas: ninguna, libre elección aprobada: 0 créditos, carga máxima 18.
-- Salida: 9 semestres (H mín. 9), cobertura 100 %, relevancia de las optativas 20,1, estado óptimo, 1,4 s.
+- Salida: 9 semestres (H mín. 9), cobertura 100 %, relevancia de las optativas 20,8, estado óptimo, 2,0 s.
 - Verificación: todas las restricciones se cumplen.
 
 | Sem. | Código | Asignatura | Créd. | Tipología | Horario (sem. 1) | Aporte al rol |
 | ------- | --------- | ------------------ | -----: | -------------- | -------------- | ---------------------------------------- |
 | 1 | 1000008-M | Geometría Vectorial y Analítica | 4 | fundamentacion obligatoria | Miércoles 18:00–20:00, Viernes 18:00–20:00 | — |
-| 1 | 3006906 | Matemáticas Discretas | 4 | fundamentacion obligatoria | Martes 08:00–10:00, Jueves 08:00–10:00 | — |
+| 1 | 3006906 | Matemáticas Discretas | 4 | fundamentacion obligatoria | Martes 08:00–10:00, Jueves 08:00–10:00 | Nuevos: Programación y algoritmos |
 | 1 | 3010438 | Introducción a la Ingeniería de Sistemas e Informática | 2 | disciplinar obligatoria | Miércoles 14:00–16:00 | — |
 | 1 | 1000004-M | Cálculo Diferencial | 4 | fundamentacion obligatoria | Martes 18:00–20:00, Jueves 18:00–20:00 | — |
-| 1 | 3010435 | Fundamentos de Programación | 3 | disciplinar obligatoria | Martes 14:00–16:00, Miércoles 08:00–10:00 | Nuevos: Programación y algoritmos, Ingeniería de requisitos |
-| 1 | — | Libre elección a escogencia del estudiante | 1 | libre elección |  | — |
+| 1 | 3010435 | Fundamentos de Programación | 3 | disciplinar obligatoria | Viernes 08:00–10:00, Viernes 14:00–16:00 | Nuevos: Ingeniería de requisitos |
 | 2 (tent.) | 1000003-M | Álgebra Lineal | 4 | fundamentacion obligatoria |  | — |
 | 2 (tent.) | 1000005-M | Cálculo Integral | 4 | fundamentacion obligatoria |  | — |
-| 2 (tent.) | 1000019-M | Física Mecánica | 4 | fundamentacion obligatoria |  | — |
 | 2 (tent.) | 3007744 | Programación Orientada a Objetos | 3 | disciplinar obligatoria |  | Nuevos: Desarrollo web frontend, Arquitectura y diseño de software, IA generativa y LLM, Diseño UX/UI |
 | 2 (tent.) | 3010426 | Teoría de Lenguajes de Programación | 3 | disciplinar obligatoria |  | — |
+| 2 (tent.) | 3006931 | Introducción al Manejo de Datos Estadísticos | 4 | fundamentacion optativa |  | Relevancia 0,0 |
 | 3 (tent.) | 3007324 | Investigación de Operaciones I | 3 | disciplinar obligatoria |  | — |
 | 3 (tent.) | 3007741 | Estructura de Datos | 3 | disciplinar obligatoria |  | Nuevos: Bases de datos y SQL, DevOps, integración y despliegue, Gestión de proyectos y métodos ágiles, Ingeniería de datos, Análisis de datos y BI |
 | 3 (tent.) | 3007853 | Ingeniería de Software | 3 | disciplinar obligatoria |  | Nuevos: Sistemas empresariales (ERP) |
@@ -817,29 +813,29 @@ Los diez casos se generan con `scripts/validar_casos.py`; cada plan pasa por el 
 | 4 (tent.) | 3007847 | Bases de Datos I | 3 | disciplinar obligatoria |  | Nuevos: Desarrollo backend y APIs, Computación en la nube |
 | 4 (tent.) | 3007852 | Ingeniería de Requisitos | 3 | disciplinar obligatoria |  | — |
 | 4 (tent.) | 3007865 | Redes y Telecomunicaciones I | 3 | disciplinar obligatoria |  | Nuevos: Redes |
-| 4 (tent.) | 3010407 | Estructuración y Evaluación de Proyectos de Ingeniería | 3 | disciplinar obligatoria |  | — |
-| 4 (tent.) | 3010762 | Fundamentos de arquitectura de software | 3 | disciplinar optativa |  | Relevancia 3,6 |
+| 4 (tent.) | 3006915 | Estadística II | 4 | fundamentacion optativa |  | Relevancia 0,0; nuevos: Machine learning e IA |
+| 4 (tent.) | — | Libre elección a escogencia del estudiante | 2 | libre elección |  | — |
 | 5 (tent.) | 3010440 | Calidad de Software | 3 | disciplinar obligatoria |  | Nuevos: Calidad y pruebas de software, Seguridad informática |
-| 5 (tent.) | 3010476 | Introducción a la Inteligencia Artificial | 3 | disciplinar obligatoria |  | Nuevos: Machine learning e IA |
-| 5 (tent.) | 3006931 | Introducción al Manejo de Datos Estadísticos | 4 | fundamentacion optativa |  | Relevancia 0,0 |
+| 5 (tent.) | 3010476 | Introducción a la Inteligencia Artificial | 3 | disciplinar obligatoria |  | — |
+| 5 (tent.) | 3011020 | Fundamentos de Analítica | 3 | disciplinar obligatoria |  | — |
+| 5 (tent.) | 3010407 | Estructuración y Evaluación de Proyectos de Ingeniería | 3 | disciplinar obligatoria |  | — |
 | 5 (tent.) | 3011019 | Desarrollo Web I | 3 | disciplinar optativa |  | Relevancia 5,4 |
 | 5 (tent.) | 3011034 | Servicios en la Nube | 3 | disciplinar optativa |  | Relevancia 1,5 |
-| 5 (tent.) | — | Libre elección a escogencia del estudiante | 2 | libre elección |  | — |
-| 6 (tent.) | 1000017-M | Física de Electricidad y Magnetismo | 4 | fundamentacion optativa |  | Relevancia 0,0 |
+| 6 (tent.) | 1000019-M | Física Mecánica | 4 | fundamentacion obligatoria |  | — |
 | 6 (tent.) | 3006927 | Estadística Descriptiva y Exploratoria | 4 | fundamentacion optativa |  | Relevancia 0,2 |
-| 6 (tent.) | 3007850 | Diseño y Construcción de Productos de Software | 3 | disciplinar optativa |  | Relevancia 1,2 |
-| 6 (tent.) | 3007851 | Gestión de Proyectos de Software | 3 | disciplinar optativa |  | Relevancia 1,5 |
 | 6 (tent.) | 3010391 | Geometría Aplicada | 4 | fundamentacion optativa |  | Relevancia 0,3 |
-| 7 (tent.) | 3011020 | Fundamentos de Analítica | 3 | disciplinar obligatoria |  | — |
+| 6 (tent.) | 3011176 | Procesamiento de Lenguaje Natural | 3 | disciplinar optativa |  | Relevancia 1,4 |
+| 6 (tent.) | 3011418 | Testing de software | 3 | disciplinar optativa |  | Relevancia 1,8 |
 | 7 (tent.) | 3010439 | Proyecto Integrado de Ingeniería | 4 | disciplinar obligatoria |  | — |
 | 7 (tent.) | 3007848 | Bases de Datos II | 3 | disciplinar optativa |  | Relevancia 3,5 |
+| 7 (tent.) | 3007850 | Diseño y Construcción de Productos de Software | 3 | disciplinar optativa |  | Relevancia 1,6 |
+| 7 (tent.) | 3010762 | Fundamentos de arquitectura de software | 3 | disciplinar optativa |  | Relevancia 3,6 |
 | 7 (tent.) | 3011173 | Diseño de Experiencia de Usuario | 3 | disciplinar optativa |  | Relevancia 1,6; nuevos: Desarrollo móvil |
-| 7 (tent.) | 3011176 | Procesamiento de Lenguaje Natural | 3 | disciplinar optativa |  | Relevancia 1,4 |
 | 7 (tent.) | — | Libre elección a escogencia del estudiante | 2 | libre elección |  | — |
 | 8 (tent.) | 3010415 | Introducción al Análisis de Decisiones | 3 | disciplinar obligatoria |  | — |
 | 8 (tent.) | — | Libre elección a escogencia del estudiante | 15 | libre elección |  | — |
 | 9 (tent.) | 3007868 | Trabajo de Grado | 6 | disciplinar obligatoria |  | — |
-| 9 (tent.) | — | Libre elección a escogencia del estudiante | 10 | libre elección |  | — |
+| 9 (tent.) | — | Libre elección a escogencia del estudiante | 11 | libre elección |  | — |
 
 ## Anexo G. Repositorio e instalación
 

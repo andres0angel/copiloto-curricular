@@ -1,0 +1,192 @@
+--- 2026-11-07T07:06:31+00:00 argv=['--conjunto', 'prueba']
+Traceback (most recent call last):
+  File "C:\Users\4ndrv\OneDrive\Desktop\College\PAE\V2\copiloto-curricular\src\etiquetado\gemini.py", line 195, in _llamar
+    r = self.cliente.models.generate_content(model=self.modelo, contents=mensaje, config=self._config(con_thinking))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\google\genai\models.py", line 5957, in generate_content
+    response = self._generate_content_with_continuation(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\google\genai\models.py", line 5798, in _generate_content_with_continuation
+    response = self._generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\google\genai\models.py", line 4346, in _generate_content
+    response = self._api_client.request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\google\genai\_api_client.py", line 2179, in request
+    response = self._request(http_request, http_options, stream=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\google\genai\_api_client.py", line 1955, in _request
+    return self._retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\tenacity\__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\tenacity\__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\google\genai\_api_client.py", line 1932, in _request_once
+    errors.APIError.raise_for_response(response)
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\google\genai\errors.py", line 187, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\google\genai\errors.py", line 216, in raise_error
+    raise ClientError(status_code, response_json, response)
+google.genai.errors.ClientError: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-pro is no longer available to new users. Please update your code to use models/gemini-3.1-pro-preview for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\4ndrv\OneDrive\Desktop\College\PAE\V2\copiloto-curricular\src\etiquetado\gemini.py", line 323, in ejecutar
+    return main(argv)
+           ^^^^^^^^^^
+  File "C:\Users\4ndrv\OneDrive\Desktop\College\PAE\V2\copiloto-curricular\src\etiquetado\gemini.py", line 294, in main
+    datos = etq.etiquetar(mensaje_lote(grupo))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\OneDrive\Desktop\College\PAE\V2\copiloto-curricular\src\etiquetado\gemini.py", line 214, in etiquetar
+    return json.loads(self._llamar(mensaje, con_thinking))
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\OneDrive\Desktop\College\PAE\V2\copiloto-curricular\src\etiquetado\gemini.py", line 198, in _llamar
+    raise _ErrorAPI(e.code, str(e)) from e
+_ErrorAPI: 404: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-pro is no longer available to new users. Please update your code to use models/gemini-3.1-pro-preview for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}
+
+--- 2026-11-07T07:07:03+00:00 argv=['--conjunto', 'prueba']
+Traceback (most recent call last):
+  File "C:\Users\4ndrv\OneDrive\Desktop\College\PAE\V2\copiloto-curricular\src\etiquetado\gemini.py", line 195, in _llamar
+    r = self.cliente.models.generate_content(model=self.modelo, contents=mensaje, config=self._config(con_thinking))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\google\genai\models.py", line 5957, in generate_content
+    response = self._generate_content_with_continuation(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\google\genai\models.py", line 5798, in _generate_content_with_continuation
+    response = self._generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\google\genai\models.py", line 4346, in _generate_content
+    response = self._api_client.request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\google\genai\_api_client.py", line 2179, in request
+    response = self._request(http_request, http_options, stream=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\google\genai\_api_client.py", line 1955, in _request
+    return self._retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\tenacity\__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\tenacity\__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\google\genai\_api_client.py", line 1932, in _request_once
+    errors.APIError.raise_for_response(response)
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\google\genai\errors.py", line 187, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\google\genai\errors.py", line 216, in raise_error
+    raise ClientError(status_code, response_json, response)
+google.genai.errors.ClientError: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-pro is no longer available to new users. Please update your code to use models/gemini-3.1-pro-preview for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\4ndrv\OneDrive\Desktop\College\PAE\V2\copiloto-curricular\src\etiquetado\gemini.py", line 323, in ejecutar
+    return main(argv)
+           ^^^^^^^^^^
+  File "C:\Users\4ndrv\OneDrive\Desktop\College\PAE\V2\copiloto-curricular\src\etiquetado\gemini.py", line 294, in main
+    datos = etq.etiquetar(mensaje_lote(grupo))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\OneDrive\Desktop\College\PAE\V2\copiloto-curricular\src\etiquetado\gemini.py", line 214, in etiquetar
+    return json.loads(self._llamar(mensaje, con_thinking))
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\OneDrive\Desktop\College\PAE\V2\copiloto-curricular\src\etiquetado\gemini.py", line 198, in _llamar
+    raise _ErrorAPI(e.code, str(e)) from e
+_ErrorAPI: 404: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-pro is no longer available to new users. Please update your code to use models/gemini-3.1-pro-preview for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}
+
+--- 2026-11-07T07:07:15+00:00 argv=['--conjunto', 'prueba']
+Traceback (most recent call last):
+  File "C:\Users\4ndrv\OneDrive\Desktop\College\PAE\V2\copiloto-curricular\src\etiquetado\gemini.py", line 195, in _llamar
+    r = self.cliente.models.generate_content(model=self.modelo, contents=mensaje, config=self._config(con_thinking))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\google\genai\models.py", line 5957, in generate_content
+    response = self._generate_content_with_continuation(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\google\genai\models.py", line 5798, in _generate_content_with_continuation
+    response = self._generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\google\genai\models.py", line 4346, in _generate_content
+    response = self._api_client.request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\google\genai\_api_client.py", line 2179, in request
+    response = self._request(http_request, http_options, stream=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\google\genai\_api_client.py", line 1955, in _request
+    return self._retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\tenacity\__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\tenacity\__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\google\genai\_api_client.py", line 1932, in _request_once
+    errors.APIError.raise_for_response(response)
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\google\genai\errors.py", line 187, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+  File "C:\Users\4ndrv\AppData\Local\copiloto-curricular-venv\Lib\site-packages\google\genai\errors.py", line 216, in raise_error
+    raise ClientError(status_code, response_json, response)
+google.genai.errors.ClientError: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-pro is no longer available to new users. Please update your code to use models/gemini-3.1-pro-preview for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\4ndrv\OneDrive\Desktop\College\PAE\V2\copiloto-curricular\src\etiquetado\gemini.py", line 323, in ejecutar
+    return main(argv)
+           ^^^^^^^^^^
+  File "C:\Users\4ndrv\OneDrive\Desktop\College\PAE\V2\copiloto-curricular\src\etiquetado\gemini.py", line 294, in main
+    datos = etq.etiquetar(mensaje_lote(grupo))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\OneDrive\Desktop\College\PAE\V2\copiloto-curricular\src\etiquetado\gemini.py", line 214, in etiquetar
+    return json.loads(self._llamar(mensaje, con_thinking))
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4ndrv\OneDrive\Desktop\College\PAE\V2\copiloto-curricular\src\etiquetado\gemini.py", line 198, in _llamar
+    raise _ErrorAPI(e.code, str(e)) from e
+_ErrorAPI: 404: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-pro is no longer available to new users. Please update your code to use models/gemini-3.1-pro-preview for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}
+

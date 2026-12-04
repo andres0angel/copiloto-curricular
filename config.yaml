@@ -41,6 +41,7 @@ vinculo:                          # src/vinculo/vincular.py
   umbral_similitud: 0.20          # D8 — valor inicial (similitud centrada); se calibra con la muestra revisada
   n_muestra_calibracion: 20       # pares juzgados a mano, en la zona de decisión (ver muestra_calibracion)
   n_muestra_revision: 20          # desacuerdos humano–Gemini que Andrés adjudica (10 en la primera tanda, 10 en la segunda)
+  usar_patrones: true            # D23 — también vincula si los patrones del catálogo hallan el concepto en el texto
 
 planificador:
   carga_max_creditos: 18          # preferencia del estudiante; el Estatuto (Acuerdo 008/2008 CSU) no fija

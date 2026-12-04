@@ -144,13 +144,15 @@ def avance_cumplido(a: Asignatura, plan: Plan, creditos_comp: dict[str, float]) 
 
 
 def h_min(plan: Plan, cursadas: set[str], carga_max: int, optativos_pendientes: dict[str, int],
-          libre_pendiente: int, max_periodos: int = 20) -> int:
+          libre_pendiente: int, max_periodos: int = 20, extra_componente: dict[str, int] | None = None) -> int:
     """Mínimo práctico de periodos (ver docstring del módulo). Lanza ValueError si hay un bloqueo."""
     g = construir_grafo(plan)
     descend = {c: len(nx.descendants(g, c)) for c in g.nodes}
     pendientes = set(obligatorias_pendientes(plan, cursadas))
     aprobadas = set(cursadas)
     comp = {k: float(v) for k, v in creditos_por_componente(plan, cursadas).items()}
+    for k, v in (extra_componente or {}).items():      # créditos optativos aprobados según el SIA
+        comp[k] = comp.get(k, 0.0) + v
     relleno = {"fundamentacion": optativos_pendientes.get("fundamentacion", 0),
                "disciplinar": optativos_pendientes.get("disciplinar", 0), "libre": libre_pendiente}
     total_restante = sum(plan.asignaturas[c].creditos for c in pendientes) + sum(relleno.values())

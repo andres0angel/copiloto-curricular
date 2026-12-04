@@ -116,3 +116,15 @@ def test_con_cobertura_saturada_elige_por_relevancia_y_respeta_la_libre_eleccion
     assert {"E1", "E2", "E3"} <= tomadas2
     assert sum(s["creditos_libre_eleccion_externos"] for s in out2["semestres"]) == 0
     assert not any(verificar(plan, out2, set(), cfg).values())
+
+
+def test_libre_eleccion_en_materias_reales_y_resumen_sia():
+    from src.recomendador.planificador import bloques_libre
+    assert bloques_libre(0) == [] and bloques_libre(5) == [3, 2] and bloques_libre(7) == [3, 4] and bloques_libre(12) == [3] * 4
+    plan = _plan()
+    plan.libre_eleccion = 5
+    out = planificar(plan, _entrada(), CFG)
+    assert all(s["creditos_libre_eleccion_externos"] != 1 for s in out["semestres"])
+    assert not any(verificar(plan, out, set(), CFG).values())
+    est = estado_creditos(plan, set(), sia={"disciplinar_optativa": 6, "libre_eleccion": 2})
+    assert est.optativos_pendientes == {"opt": 0} and est.libre_pendientes == 3 and est.extra_componente == {"disciplinar": 6}

@@ -7,9 +7,9 @@
    "roles": {
     "analista_de_datos": {
      "cobertura": 1.0,
-     "relevancia_optativas": 0.1749,
+     "relevancia_optativas": 0.1834,
      "semestres": 6,
-     "segundos": 0.49,
+     "segundos": 0.73,
      "libre_externa": 32,
      "optativas": [
       {
@@ -34,11 +34,25 @@
        "relevancia": 0.012
       },
       {
+       "codigo": "3007850",
+       "nombre": "Diseño y Construcción de Productos de Software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0094
+      },
+      {
        "codigo": "3010762",
        "nombre": "Fundamentos de arquitectura de software",
        "creditos": 3,
        "tipologia": "disciplinar_optativa",
        "relevancia": 0.0093
+      },
+      {
+       "codigo": "3009137",
+       "nombre": "Estadística III",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.005
       },
       {
        "codigo": "3007595",
@@ -62,18 +76,11 @@
        "relevancia": 0.0045
       },
       {
-       "codigo": "3011093",
-       "nombre": "Computación Paralela",
-       "creditos": 3,
-       "tipologia": "disciplinar_optativa",
-       "relevancia": 0.0044
-      },
-      {
-       "codigo": "3009137",
-       "nombre": "Estadística III",
+       "codigo": "3006915",
+       "nombre": "Estadística II",
        "creditos": 4,
        "tipologia": "fundamentacion_optativa",
-       "relevancia": 0.0043
+       "relevancia": 0.0029
       },
       {
        "codigo": "3006931",
@@ -81,22 +88,15 @@
        "creditos": 4,
        "tipologia": "fundamentacion_optativa",
        "relevancia": 0.0028
-      },
-      {
-       "codigo": "3006915",
-       "nombre": "Estadística II",
-       "creditos": 4,
-       "tipologia": "fundamentacion_optativa",
-       "relevancia": 0.0
       }
      ]
     },
     "desarrollador_backend": {
      "cobertura": 1.0,
-     "relevancia_optativas": 0.2084,
+     "relevancia_optativas": 0.2341,
      "semestres": 6,
-     "segundos": 0.31,
-     "libre_externa": 27,
+     "segundos": 0.33,
+     "libre_externa": 24,
      "optativas": [
       {
        "codigo": "3007848",
@@ -127,6 +127,20 @@
        "relevancia": 0.0221
       },
       {
+       "codigo": "3011418",
+       "nombre": "Testing de software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.021
+      },
+      {
+       "codigo": "3007850",
+       "nombre": "Diseño y Construcción de Productos de Software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0183
+      },
+      {
        "codigo": "3011176",
        "nombre": "Procesamiento de Lenguaje Natural",
        "creditos": 3,
@@ -148,13 +162,6 @@
        "relevancia": 0.0144
       },
       {
-       "codigo": "3007850",
-       "nombre": "Diseño y Construcción de Productos de Software",
-       "creditos": 3,
-       "tipologia": "disciplinar_optativa",
-       "relevancia": 0.0141
-      },
-      {
        "codigo": "3011174",
        "nombre": "Integración y Despliegue de Software",
        "creditos": 3,
@@ -169,18 +176,18 @@
        "relevancia": 0.0027
       },
       {
-       "codigo": "3006829",
-       "nombre": "Química General",
-       "creditos": 3,
+       "codigo": "3006915",
+       "nombre": "Estadística II",
+       "creditos": 4,
        "tipologia": "fundamentacion_optativa",
-       "relevancia": 0.0
+       "relevancia": 0.0003
       },
       {
-       "codigo": "3006825",
-       "nombre": "Laboratorio de Química General",
-       "creditos": 2,
+       "codigo": "3009137",
+       "nombre": "Estadística III",
+       "creditos": 4,
        "tipologia": "fundamentacion_optativa",
-       "relevancia": 0.0
+       "relevancia": 0.0003
       },
       {
        "codigo": "3006931",
@@ -188,21 +195,14 @@
        "creditos": 4,
        "tipologia": "fundamentacion_optativa",
        "relevancia": 0.0
-      },
-      {
-       "codigo": "1000009-M",
-       "nombre": "Biología General",
-       "creditos": 3,
-       "tipologia": "fundamentacion_optativa",
-       "relevancia": 0.0
       }
      ]
     },
     "ingeniero_de_datos": {
      "cobertura": 1.0,
-     "relevancia_optativas": 0.1883,
+     "relevancia_optativas": 0.1953,
      "semestres": 6,
-     "segundos": 0.91,
+     "segundos": 0.33,
      "libre_externa": 32,
      "optativas": [
       {
@@ -227,6 +227,13 @@
        "relevancia": 0.0167
       },
       {
+       "codigo": "3007850",
+       "nombre": "Diseño y Construcción de Productos de Software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0154
+      },
+      {
        "codigo": "3007595",
        "nombre": "Redes Teleinformáticas I",
        "creditos": 4,
@@ -239,13 +246,6 @@
        "creditos": 3,
        "tipologia": "disciplinar_optativa",
        "relevancia": 0.0125
-      },
-      {
-       "codigo": "3007850",
-       "nombre": "Diseño y Construcción de Productos de Software",
-       "creditos": 3,
-       "tipologia": "disciplinar_optativa",
-       "relevancia": 0.0095
       },
       {
        "codigo": "3006927",
@@ -266,7 +266,14 @@
        "nombre": "Estadística III",
        "creditos": 4,
        "tipologia": "fundamentacion_optativa",
-       "relevancia": 0.0003
+       "relevancia": 0.0008
+      },
+      {
+       "codigo": "3006915",
+       "nombre": "Estadística II",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0006
       },
       {
        "codigo": "3006931",
@@ -274,21 +281,14 @@
        "creditos": 4,
        "tipologia": "fundamentacion_optativa",
        "relevancia": 0.0002
-      },
-      {
-       "codigo": "3006915",
-       "nombre": "Estadística II",
-       "creditos": 4,
-       "tipologia": "fundamentacion_optativa",
-       "relevancia": 0.0
       }
      ]
     },
     "desarrollador_frontend": {
      "cobertura": 1.0,
-     "relevancia_optativas": 0.2098,
+     "relevancia_optativas": 0.2234,
      "semestres": 6,
-     "segundos": 1.05,
+     "segundos": 0.37,
      "libre_externa": 30,
      "optativas": [
       {
@@ -313,6 +313,13 @@
        "relevancia": 0.0225
       },
       {
+       "codigo": "3011418",
+       "nombre": "Testing de software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0203
+      },
+      {
        "codigo": "3011173",
        "nombre": "Diseño de Experiencia de Usuario",
        "creditos": 3,
@@ -327,25 +334,18 @@
        "relevancia": 0.0155
       },
       {
+       "codigo": "3007850",
+       "nombre": "Diseño y Construcción de Productos de Software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.015
+      },
+      {
        "codigo": "3011176",
        "nombre": "Procesamiento de Lenguaje Natural",
        "creditos": 3,
        "tipologia": "disciplinar_optativa",
        "relevancia": 0.0143
-      },
-      {
-       "codigo": "3011174",
-       "nombre": "Integración y Despliegue de Software",
-       "creditos": 3,
-       "tipologia": "disciplinar_optativa",
-       "relevancia": 0.0125
-      },
-      {
-       "codigo": "3011034",
-       "nombre": "Servicios en la Nube",
-       "creditos": 3,
-       "tipologia": "disciplinar_optativa",
-       "relevancia": 0.0092
       },
       {
        "codigo": "3010391",
@@ -362,8 +362,8 @@
        "relevancia": 0.0015
       },
       {
-       "codigo": "1000006-M",
-       "nombre": "Cálculo en Varias Variables",
+       "codigo": "3006907",
+       "nombre": "Métodos Numéricos",
        "creditos": 4,
        "tipologia": "fundamentacion_optativa",
        "relevancia": 0.0
@@ -379,10 +379,10 @@
     },
     "ingeniero_de_machine_learning": {
      "cobertura": 1.0,
-     "relevancia_optativas": 0.1506,
+     "relevancia_optativas": 0.1793,
      "semestres": 6,
-     "segundos": 0.72,
-     "libre_externa": 32,
+     "segundos": 0.41,
+     "libre_externa": 30,
      "optativas": [
       {
        "codigo": "3011176",
@@ -420,11 +420,39 @@
        "relevancia": 0.0117
       },
       {
+       "codigo": "3009137",
+       "nombre": "Estadística III",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0106
+      },
+      {
+       "codigo": "3009150",
+       "nombre": "Redes Neuronales Artificiales y Algoritmos Bioinspirados",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0106
+      },
+      {
+       "codigo": "3007850",
+       "nombre": "Diseño y Construcción de Productos de Software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0092
+      },
+      {
        "codigo": "3011173",
        "nombre": "Diseño de Experiencia de Usuario",
        "creditos": 3,
        "tipologia": "disciplinar_optativa",
        "relevancia": 0.009
+      },
+      {
+       "codigo": "3006915",
+       "nombre": "Estadística II",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0087
       },
       {
        "codigo": "3011019",
@@ -434,40 +462,19 @@
        "relevancia": 0.0077
       },
       {
-       "codigo": "3007595",
-       "nombre": "Redes Teleinformáticas I",
-       "creditos": 4,
-       "tipologia": "disciplinar_optativa",
-       "relevancia": 0.0067
-      },
-      {
-       "codigo": "3009137",
-       "nombre": "Estadística III",
-       "creditos": 4,
-       "tipologia": "fundamentacion_optativa",
-       "relevancia": 0.0038
-      },
-      {
        "codigo": "3006931",
        "nombre": "Introducción al Manejo de Datos Estadísticos",
        "creditos": 4,
        "tipologia": "fundamentacion_optativa",
        "relevancia": 0.0025
-      },
-      {
-       "codigo": "3006915",
-       "nombre": "Estadística II",
-       "creditos": 4,
-       "tipologia": "fundamentacion_optativa",
-       "relevancia": 0.0
       }
      ]
     },
     "desarrollador_full_stack": {
      "cobertura": 1.0,
-     "relevancia_optativas": 0.201,
+     "relevancia_optativas": 0.208,
      "semestres": 6,
-     "segundos": 0.45,
+     "segundos": 0.49,
      "libre_externa": 30,
      "optativas": [
       {
@@ -492,6 +499,20 @@
        "relevancia": 0.0353
       },
       {
+       "codigo": "3011418",
+       "nombre": "Testing de software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0175
+      },
+      {
+       "codigo": "3007850",
+       "nombre": "Diseño y Construcción de Productos de Software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0157
+      },
+      {
        "codigo": "3011173",
        "nombre": "Diseño de Experiencia de Usuario",
        "creditos": 3,
@@ -506,25 +527,11 @@
        "relevancia": 0.0146
       },
       {
-       "codigo": "3007851",
-       "nombre": "Gestión de Proyectos de Software",
-       "creditos": 3,
-       "tipologia": "disciplinar_optativa",
-       "relevancia": 0.0145
-      },
-      {
        "codigo": "3011176",
        "nombre": "Procesamiento de Lenguaje Natural",
        "creditos": 3,
        "tipologia": "disciplinar_optativa",
        "relevancia": 0.0137
-      },
-      {
-       "codigo": "3007850",
-       "nombre": "Diseño y Construcción de Productos de Software",
-       "creditos": 3,
-       "tipologia": "disciplinar_optativa",
-       "relevancia": 0.012
       },
       {
        "codigo": "3010391",
@@ -541,15 +548,15 @@
        "relevancia": 0.0024
       },
       {
-       "codigo": "3006931",
-       "nombre": "Introducción al Manejo de Datos Estadísticos",
+       "codigo": "3006915",
+       "nombre": "Estadística II",
        "creditos": 4,
        "tipologia": "fundamentacion_optativa",
-       "relevancia": 0.0
+       "relevancia": 0.0003
       },
       {
-       "codigo": "3010334",
-       "nombre": "Fundamentos de Matemáticas",
+       "codigo": "3006931",
+       "nombre": "Introducción al Manejo de Datos Estadísticos",
        "creditos": 4,
        "tipologia": "fundamentacion_optativa",
        "relevancia": 0.0
@@ -558,74 +565,74 @@
     }
    },
    "jaccard": {
-    "analista_de_datos|desarrollador_backend": 0.316,
-    "analista_de_datos|ingeniero_de_datos": 0.692,
+    "analista_de_datos|desarrollador_backend": 0.562,
+    "analista_de_datos|ingeniero_de_datos": 0.833,
     "analista_de_datos|desarrollador_frontend": 0.353,
-    "analista_de_datos|ingeniero_de_machine_learning": 0.692,
-    "analista_de_datos|desarrollador_full_stack": 0.353,
-    "desarrollador_backend|ingeniero_de_datos": 0.471,
+    "analista_de_datos|ingeniero_de_machine_learning": 0.643,
+    "analista_de_datos|desarrollador_full_stack": 0.533,
+    "desarrollador_backend|ingeniero_de_datos": 0.667,
     "desarrollador_backend|desarrollador_frontend": 0.625,
-    "desarrollador_backend|ingeniero_de_machine_learning": 0.471,
-    "desarrollador_backend|desarrollador_full_stack": 0.625,
+    "desarrollador_backend|ingeniero_de_machine_learning": 0.733,
+    "desarrollador_backend|desarrollador_full_stack": 0.733,
     "ingeniero_de_datos|desarrollador_frontend": 0.438,
-    "ingeniero_de_datos|ingeniero_de_machine_learning": 0.833,
-    "ingeniero_de_datos|desarrollador_full_stack": 0.533,
-    "desarrollador_frontend|ingeniero_de_machine_learning": 0.533,
+    "ingeniero_de_datos|ingeniero_de_machine_learning": 0.769,
+    "ingeniero_de_datos|desarrollador_full_stack": 0.643,
+    "desarrollador_frontend|ingeniero_de_machine_learning": 0.5,
     "desarrollador_frontend|desarrollador_full_stack": 0.714,
-    "ingeniero_de_machine_learning|desarrollador_full_stack": 0.533
+    "ingeniero_de_machine_learning|desarrollador_full_stack": 0.714
    },
    "relevancia_cruzada": {
     "analista_de_datos": {
-     "analista_de_datos": 0.1749,
-     "desarrollador_backend": 0.1732,
-     "ingeniero_de_datos": 0.1731,
-     "desarrollador_frontend": 0.1723,
-     "ingeniero_de_machine_learning": 0.1739,
-     "desarrollador_full_stack": 0.1723
+     "analista_de_datos": 0.1834,
+     "desarrollador_backend": 0.1897,
+     "ingeniero_de_datos": 0.1841,
+     "desarrollador_frontend": 0.1764,
+     "ingeniero_de_machine_learning": 0.1865,
+     "desarrollador_full_stack": 0.1785
     },
     "desarrollador_backend": {
-     "analista_de_datos": 0.1355,
-     "desarrollador_backend": 0.2084,
-     "ingeniero_de_datos": 0.1636,
-     "desarrollador_frontend": 0.195,
-     "ingeniero_de_machine_learning": 0.1819,
-     "desarrollador_full_stack": 0.1978
+     "analista_de_datos": 0.1463,
+     "desarrollador_backend": 0.2341,
+     "ingeniero_de_datos": 0.1684,
+     "desarrollador_frontend": 0.2086,
+     "ingeniero_de_machine_learning": 0.1937,
+     "desarrollador_full_stack": 0.2088
     },
     "ingeniero_de_datos": {
-     "analista_de_datos": 0.1754,
-     "desarrollador_backend": 0.1858,
-     "ingeniero_de_datos": 0.1883,
-     "desarrollador_frontend": 0.1763,
-     "ingeniero_de_machine_learning": 0.1806,
-     "desarrollador_full_stack": 0.1827
+     "analista_de_datos": 0.1866,
+     "desarrollador_backend": 0.1981,
+     "ingeniero_de_datos": 0.1953,
+     "desarrollador_frontend": 0.1635,
+     "ingeniero_de_machine_learning": 0.1869,
+     "desarrollador_full_stack": 0.1864
     },
     "desarrollador_frontend": {
-     "analista_de_datos": 0.1078,
-     "desarrollador_backend": 0.2178,
-     "ingeniero_de_datos": 0.1336,
-     "desarrollador_frontend": 0.2098,
-     "ingeniero_de_machine_learning": 0.1868,
-     "desarrollador_full_stack": 0.21
+     "analista_de_datos": 0.116,
+     "desarrollador_backend": 0.2404,
+     "ingeniero_de_datos": 0.1359,
+     "desarrollador_frontend": 0.2234,
+     "ingeniero_de_machine_learning": 0.1972,
+     "desarrollador_full_stack": 0.2171
     },
     "ingeniero_de_machine_learning": {
-     "analista_de_datos": 0.1428,
-     "desarrollador_backend": 0.1559,
-     "ingeniero_de_datos": 0.1493,
-     "desarrollador_frontend": 0.1507,
-     "ingeniero_de_machine_learning": 0.1506,
-     "desarrollador_full_stack": 0.1533
+     "analista_de_datos": 0.1629,
+     "desarrollador_backend": 0.1837,
+     "ingeniero_de_datos": 0.1678,
+     "desarrollador_frontend": 0.1469,
+     "ingeniero_de_machine_learning": 0.1793,
+     "desarrollador_full_stack": 0.1639
     },
     "desarrollador_full_stack": {
-     "analista_de_datos": 0.1194,
-     "desarrollador_backend": 0.207,
-     "ingeniero_de_datos": 0.1413,
-     "desarrollador_frontend": 0.1983,
-     "ingeniero_de_machine_learning": 0.1831,
-     "desarrollador_full_stack": 0.201
+     "analista_de_datos": 0.1301,
+     "desarrollador_backend": 0.2288,
+     "ingeniero_de_datos": 0.1456,
+     "desarrollador_frontend": 0.2075,
+     "ingeniero_de_machine_learning": 0.1919,
+     "desarrollador_full_stack": 0.208
     }
    },
-   "jaccard_medio": 0.545,
-   "jaccard_min": 0.316,
+   "jaccard_medio": 0.631,
+   "jaccard_min": 0.353,
    "jaccard_max": 0.833
   },
   "solo_cobertura": {
@@ -633,9 +640,9 @@
    "roles": {
     "analista_de_datos": {
      "cobertura": 1.0,
-     "relevancia_optativas": 0.0271,
+     "relevancia_optativas": 0.0263,
      "semestres": 6,
-     "segundos": 0.42,
+     "segundos": 0.34,
      "libre_externa": 32,
      "optativas": [
       {
@@ -667,13 +674,6 @@
        "relevancia": 0.0044
       },
       {
-       "codigo": "1000006-M",
-       "nombre": "Cálculo en Varias Variables",
-       "creditos": 4,
-       "tipologia": "fundamentacion_optativa",
-       "relevancia": 0.0009
-      },
-      {
        "codigo": "3011166",
        "nombre": "Fundamentos de Sistemas de Información e Inteligencia de Negocios",
        "creditos": 3,
@@ -681,15 +681,29 @@
        "relevancia": 0.0004
       },
       {
-       "codigo": "1000007-M",
-       "nombre": "Ecuaciones Diferenciales",
-       "creditos": 4,
+       "codigo": "3006829",
+       "nombre": "Química General",
+       "creditos": 3,
        "tipologia": "fundamentacion_optativa",
        "relevancia": 0.0
       },
       {
-       "codigo": "1000020-M",
-       "nombre": "Física de Oscilaciones, Ondas y Óptica",
+       "codigo": "1000009-M",
+       "nombre": "Biología General",
+       "creditos": 3,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3006825",
+       "nombre": "Laboratorio de Química General",
+       "creditos": 2,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3006907",
+       "nombre": "Métodos Numéricos",
        "creditos": 4,
        "tipologia": "fundamentacion_optativa",
        "relevancia": 0.0
@@ -709,8 +723,8 @@
        "relevancia": 0.0
       },
       {
-       "codigo": "3007325",
-       "nombre": "Investigación de Operaciones II",
+       "codigo": "3010585",
+       "nombre": "Creación de Videojuegos",
        "creditos": 3,
        "tipologia": "disciplinar_optativa",
        "relevancia": 0.0
@@ -721,7 +735,7 @@
      "cobertura": 1.0,
      "relevancia_optativas": 0.0394,
      "semestres": 6,
-     "segundos": 0.42,
+     "segundos": 0.34,
      "libre_externa": 32,
      "optativas": [
       {
@@ -753,22 +767,36 @@
        "relevancia": 0.0009
       },
       {
-       "codigo": "1000007-M",
-       "nombre": "Ecuaciones Diferenciales",
-       "creditos": 4,
+       "codigo": "3006829",
+       "nombre": "Química General",
+       "creditos": 3,
        "tipologia": "fundamentacion_optativa",
        "relevancia": 0.0
       },
       {
-       "codigo": "1000006-M",
-       "nombre": "Cálculo en Varias Variables",
-       "creditos": 4,
+       "codigo": "1000009-M",
+       "nombre": "Biología General",
+       "creditos": 3,
        "tipologia": "fundamentacion_optativa",
        "relevancia": 0.0
       },
       {
-       "codigo": "1000020-M",
-       "nombre": "Física de Oscilaciones, Ondas y Óptica",
+       "codigo": "3007872",
+       "nombre": "Sistemas Complejos",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3006825",
+       "nombre": "Laboratorio de Química General",
+       "creditos": 2,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3006907",
+       "nombre": "Métodos Numéricos",
        "creditos": 4,
        "tipologia": "fundamentacion_optativa",
        "relevancia": 0.0
@@ -781,13 +809,6 @@
        "relevancia": 0.0
       },
       {
-       "codigo": "3007872",
-       "nombre": "Sistemas Complejos",
-       "creditos": 3,
-       "tipologia": "disciplinar_optativa",
-       "relevancia": 0.0
-      },
-      {
        "codigo": "3011175",
        "nombre": "Optimización Heurística",
        "creditos": 3,
@@ -795,8 +816,8 @@
        "relevancia": 0.0
       },
       {
-       "codigo": "3007325",
-       "nombre": "Investigación de Operaciones II",
+       "codigo": "3010585",
+       "nombre": "Creación de Videojuegos",
        "creditos": 3,
        "tipologia": "disciplinar_optativa",
        "relevancia": 0.0
@@ -807,7 +828,7 @@
      "cobertura": 1.0,
      "relevancia_optativas": 0.0337,
      "semestres": 6,
-     "segundos": 0.42,
+     "segundos": 0.34,
      "libre_externa": 32,
      "optativas": [
       {
@@ -846,22 +867,29 @@
        "relevancia": 0.0003
       },
       {
-       "codigo": "1000006-M",
-       "nombre": "Cálculo en Varias Variables",
-       "creditos": 4,
-       "tipologia": "fundamentacion_optativa",
-       "relevancia": 0.0001
-      },
-      {
-       "codigo": "1000007-M",
-       "nombre": "Ecuaciones Diferenciales",
-       "creditos": 4,
+       "codigo": "3006829",
+       "nombre": "Química General",
+       "creditos": 3,
        "tipologia": "fundamentacion_optativa",
        "relevancia": 0.0
       },
       {
-       "codigo": "1000020-M",
-       "nombre": "Física de Oscilaciones, Ondas y Óptica",
+       "codigo": "1000009-M",
+       "nombre": "Biología General",
+       "creditos": 3,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3006825",
+       "nombre": "Laboratorio de Química General",
+       "creditos": 2,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3006907",
+       "nombre": "Métodos Numéricos",
        "creditos": 4,
        "tipologia": "fundamentacion_optativa",
        "relevancia": 0.0
@@ -881,8 +909,8 @@
        "relevancia": 0.0
       },
       {
-       "codigo": "3007325",
-       "nombre": "Investigación de Operaciones II",
+       "codigo": "3010585",
+       "nombre": "Creación de Videojuegos",
        "creditos": 3,
        "tipologia": "disciplinar_optativa",
        "relevancia": 0.0
@@ -891,9 +919,9 @@
     },
     "desarrollador_frontend": {
      "cobertura": 1.0,
-     "relevancia_optativas": 0.0916,
+     "relevancia_optativas": 0.0928,
      "semestres": 6,
-     "segundos": 0.76,
+     "segundos": 0.28,
      "libre_externa": 32,
      "optativas": [
       {
@@ -911,11 +939,11 @@
        "relevancia": 0.02
       },
       {
-       "codigo": "3011418",
-       "nombre": "Testing de software",
+       "codigo": "3011176",
+       "nombre": "Procesamiento de Lenguaje Natural",
        "creditos": 3,
        "tipologia": "disciplinar_optativa",
-       "relevancia": 0.0109
+       "relevancia": 0.0143
       },
       {
        "codigo": "3007595",
@@ -925,43 +953,22 @@
        "relevancia": 0.0096
       },
       {
-       "codigo": "3011093",
-       "nombre": "Computación Paralela",
+       "codigo": "3009430",
+       "nombre": "Análisis y Diseño de Algoritmos",
        "creditos": 3,
        "tipologia": "disciplinar_optativa",
-       "relevancia": 0.0068
+       "relevancia": 0.0051
       },
       {
-       "codigo": "3011166",
-       "nombre": "Fundamentos de Sistemas de Información e Inteligencia de Negocios",
-       "creditos": 3,
-       "tipologia": "disciplinar_optativa",
-       "relevancia": 0.0005
-      },
-      {
-       "codigo": "1000007-M",
-       "nombre": "Ecuaciones Diferenciales",
+       "codigo": "1000006-M",
+       "nombre": "Cálculo en Varias Variables",
        "creditos": 4,
        "tipologia": "fundamentacion_optativa",
        "relevancia": 0.0
       },
       {
-       "codigo": "3007311",
-       "nombre": "Dinámica de Sistemas",
-       "creditos": 3,
-       "tipologia": "disciplinar_optativa",
-       "relevancia": 0.0
-      },
-      {
-       "codigo": "1000020-M",
-       "nombre": "Física de Oscilaciones, Ondas y Óptica",
-       "creditos": 4,
-       "tipologia": "fundamentacion_optativa",
-       "relevancia": 0.0
-      },
-      {
-       "codigo": "3006905",
-       "nombre": "Matemáticas Especiales",
+       "codigo": "3006907",
+       "nombre": "Métodos Numéricos",
        "creditos": 4,
        "tipologia": "fundamentacion_optativa",
        "relevancia": 0.0
@@ -972,14 +979,35 @@
        "creditos": 4,
        "tipologia": "fundamentacion_optativa",
        "relevancia": 0.0
+      },
+      {
+       "codigo": "1000017-M",
+       "nombre": "Física de Electricidad y Magnetismo",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3007202",
+       "nombre": "Fundamentos de Economía",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3010585",
+       "nombre": "Creación de Videojuegos",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0
       }
      ]
     },
     "ingeniero_de_machine_learning": {
      "cobertura": 1.0,
-     "relevancia_optativas": 0.0567,
+     "relevancia_optativas": 0.0559,
      "semestres": 6,
-     "segundos": 0.45,
+     "segundos": 0.33,
      "libre_externa": 32,
      "optativas": [
       {
@@ -1011,13 +1039,6 @@
        "relevancia": 0.0041
       },
       {
-       "codigo": "1000006-M",
-       "nombre": "Cálculo en Varias Variables",
-       "creditos": 4,
-       "tipologia": "fundamentacion_optativa",
-       "relevancia": 0.0008
-      },
-      {
        "codigo": "3011166",
        "nombre": "Fundamentos de Sistemas de Información e Inteligencia de Negocios",
        "creditos": 3,
@@ -1025,15 +1046,29 @@
        "relevancia": 0.0004
       },
       {
-       "codigo": "1000007-M",
-       "nombre": "Ecuaciones Diferenciales",
-       "creditos": 4,
+       "codigo": "3006829",
+       "nombre": "Química General",
+       "creditos": 3,
        "tipologia": "fundamentacion_optativa",
        "relevancia": 0.0
       },
       {
-       "codigo": "1000020-M",
-       "nombre": "Física de Oscilaciones, Ondas y Óptica",
+       "codigo": "1000009-M",
+       "nombre": "Biología General",
+       "creditos": 3,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3006825",
+       "nombre": "Laboratorio de Química General",
+       "creditos": 2,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3006907",
+       "nombre": "Métodos Numéricos",
        "creditos": 4,
        "tipologia": "fundamentacion_optativa",
        "relevancia": 0.0
@@ -1053,8 +1088,8 @@
        "relevancia": 0.0
       },
       {
-       "codigo": "3007325",
-       "nombre": "Investigación de Operaciones II",
+       "codigo": "3010585",
+       "nombre": "Creación de Videojuegos",
        "creditos": 3,
        "tipologia": "disciplinar_optativa",
        "relevancia": 0.0
@@ -1063,9 +1098,9 @@
     },
     "desarrollador_full_stack": {
      "cobertura": 1.0,
-     "relevancia_optativas": 0.0339,
+     "relevancia_optativas": 0.042,
      "semestres": 6,
-     "segundos": 0.35,
+     "segundos": 0.41,
      "libre_externa": 32,
      "optativas": [
       {
@@ -1076,18 +1111,18 @@
        "relevancia": 0.0155
       },
       {
+       "codigo": "3011176",
+       "nombre": "Procesamiento de Lenguaje Natural",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "relevancia": 0.0137
+      },
+      {
        "codigo": "3007595",
        "nombre": "Redes Teleinformáticas I",
        "creditos": 4,
        "tipologia": "disciplinar_optativa",
        "relevancia": 0.0119
-      },
-      {
-       "codigo": "3011093",
-       "nombre": "Computación Paralela",
-       "creditos": 3,
-       "tipologia": "disciplinar_optativa",
-       "relevancia": 0.0056
       },
       {
        "codigo": "3011166",
@@ -1097,6 +1132,13 @@
        "relevancia": 0.0009
       },
       {
+       "codigo": "1000007-M",
+       "nombre": "Ecuaciones Diferenciales",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      },
+      {
        "codigo": "1000017-M",
        "nombre": "Física de Electricidad y Magnetismo",
        "creditos": 4,
@@ -1104,10 +1146,17 @@
        "relevancia": 0.0
       },
       {
-       "codigo": "3007202",
-       "nombre": "Fundamentos de Economía",
-       "creditos": 3,
-       "tipologia": "disciplinar_optativa",
+       "codigo": "1000020-M",
+       "nombre": "Física de Oscilaciones, Ondas y Óptica",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "relevancia": 0.0
+      },
+      {
+       "codigo": "3006905",
+       "nombre": "Matemáticas Especiales",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
        "relevancia": 0.0
       },
       {
@@ -1118,31 +1167,17 @@
        "relevancia": 0.0
       },
       {
-       "codigo": "1000006-M",
-       "nombre": "Cálculo en Varias Variables",
-       "creditos": 4,
-       "tipologia": "fundamentacion_optativa",
-       "relevancia": 0.0
-      },
-      {
-       "codigo": "3006907",
-       "nombre": "Métodos Numéricos",
-       "creditos": 4,
-       "tipologia": "fundamentacion_optativa",
-       "relevancia": 0.0
-      },
-      {
-       "codigo": "3009150",
-       "nombre": "Redes Neuronales Artificiales y Algoritmos Bioinspirados",
+       "codigo": "3007202",
+       "nombre": "Fundamentos de Economía",
        "creditos": 3,
        "tipologia": "disciplinar_optativa",
        "relevancia": 0.0
       },
       {
-       "codigo": "3010334",
-       "nombre": "Fundamentos de Matemáticas",
-       "creditos": 4,
-       "tipologia": "fundamentacion_optativa",
+       "codigo": "3010585",
+       "nombre": "Creación de Videojuegos",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
        "relevancia": 0.0
       }
      ]
@@ -1151,72 +1186,72 @@
    "jaccard": {
     "analista_de_datos|desarrollador_backend": 1.0,
     "analista_de_datos|ingeniero_de_datos": 1.0,
-    "analista_de_datos|desarrollador_frontend": 0.375,
+    "analista_de_datos|desarrollador_frontend": 0.278,
     "analista_de_datos|ingeniero_de_machine_learning": 1.0,
-    "analista_de_datos|desarrollador_full_stack": 0.294,
+    "analista_de_datos|desarrollador_full_stack": 0.211,
     "desarrollador_backend|ingeniero_de_datos": 1.0,
-    "desarrollador_backend|desarrollador_frontend": 0.375,
+    "desarrollador_backend|desarrollador_frontend": 0.278,
     "desarrollador_backend|ingeniero_de_machine_learning": 1.0,
-    "desarrollador_backend|desarrollador_full_stack": 0.294,
-    "ingeniero_de_datos|desarrollador_frontend": 0.375,
+    "desarrollador_backend|desarrollador_full_stack": 0.211,
+    "ingeniero_de_datos|desarrollador_frontend": 0.278,
     "ingeniero_de_datos|ingeniero_de_machine_learning": 1.0,
-    "ingeniero_de_datos|desarrollador_full_stack": 0.294,
-    "desarrollador_frontend|ingeniero_de_machine_learning": 0.375,
+    "ingeniero_de_datos|desarrollador_full_stack": 0.211,
+    "desarrollador_frontend|ingeniero_de_machine_learning": 0.278,
     "desarrollador_frontend|desarrollador_full_stack": 0.375,
-    "ingeniero_de_machine_learning|desarrollador_full_stack": 0.294
+    "ingeniero_de_machine_learning|desarrollador_full_stack": 0.211
    },
    "relevancia_cruzada": {
     "analista_de_datos": {
-     "analista_de_datos": 0.0271,
-     "desarrollador_backend": 0.0271,
-     "ingeniero_de_datos": 0.0271,
-     "desarrollador_frontend": 0.025,
-     "ingeniero_de_machine_learning": 0.0271,
-     "desarrollador_full_stack": 0.0158
+     "analista_de_datos": 0.0263,
+     "desarrollador_backend": 0.0263,
+     "ingeniero_de_datos": 0.0263,
+     "desarrollador_frontend": 0.0359,
+     "ingeniero_de_machine_learning": 0.0263,
+     "desarrollador_full_stack": 0.0225
     },
     "desarrollador_backend": {
      "analista_de_datos": 0.0394,
      "desarrollador_backend": 0.0394,
      "ingeniero_de_datos": 0.0394,
-     "desarrollador_frontend": 0.092,
+     "desarrollador_frontend": 0.0981,
      "ingeniero_de_machine_learning": 0.0394,
-     "desarrollador_full_stack": 0.0443
+     "desarrollador_full_stack": 0.0534
     },
     "ingeniero_de_datos": {
      "analista_de_datos": 0.0337,
      "desarrollador_backend": 0.0337,
      "ingeniero_de_datos": 0.0337,
-     "desarrollador_frontend": 0.0482,
+     "desarrollador_frontend": 0.0574,
      "ingeniero_de_machine_learning": 0.0337,
-     "desarrollador_full_stack": 0.0299
+     "desarrollador_full_stack": 0.037
     },
     "desarrollador_frontend": {
      "analista_de_datos": 0.0311,
      "desarrollador_backend": 0.0311,
      "ingeniero_de_datos": 0.0311,
-     "desarrollador_frontend": 0.0916,
+     "desarrollador_frontend": 0.0928,
      "ingeniero_de_machine_learning": 0.0311,
-     "desarrollador_full_stack": 0.0368
+     "desarrollador_full_stack": 0.0442
     },
     "ingeniero_de_machine_learning": {
-     "analista_de_datos": 0.0567,
-     "desarrollador_backend": 0.0567,
-     "ingeniero_de_datos": 0.0567,
-     "desarrollador_frontend": 0.0386,
-     "ingeniero_de_machine_learning": 0.0567,
-     "desarrollador_full_stack": 0.0216
+     "analista_de_datos": 0.0559,
+     "desarrollador_backend": 0.0559,
+     "ingeniero_de_datos": 0.0559,
+     "desarrollador_frontend": 0.0775,
+     "ingeniero_de_machine_learning": 0.0559,
+     "desarrollador_full_stack": 0.056
     },
     "desarrollador_full_stack": {
      "analista_de_datos": 0.0321,
      "desarrollador_backend": 0.0321,
      "ingeniero_de_datos": 0.0321,
-     "desarrollador_frontend": 0.0772,
+     "desarrollador_frontend": 0.081,
      "ingeniero_de_machine_learning": 0.0321,
-     "desarrollador_full_stack": 0.0339
+     "desarrollador_full_stack": 0.042
     }
    },
-   "jaccard_medio": 0.603,
-   "jaccard_min": 0.294,
+   "jaccard_medio": 0.555,
+   "jaccard_min": 0.211,
    "jaccard_max": 1.0
   }
  },
@@ -1227,8 +1262,8 @@
     "semestres_con": 7,
     "semestres_sin": 7,
     "excedente_usado_con": 0,
-    "relevancia_con": 0.1749,
-    "relevancia_sin": 0.1749,
+    "relevancia_con": 0.1834,
+    "relevancia_sin": 0.1834,
     "cumple_sin": true
    },
    {
@@ -1236,26 +1271,26 @@
     "semestres_con": 4,
     "semestres_sin": 4,
     "excedente_usado_con": 0,
-    "relevancia_con": 0.1704,
-    "relevancia_sin": 0.1704,
+    "relevancia_con": 0.176,
+    "relevancia_sin": 0.176,
     "cumple_sin": true
    },
    {
     "caso": "C03",
     "semestres_con": 6,
     "semestres_sin": 6,
-    "excedente_usado_con": 5,
-    "relevancia_con": 0.2084,
-    "relevancia_sin": 0.2084,
+    "excedente_usado_con": 8,
+    "relevancia_con": 0.2341,
+    "relevancia_sin": 0.2341,
     "cumple_sin": true
    },
    {
     "caso": "C04",
     "semestres_con": 5,
     "semestres_sin": 5,
-    "excedente_usado_con": 9,
-    "relevancia_con": 0.149,
-    "relevancia_sin": 0.149,
+    "excedente_usado_con": 12,
+    "relevancia_con": 0.1747,
+    "relevancia_sin": 0.1614,
     "cumple_sin": true
    },
    {
@@ -1263,8 +1298,8 @@
     "semestres_con": 5,
     "semestres_sin": 5,
     "excedente_usado_con": 0,
-    "relevancia_con": 0.1791,
-    "relevancia_sin": 0.1791,
+    "relevancia_con": 0.1862,
+    "relevancia_sin": 0.1862,
     "cumple_sin": true
    },
    {
@@ -1272,26 +1307,26 @@
     "semestres_con": 6,
     "semestres_sin": 6,
     "excedente_usado_con": 2,
-    "relevancia_con": 0.2098,
-    "relevancia_sin": 0.2098,
+    "relevancia_con": 0.2234,
+    "relevancia_sin": 0.2234,
     "cumple_sin": true
    },
    {
     "caso": "C07",
     "semestres_con": 5,
     "semestres_sin": 5,
-    "excedente_usado_con": 0,
-    "relevancia_con": 0.1477,
-    "relevancia_sin": 0.1477,
+    "excedente_usado_con": 2,
+    "relevancia_con": 0.1687,
+    "relevancia_sin": 0.1687,
     "cumple_sin": true
    },
    {
     "caso": "C08",
     "semestres_con": 7,
     "semestres_sin": 7,
-    "excedente_usado_con": 0,
-    "relevancia_con": 0.1506,
-    "relevancia_sin": 0.1506,
+    "excedente_usado_con": 2,
+    "relevancia_con": 0.1793,
+    "relevancia_sin": 0.1793,
     "cumple_sin": true
    },
    {
@@ -1299,8 +1334,8 @@
     "semestres_con": 4,
     "semestres_sin": 4,
     "excedente_usado_con": 2,
-    "relevancia_con": 0.1863,
-    "relevancia_sin": 0.1863,
+    "relevancia_con": 0.1933,
+    "relevancia_sin": 0.1933,
     "cumple_sin": true
    },
    {
@@ -1308,13 +1343,13 @@
     "semestres_con": 9,
     "semestres_sin": 9,
     "excedente_usado_con": 2,
-    "relevancia_con": 0.201,
-    "relevancia_sin": 0.201,
+    "relevancia_con": 0.208,
+    "relevancia_sin": 0.208,
     "cumple_sin": true
    }
   ],
   "iguales_en_semestres": 10,
   "cumplen": 10,
-  "max_dif_relevancia": 0.0
+  "max_dif_relevancia": 0.0133
  }
 }

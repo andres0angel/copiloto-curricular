@@ -189,7 +189,7 @@ La figura 7.4 muestra el mapa completo; solo se rotulan las celdas de 0,5 o más
 
 ## 7.4 Vínculo asignatura–concepto
 
-Se calcularon 1 848 pares asignatura–concepto (88 asignaturas × 21 conceptos curriculares). El umbral de similitud, calibrado con 35 pares juzgados a mano (19 positivos, 5 "no sé" excluidos), es 0,119, con F1 0,84 contra ese juicio. Con él, 188 pares quedan marcados como "la asignatura enseña el concepto", y 52 de 88 asignaturas (59,1 %) quedan vinculadas a al menos un concepto.
+Se calcularon 1 848 pares asignatura–concepto (88 asignaturas × 21 conceptos curriculares). El umbral de similitud, calibrado con 35 pares juzgados a mano (19 positivos, 5 "no sé" excluidos), es 0,119, con F1 0,84 contra ese juicio. Además, un par se vincula si los patrones del catálogo encuentran el concepto en el nombre o la descripción de la asignatura (D23): agregan 19 pares que el umbral no alcanzaba, como Estadística II–Estadística, y en los mismos juicios la unión sube el F1 a 0,87 sin falsos positivos nuevos. En total, 207 pares quedan marcados como "la asignatura enseña el concepto", y 60 de 88 asignaturas (68,2 %) quedan vinculadas a al menos un concepto.
 
 ![Distribución de la similitud](figuras/fig7_5_similitud_vinculo.png)
 
@@ -201,25 +201,25 @@ La tabla 7.11 muestra, por concepto, cuántas asignaturas lo enseñan según el 
 
 | Concepto | Asignaturas sobre el umbral | Tres más similares (similitud) |
 | ---------------- | -----------: | ---------------------------------------- |
-| Programación y algoritmos | 10 | Teoría de Lenguajes de Programación (0,24); Estructura de Datos (0,22); Programación Orientada a Objetos (0,21) |
+| Programación y algoritmos | 14 | Teoría de Lenguajes de Programación (0,24); Estructura de Datos (0,22); Programación Orientada a Objetos (0,21) |
 | Desarrollo web frontend | 10 | Desarrollo Web I (0,36); Seguridad Web (0,26); Desarrollo Web II (0,21) |
-| Desarrollo backend y APIs | 10 | Desarrollo Web I (0,24); Sistema de Recuperación de Información de web (0,18); Seguridad Web (0,18) |
-| Arquitectura y diseño de software | 12 | Fundamentos de arquitectura de software (0,31); Diseño de Experiencia de Usuario (0,25); Programación Orientada a Objetos (0,21) |
+| Desarrollo backend y APIs | 11 | Desarrollo Web I (0,24); Sistema de Recuperación de Información de web (0,18); Seguridad Web (0,18) |
+| Arquitectura y diseño de software | 13 | Fundamentos de arquitectura de software (0,31); Diseño de Experiencia de Usuario (0,25); Programación Orientada a Objetos (0,21) |
 | Desarrollo móvil | 6 | Desarrollo Móvil (0,18); Programación Matemática (0,15); Programación para Ingeniería (0,14) |
 | Diseño UX/UI | 11 | Diseño de Experiencia de Usuario (0,25); Programación Matemática (0,19); Programación para Ingeniería (0,19) |
 | Calidad y pruebas de software | 6 | Calidad de Software (0,27); Testing de software (0,26); Integración y Despliegue de Software (0,24) |
-| Ingeniería de requisitos | 9 | Diseño de Experiencia de Usuario (0,19); Gestión de Proyectos de Software (0,18); Diseño y Construcción de Productos de Software (0,17) |
-| Gestión de proyectos y métodos ágiles | 10 | Fundamentos de arquitectura de software (0,19); Programación para Ingeniería (0,18); Gestión de Proyectos de Software (0,17) |
-| Bases de datos y SQL | 4 | Bases de Datos II (0,36); Bases de Datos I (0,33); Estructura de Datos (0,18) |
+| Ingeniería de requisitos | 10 | Diseño de Experiencia de Usuario (0,19); Gestión de Proyectos de Software (0,18); Diseño y Construcción de Productos de Software (0,17) |
+| Gestión de proyectos y métodos ágiles | 13 | Fundamentos de arquitectura de software (0,19); Programación para Ingeniería (0,18); Gestión de Proyectos de Software (0,17) |
+| Bases de datos y SQL | 5 | Bases de Datos II (0,36); Bases de Datos I (0,33); Estructura de Datos (0,18) |
 | Ingeniería de datos | 14 | Bases de Datos II (0,23); Programación Matemática (0,17); Redes Teleinformáticas I (0,16) |
-| Análisis de datos y BI | 9 | Bases de Datos II (0,22); Fundamentos de Analítica (0,20); Bases de Datos I (0,18) |
-| Estadística | 7 | Estadística Descriptiva y Exploratoria (0,25); Sistemas Complejos (0,19); Estadística III (0,19) |
-| Machine learning e IA | 6 | Introducción a la Inteligencia Artificial (0,25); Procesamiento de Lenguaje Natural (0,20); Técnicas de Aprendizaje Estadístico (0,13) |
+| Análisis de datos y BI | 10 | Bases de Datos II (0,22); Fundamentos de Analítica (0,20); Bases de Datos I (0,18) |
+| Estadística | 9 | Estadística Descriptiva y Exploratoria (0,25); Sistemas Complejos (0,19); Estadística III (0,19) |
+| Machine learning e IA | 9 | Introducción a la Inteligencia Artificial (0,25); Procesamiento de Lenguaje Natural (0,20); Técnicas de Aprendizaje Estadístico (0,13) |
 | IA generativa y LLM | 5 | Procesamiento de Lenguaje Natural (0,21); Programación Orientada a Objetos (0,15); Introducción a la Inteligencia Artificial (0,14) |
-| DevOps, integración y despliegue | 7 | Diseño y Construcción de Productos de Software (0,18); Gestión de Proyectos de Software (0,18); Fundamentos de arquitectura de software (0,15) |
+| DevOps, integración y despliegue | 8 | Diseño y Construcción de Productos de Software (0,18); Gestión de Proyectos de Software (0,18); Fundamentos de arquitectura de software (0,15) |
 | Computación en la nube | 9 | Servicios en la Nube (0,31); Cátedra de Sistemas: una Visión Histórico-Cultural de la Computación (0,18); Bases de Datos II (0,16) |
 | Infraestructura, sistemas operativos y soporte | 13 | Cátedra de Sistemas: una Visión Histórico-Cultural de la Computación (0,23); Desarrollo Web II (0,19); Ciencias de la Computación y Aplicaciones Móviles (0,19) |
-| Redes | 9 | Redes y Telecomunicaciones I (0,44); Redes Teleinformáticas I (0,35); Redes Teleinformáticas III (0,28) |
+| Redes | 10 | Redes y Telecomunicaciones I (0,44); Redes Teleinformáticas I (0,35); Redes Teleinformáticas III (0,28) |
 | Seguridad informática | 11 | Criptografía (0,40); Ciberseguridad (0,39); Seguridad Web (0,38) |
 | Sistemas empresariales (ERP) | 10 | Teoría de la Organización Industrial (0,20); Desarrollo Móvil (0,18); Ingeniería de Software (0,18) |
 
@@ -237,20 +237,20 @@ Se definieron diez perfiles de estudiante que varían el rol, el avance, la carg
 
 | Caso | Rol | Sem. | Cursadas | Carga máx. | H mín. | Semestres | Optativas | Relevancia | Libre (cr) | Tiempo (s) |
 | ---- | ------------- | ----: | --------: | -----: | ----: | ---------: | ---------: | ----------: | -----: | ------: |
-| C01 | Analista de datos | 4 | 15 | 18 | 7 | 7 | 11 | 17,5 | 32 | 1,4 |
-| C02 | Analista de datos | 7 | 25 | 18 | 4 | 4 | 9 | 17,0 | 23 | 0,1 |
-| C03 | Desarrollador backend | 5 | 19 | 18 | 6 | 6 | 13 | 20,8 | 24 | 0,3 |
-| C04 | Desarrollador backend | 8 | 26 | 15 | 5 | 5 | 12 | 14,9 | 11 | 0,3 |
-| C05 | Ingeniero de datos | 6 | 24 | 18 | 5 | 5 | 10 | 17,9 | 26 | 0,2 |
-| C06 | Desarrollador frontend | 5 | 19 | 18 | 6 | 6 | 12 | 21,0 | 30 | 1,0 |
-| C07 | Ingeniero de ML | 6 | 24 | 18 | 5 | 5 | 10 | 14,8 | 26 | 0,2 |
-| C08 | Ingeniero de ML | 3 | 10 | 20 | 7 | 7 | 11 | 15,1 | 32 | 0,6 |
-| C09 | Desarrollador full stack | 7 | 24 | 18 | 4 | 4 | 11 | 18,6 | 15 | 0,3 |
-| C10 | Desarrollador full stack | 0 | 0 | 18 | 9 | 9 | 12 | 20,1 | 30 | 1,4 |
+| C01 | Analista de datos | 4 | 15 | 18 | 7 | 7 | 11 | 18,3 | 32 | 1,3 |
+| C02 | Analista de datos | 7 | 25 | 18 | 4 | 4 | 9 | 17,6 | 23 | 0,1 |
+| C03 | Desarrollador backend | 5 | 19 | 18 | 6 | 6 | 14 | 23,4 | 21 | 0,3 |
+| C04 | Desarrollador backend | 8 | 26 | 15 | 5 | 5 | 13 | 17,5 | 8 | 0,3 |
+| C05 | Ingeniero de datos | 6 | 24 | 18 | 5 | 5 | 10 | 18,6 | 26 | 0,2 |
+| C06 | Desarrollador frontend | 5 | 19 | 18 | 6 | 6 | 12 | 22,3 | 30 | 0,4 |
+| C07 | Ingeniero de ML | 6 | 24 | 18 | 5 | 5 | 11 | 16,9 | 24 | 0,2 |
+| C08 | Ingeniero de ML | 3 | 10 | 20 | 7 | 7 | 12 | 17,9 | 30 | 0,4 |
+| C09 | Desarrollador full stack | 7 | 24 | 18 | 4 | 4 | 11 | 19,3 | 15 | 0,1 |
+| C10 | Desarrollador full stack | 0 | 0 | 18 | 9 | 9 | 12 | 20,8 | 30 | 2,0 |
 
 Sem. = semestre de la malla hasta el que el estudiante aprobó las obligatorias; Cursadas = asignaturas aprobadas; Semestres = duración del plan devuelto; Optativas = optativas que propone el plan; Relevancia = suma, sobre esas optativas, de la relevancia para el rol (D21, §6.8), multiplicada por 100; Libre (cr) = créditos de libre elección que el plan deja a escogencia del estudiante. Los diez casos se resolvieron con estado óptimo y sin relajar ninguna restricción.
 
-En los diez casos el plan se gradúa en el mínimo teórico de semestres (H mín., la cota que imponen prerrequisitos y carga sin considerar electivas). El tiempo de resolución es de 0,1 a 1,4 s, muy por debajo del límite de 30 s.
+En los diez casos el plan se gradúa en el mínimo teórico de semestres (H mín., la cota que imponen prerrequisitos y carga sin considerar electivas). El tiempo de resolución es de 0,1 a 2,0 s, muy por debajo del límite de 30 s.
 
 La cobertura binaria del rol es de 100 % en los diez casos, igual a su techo. Lo ya cursado más las obligatorias pendientes, que entran al plan sin elección, ya tocan entre 96 % y 100 % del peso del rol: con el umbral calibrado, el núcleo obligatorio enseña casi todos los conceptos curriculares al menos una vez. Por eso la cobertura no sirve para comparar rutas y la tabla no la desglosa: lo que distingue a una ruta de otra es qué optativas elige y cuánto enseñan de lo que el rol pide, que mide la columna Relevancia. La sección 7.5.1 muestra que ese término hace que las optativas cambien con el rol.
 
@@ -262,18 +262,18 @@ Para ver si la ruta cambia con el rol, un mismo estudiante (obligatorias aprobad
 
 | Rol | Optativas más relevantes elegidas (relevancia × 100) | Relevancia con β | Relevancia con β = 0 | Libre (cr) |
 | ------------- | ------------------------------------- | ----------: | ----------: | -----: |
-| Analista de datos | Bases de Datos II (10,2); Estadística Descriptiva y Exploratoria (2,6); Procesamiento de Lenguaje Natural (1,2) | 17,5 | 2,7 | 32 |
-| Desarrollador backend | Bases de Datos II (4,0); Fundamentos de arquitectura de software (4,0); Desarrollo Web I (3,2) | 20,8 | 3,9 | 27 |
-| Ingeniero de datos | Bases de Datos II (8,6); Servicios en la Nube (3,0); Fundamentos de arquitectura de software (1,7) | 18,8 | 3,4 | 32 |
-| Desarrollador frontend | Desarrollo Web I (6,6); Fundamentos de arquitectura de software (4,4); Bases de Datos II (2,2) | 21,0 | 9,2 | 30 |
-| Ingeniero de ML | Procesamiento de Lenguaje Natural (4,0); Bases de Datos II (3,8); Fundamentos de arquitectura de software (1,6) | 15,1 | 5,7 | 32 |
-| Desarrollador full stack | Desarrollo Web I (5,4); Fundamentos de arquitectura de software (3,6); Bases de Datos II (3,5) | 20,1 | 3,4 | 30 |
+| Analista de datos | Bases de Datos II (10,2); Estadística Descriptiva y Exploratoria (2,6); Procesamiento de Lenguaje Natural (1,2) | 18,3 | 2,6 | 32 |
+| Desarrollador backend | Bases de Datos II (4,0); Fundamentos de arquitectura de software (4,0); Desarrollo Web I (3,2) | 23,4 | 3,9 | 24 |
+| Ingeniero de datos | Bases de Datos II (8,6); Servicios en la Nube (3,0); Fundamentos de arquitectura de software (1,7) | 19,5 | 3,4 | 32 |
+| Desarrollador frontend | Desarrollo Web I (6,6); Fundamentos de arquitectura de software (4,4); Bases de Datos II (2,2) | 22,3 | 9,3 | 30 |
+| Ingeniero de ML | Procesamiento de Lenguaje Natural (4,0); Bases de Datos II (3,8); Fundamentos de arquitectura de software (1,6) | 17,9 | 5,6 | 30 |
+| Desarrollador full stack | Desarrollo Web I (5,4); Fundamentos de arquitectura de software (3,6); Bases de Datos II (3,5) | 20,8 | 4,2 | 30 |
 
-Con el término de especialización, cada rol recibe entre 2,3 y 6,5 veces la relevancia que obtiene la ruta de solo cobertura, y las optativas siguen al rol. La de más relevancia es Bases de Datos II para analista de datos, desarrollador backend e ingeniero de datos; Desarrollo Web I para desarrollador frontend y desarrollador full stack; Procesamiento de Lenguaje Natural para ingeniero de ML. El índice de Jaccard entre los conjuntos de optativas de dos roles es en promedio 0,55: el par más distinto es analista de datos y desarrollador backend (0,32) y el más parecido ingeniero de datos e ingeniero de ML (0,83), dos roles que comparten buena parte de su demanda. Sin el término, la elección entre optativas que no cambian la cobertura queda a los desempates del solver: 6 de los 15 pares de roles reciben exactamente las mismas optativas, y las diferencias que quedan no responden al rol. Por ejemplo, para desarrollador backend la ruta calculada para desarrollador frontend tiene más relevancia (9,2) que la suya (3,9).
+Con el término de especialización, cada rol recibe entre 2,4 y 7,0 veces la relevancia que obtiene la ruta de solo cobertura, y las optativas siguen al rol. La de más relevancia es Bases de Datos II para analista de datos, desarrollador backend e ingeniero de datos; Desarrollo Web I para desarrollador frontend y desarrollador full stack; Procesamiento de Lenguaje Natural para ingeniero de ML. El índice de Jaccard entre los conjuntos de optativas de dos roles es en promedio 0,63: el par más distinto es analista de datos y desarrollador frontend (0,35) y el más parecido analista de datos e ingeniero de datos (0,83), dos roles que comparten buena parte de su demanda. Sin el término, la elección entre optativas que no cambian la cobertura queda a los desempates del solver: 6 de los 15 pares de roles reciben exactamente las mismas optativas, y las diferencias que quedan no responden al rol. Por ejemplo, para desarrollador backend la ruta calculada para desarrollador frontend tiene más relevancia (9,8) que la suya (3,9).
 
 Bases de Datos II y Fundamentos de arquitectura de software aparecen en casi todas las rutas porque enseñan conceptos de peso en todos los roles (SQL, programación, backend). La diferencia entre roles está en el resto de las optativas y en cuántos créditos de libre elección conviene dedicar a optativas del plan: el planificador solo los propone cuando la relevancia por crédito de la optativa supera la cuarta parte de la mejor del rol (ρ = 0,25).
 
-**Robustez frente a D17.** Los planes suponen que los créditos optativos por encima de lo exigido cuentan como libre elección (D17). Cinco de los diez casos usan esa regla, con 2 a 9 créditos. Sin la regla, los diez casos terminan en los mismos semestres, los diez casos cumplen todas las restricciones y la relevancia de las optativas no cambia (diferencia menor que 0,05 en la escala × 100 de la tabla). Sin la regla, el plan conserva las optativas relevantes y completa la libre elección con créditos externos: la regla no cambia ninguna conclusión del capítulo.
+**Robustez frente a D17.** Los planes suponen que los créditos optativos por encima de lo exigido cuentan como libre elección (D17). Siete de los diez casos usan esa regla, con 2 a 12 créditos. Sin la regla, los diez casos terminan en los mismos semestres, los diez casos cumplen todas las restricciones y la relevancia de las optativas cambia a lo sumo 1,3 en la escala × 100. Sin la regla, el plan conserva las optativas relevantes y completa la libre elección con créditos externos: la regla no cambia ninguna conclusión del capítulo.
 
 ### Caso C01 en detalle: Analista de datos, semestre 4
 
@@ -286,21 +286,21 @@ Bases de Datos II y Fundamentos de arquitectura de software aparecen en casi tod
 | 1 | 3007852 | Ingeniería de Requisitos | 3 | disciplinar obligatoria | — |
 | 1 | 3007865 | Redes y Telecomunicaciones I | 3 | disciplinar obligatoria | Nuevos: Redes |
 | 1 | 3010408 | Fundamentos de Proyectos en Ingeniería | 3 | disciplinar obligatoria | — |
-| 1 | 3011093 | Computación Paralela | 3 | disciplinar optativa | Relevancia 0,4 |
+| 1 | 3010762 | Fundamentos de arquitectura de software | 3 | disciplinar optativa | Relevancia 0,9 |
 | 2 (tent.) | 3010440 | Calidad de Software | 3 | disciplinar obligatoria | Nuevos: Seguridad informática, Calidad y pruebas de software |
 | 2 (tent.) | 3010476 | Introducción a la Inteligencia Artificial | 3 | disciplinar obligatoria | Nuevos: Machine learning e IA |
-| 2 (tent.) | 3006915 | Estadística II | 4 | fundamentacion optativa | Relevancia 0,0 |
+| 2 (tent.) | 3006915 | Estadística II | 4 | fundamentacion optativa | Relevancia 0,3 |
 | 2 (tent.) | 3006931 | Introducción al Manejo de Datos Estadísticos | 4 | fundamentacion optativa | Relevancia 0,3 |
 | 2 (tent.) | 3007595 | Redes Teleinformáticas I | 4 | disciplinar optativa | Relevancia 0,5 |
 | 3 (tent.) | 3010415 | Introducción al Análisis de Decisiones | 3 | disciplinar obligatoria | — |
 | 3 (tent.) | 3011020 | Fundamentos de Analítica | 3 | disciplinar obligatoria | — |
 | 3 (tent.) | 3010407 | Estructuración y Evaluación de Proyectos de Ingeniería | 3 | disciplinar obligatoria | — |
-| 3 (tent.) | 3007872 | Sistemas Complejos | 3 | disciplinar optativa | Relevancia 0,5 |
-| 3 (tent.) | 3010762 | Fundamentos de arquitectura de software | 3 | disciplinar optativa | Relevancia 0,9 |
+| 3 (tent.) | 3007848 | Bases de Datos II | 3 | disciplinar optativa | Relevancia 10,2 |
+| 3 (tent.) | 3007850 | Diseño y Construcción de Productos de Software | 3 | disciplinar optativa | Relevancia 0,9 |
 | 3 (tent.) | 3011034 | Servicios en la Nube | 3 | disciplinar optativa | Relevancia 0,4 |
 | 4 (tent.) | 3006927 | Estadística Descriptiva y Exploratoria | 4 | fundamentacion optativa | Relevancia 2,6 |
-| 4 (tent.) | 3007848 | Bases de Datos II | 3 | disciplinar optativa | Relevancia 10,2 |
-| 4 (tent.) | 3009137 | Estadística III | 4 | fundamentacion optativa | Relevancia 0,4 |
+| 4 (tent.) | 3007872 | Sistemas Complejos | 3 | disciplinar optativa | Relevancia 0,5 |
+| 4 (tent.) | 3009137 | Estadística III | 4 | fundamentacion optativa | Relevancia 0,5 |
 | 4 (tent.) | 3011176 | Procesamiento de Lenguaje Natural | 3 | disciplinar optativa | Relevancia 1,2 |
 | 4 (tent.) | — | Libre elección a escogencia del estudiante | 4 | libre elección | — |
 | 5 (tent.) | 3010439 | Proyecto Integrado de Ingeniería | 4 | disciplinar obligatoria | — |
@@ -311,13 +311,13 @@ Bases de Datos II y Fundamentos de arquitectura de software aparecen en casi tod
 *Tabla 7.15. Horario del primer semestre del caso C01*
 
 | Asignatura | Grupo | Horario |
-| ------------------ | ----- | -------------- |
+| ------------------ | ----- | ------------- |
 | Simulación de Sistemas | 4 | Martes 14:00–16:00, Miércoles 08:00–10:00 |
 | Bases de Datos I | 2 | Martes 16:00–18:00, Jueves 16:00–18:00 |
 | Ingeniería de Requisitos | 1 | Martes 18:00–20:00, Jueves 18:00–20:00 |
 | Redes y Telecomunicaciones I | 2 | Martes 08:00–10:00, Jueves 08:00–10:00 |
 | Fundamentos de Proyectos en Ingeniería | 2 | Martes 10:00–12:00, Jueves 10:00–12:00 |
-| Computación Paralela | 1 | Miércoles 14:00–16:00, Viernes 14:00–16:00 |
+| Fundamentos de arquitectura de software | 1 | Martes 12:00–14:00, Jueves 12:00–14:00 |
 
 Las optativas de más relevancia para el rol son Bases de Datos II, Estadística Descriptiva y Exploratoria y Procesamiento de Lenguaje Natural; las de relevancia baja completan los créditos optativos exigidos, que deben sumarse con asignaturas de 3 y 4 créditos. Cobertura lograda: 100 %; ningún concepto curricular del rol queda sin cubrir. Quedan 32 créditos de libre elección a escogencia del estudiante.
 
@@ -334,24 +334,23 @@ Las optativas de más relevancia para el rol son Bases de Datos II, Estadística
 | 1 | 3011176 | Procesamiento de Lenguaje Natural | 3 | disciplinar optativa | Relevancia 1,2 |
 | 1 | — | Libre elección a escogencia del estudiante | 2 | libre elección | — |
 | 2 (tent.) | 3010407 | Estructuración y Evaluación de Proyectos de Ingeniería | 3 | disciplinar obligatoria | — |
-| 2 (tent.) | 3006915 | Estadística II | 4 | fundamentacion optativa | Relevancia 0,0 |
+| 2 (tent.) | 3006915 | Estadística II | 4 | fundamentacion optativa | Relevancia 0,1 |
 | 2 (tent.) | 3006931 | Introducción al Manejo de Datos Estadísticos | 4 | fundamentacion optativa | Relevancia 0,0 |
-| 2 (tent.) | 3007848 | Bases de Datos II | 3 | disciplinar optativa | Relevancia 8,6 |
+| 2 (tent.) | 3007850 | Diseño y Construcción de Productos de Software | 3 | disciplinar optativa | Relevancia 1,5 |
 | 2 (tent.) | 3011173 | Diseño de Experiencia de Usuario | 3 | disciplinar optativa | Relevancia 0,9 |
-| 2 (tent.) | — | Libre elección a escogencia del estudiante | 1 | libre elección | — |
-| 3 (tent.) | 3007850 | Diseño y Construcción de Productos de Software | 3 | disciplinar optativa | Relevancia 0,9 |
-| 3 (tent.) | 3009137 | Estadística III | 4 | fundamentacion optativa | Relevancia 0,0 |
+| 3 (tent.) | 3007848 | Bases de Datos II | 3 | disciplinar optativa | Relevancia 8,6 |
+| 3 (tent.) | 3009137 | Estadística III | 4 | fundamentacion optativa | Relevancia 0,1 |
 | 3 (tent.) | — | Libre elección a escogencia del estudiante | 11 | libre elección | — |
 | 4 (tent.) | 3010439 | Proyecto Integrado de Ingeniería | 4 | disciplinar obligatoria | — |
-| 4 (tent.) | — | Libre elección a escogencia del estudiante | 12 | libre elección | — |
+| 4 (tent.) | — | Libre elección a escogencia del estudiante | 13 | libre elección | — |
 | 5 (tent.) | 3007868 | Trabajo de Grado | 6 | disciplinar obligatoria | — |
 
 *Tabla 7.17. Horario del primer semestre del caso C05*
 
 | Asignatura | Grupo | Horario |
-| ---------------- | ----- | -------------------- |
-| Fundamentos de Proyectos en Ingeniería | 7 | Martes 16:00–18:00, Jueves 16:00–18:00 |
-| Redes Teleinformáticas I | 1 | Lunes 12:00–14:00, Miércoles 12:00–14:00, Viernes 12:00–14:00 |
+| ---------------- | ----- | ------------------- |
+| Fundamentos de Proyectos en Ingeniería | 6 | Martes 14:00–16:00, Jueves 14:00–16:00 |
+| Redes Teleinformáticas I | 2 | Lunes 16:00–18:00, Martes 16:00–18:00, Jueves 16:00–18:00 |
 | Fundamentos de arquitectura de software | 1 | Martes 12:00–14:00, Jueves 12:00–14:00 |
 | Servicios en la Nube | 1 | Miércoles 08:00–12:00 |
 | Procesamiento de Lenguaje Natural | 1 | Miércoles 16:00–20:00 |
@@ -395,6 +394,6 @@ La tabla 7.19 da el tiempo de la última ejecución medida de cada etapa en el c
 | Extracción de la malla | 0,1 | 2026-11-07 |
 | Oferta y contenidos (SIA) | 0,0 | 2026-11-07 |
 | Plan vigente | 0,0 | 2026-11-07 |
-| Consulta del planificador (10 casos) | 0,1–1,4 | — |
+| Consulta del planificador (10 casos) | 0,1–2,0 | — |
 
 Las etapas de construcción que no capturan datos suman 7,4 minutos. Las capturas y el etiquetado dominan el costo de una reejecución porque respetan pausas entre solicitudes. La consulta, que es lo que espera el estudiante, se resuelve en segundos.

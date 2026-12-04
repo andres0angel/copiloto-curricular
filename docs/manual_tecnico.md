@@ -124,7 +124,7 @@ Cada carga borra solo las filas de su periodo o lote: `DELETE ... WHERE periodo 
 - `python -m src.vinculo.vincular --ampliar 20` agrega otra tanda de pares con puntaje entre 0,04 y 0,30, donde suele quedar el umbral (semilla 43, sin repetir pares);
 - `python -m src.vinculo.vincular --calibrar DIR` elige el umbral que maximiza el F1 de todos los pares juzgados. Exige al menos 12 juicios útiles; los "no sé" se excluyen.
 
-En 2026-2 se juzgaron 40 pares (35 útiles): umbral 0,119, F1 0,84, 188 vínculos, 52 de 88 asignaturas vinculadas. Al calibrar, los puntajes de los pares juzgados se recalculan con la escala vigente, y el archivo de calibración guarda el modelo y la escala con que se hizo; si cualquiera de los dos cambia, el sistema vuelve al umbral inicial y lo declara. Los conceptos no curriculares (inglés, ofimática) no se vinculan.
+En 2026-2 se juzgaron 40 pares (35 útiles): umbral 0,119, F1 0,84, 188 vínculos, 52 de 88 asignaturas vinculadas. Con los patrones del catálogo (D23, `vinculo.usar_patrones`), 207 vínculos, 60 asignaturas y F1 0,87 contra los mismos juicios. Al calibrar, los puntajes de los pares juzgados se recalculan con la escala vigente, y el archivo de calibración guarda el modelo y la escala con que se hizo; si cualquiera de los dos cambia, el sistema vuelve al umbral inicial y lo declara. Los conceptos no curriculares (inglés, ofimática) no se vinculan.
 
 ## 5.1 Revisión por muestreo y calibración: flujo completo
 

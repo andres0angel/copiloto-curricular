@@ -167,6 +167,8 @@ El autor respondió "sí", "no" o "no sé" a la pregunta "¿esta asignatura ense
 
 Los juicios se guardan con el puntaje vigente al calibrar y el nombre del modelo con su escala (`…+centrada-por-concepto`). Si cambian el modelo o la escala, la calibración deja de valer y el pipeline vuelve al umbral de la configuración hasta que se juzgue una muestra nueva.
 
+**Patrones del catálogo (D23).** La similitud falla en asignaturas de descripción corta o con vocabulario distinto al del concepto: Estadística II, con 278 caracteres de descripción, quedaba sin vínculo con Estadística. Por eso un par también cuenta como vínculo si los patrones del catálogo, los mismos que detectan herramientas en las vacantes y que sirven de línea base (F1 0,87), encuentran el concepto en el nombre o la descripción de la asignatura. Agregan 19 pares; en los 35 juicios de calibración, la unión sube el F1 de 0,84 a 0,87 sin falsos positivos nuevos. Como un par vinculado solo por patrones no tiene margen de similitud sobre el umbral, para la relevancia (D21) recibe el margen típico, la mediana de los pares vinculados por similitud (0,033).
+
 ## 6.8 Formulación del planificador
 
 Notación completa en el anexo B. El modelo se resuelve con OR-Tools CP-SAT.

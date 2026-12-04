@@ -72,6 +72,20 @@ plt.rcParams.update({
 
 
 # ------------------------------------------------------------------ utilidades
+def f1_union(cal: dict, filas: list[dict]) -> float:
+    """F1 de la regla vigente (umbral o patrones, D23) contra los juicios de calibración."""
+    vinc = {(f["asignatura"], f["concepto"]): f["cubre"] in ("1", "si", "True") for f in filas}
+    tp = fp = fn = 0
+    for j in cal.get("juicios", []):
+        if j["respuesta"] not in ("si", "no"):
+            continue
+        y, p = j["respuesta"] == "si", vinc.get((j["asignatura"], j["concepto"]), False)
+        tp += y and p
+        fp += p and not y
+        fn += y and not p
+    return 2 * tp / (2 * tp + fp + fn) if tp else 0.0
+
+
 def leer_csv(ruta: Path) -> list[dict]:
     with open(ruta, encoding="utf-8") as f:
         return list(csv.DictReader(f))
@@ -571,7 +585,11 @@ def seccion_vinculo(cfg: dict, N: Numerador, figs: Path, etiquetas: dict, curric
                + (f", {cal['no_se']} \"no sé\" excluidos" if cal.get("no_se") else "") + f"), es {num(umbral, 3)}, con F1 "
                f"{num(cal['f1'])} contra ese juicio." if cal else
                f"⟨pendiente: calibración⟩ El umbral provisional es {num(umbral, 2)}, el valor inicial de la configuración.")
-            + f" Con él, {len(cubre)} pares quedan marcados como \"la asignatura enseña el concepto\", y "
+            + (f" Además, un par se vincula si los patrones del catálogo encuentran el concepto en el nombre o la "
+               f"descripción de la asignatura (D23): agregan {sum(f.get('fuente') == 'patrones' for f in filas)} pares que el "
+               f"umbral no alcanzaba, como Estadística II–Estadística, y en los mismos juicios la unión sube el F1 a "
+               f"{num(f1_union(cal, filas))} sin falsos positivos nuevos." if any(f.get('fuente') == 'patrones' for f in filas) else "")
+            + f" En total, {len(cubre)} pares quedan marcados como \"la asignatura enseña el concepto\", y "
             f"{len(vinculadas)} de {len(asignaturas)} asignaturas ({pct(len(vinculadas), len(asignaturas))}) quedan vinculadas "
             "a al menos un concepto.", ""]
     fig, ax = plt.subplots(figsize=(5.2, 2.6))

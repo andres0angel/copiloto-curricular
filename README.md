@@ -24,9 +24,9 @@ La demanda del mercado sale de 3 547 vacantes leídas con un **modelo propio de 
 **Resultados principales (periodo 2026-2):**
 - **Clasificador:** F1 micro de 0,80 (IC 95 % 0,77–0,83) contra la referencia de prueba; el criterio de aceptación era 0,70.
 - **Mapa de mercado:** coherente con lo que se sabe del área en los seis roles.
-- **Vínculo asignatura–concepto:** umbral calibrado con 35 pares juzgados a mano (F1 0,84).
+- **Vínculo asignatura–concepto:** similitud de embeddings con umbral calibrado con 35 pares juzgados a mano, más los patrones del catálogo (F1 0,87 contra esos juicios).
 - **Planes de validación:** los diez casos cumplen todas las restricciones del reglamento y de la oferta, terminan en el mínimo de semestres y se resuelven en menos de dos segundos.
-- **Sensibilidad al rol:** para un mismo estudiante, las optativas cambian con el rol (índice de Jaccard medio 0,55 entre roles); sin el término de relevancia, 6 de 15 pares de roles recibirían las mismas.
+- **Sensibilidad al rol:** para un mismo estudiante, las optativas cambian con el rol (índice de Jaccard medio 0,63 entre roles); sin el término de relevancia, 6 de 15 pares de roles recibirían las mismas.
 
 El detalle está en el informe ([`docs/informe/informe_final.pdf`](docs/informe/informe_final.pdf)).
 
@@ -70,7 +70,7 @@ python scripts/run_pipeline.py --todas        # reconstruye el modelo, el mapa, 
 ## Usar el copiloto
 
 ```bash
-streamlit run src/app/streamlit_app.py        # Windows: abrir_copiloto.bat
+streamlit run src/app/streamlit_app.py        # Windows: abrir_copiloto.bat · macOS/Linux: ./abrir_copiloto.sh
 ```
 
 Se abre en el navegador, en `http://localhost:8501`. Elige el rol, marca lo aprobado y revisa el plan con la afinidad de cada optativa, el horario del primer semestre, la cobertura, las optativas más afines al rol y los supuestos. La guía para estudiantes está en [`docs/manual_usuario.md`](docs/manual_usuario.md).

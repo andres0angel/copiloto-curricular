@@ -11,7 +11,7 @@
   "h_min": 7,
   "semestres": 7,
   "cobertura": 1.0,
-  "segundos": 1.4,
+  "segundos": 1.3,
   "estado": "óptimo",
   "relajaciones": [],
   "violaciones": {
@@ -31,15 +31,16 @@
    "h_min": 7,
    "horizonte_usado": 7,
    "estado_solver": "óptimo",
-   "segundos_solver": 1.27,
+   "segundos_solver": 1.26,
    "cobertura": 1.0,
-   "relevancia_optativas": 0.1749,
+   "relevancia_optativas": 0.1834,
    "semestres": [
     {
      "indice": 1,
      "firme": true,
      "creditos": 18,
      "creditos_libre_eleccion_externos": 0,
+     "bloques_libre_eleccion": [],
      "asignaturas": [
       {
        "codigo": "3007331",
@@ -187,10 +188,12 @@
        "tipologia": "disciplinar_obligatoria",
        "agrupacion": "proyectos_en_ingenieria",
        "obligatoria": true,
-       "competencias_cubiertas": [],
+       "competencias_cubiertas": [
+        "gestion_agil"
+       ],
        "competencias_nuevas": [],
        "competencias_especializa": [],
-       "relevancia_rol": 0.0,
+       "relevancia_rol": 0.0005,
        "ofertada_en_periodo_capturado": true,
        "grupo": "2",
        "docente": "Nestor Ricardo Rojas Reyes",
@@ -212,41 +215,53 @@
        "justificacion": "Obligatoria del plan."
       },
       {
-       "codigo": "3011093",
-       "nombre": "Computación Paralela",
+       "codigo": "3010762",
+       "nombre": "Fundamentos de arquitectura de software",
        "creditos": 3,
        "tipologia": "disciplinar_optativa",
        "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
        "obligatoria": false,
        "competencias_cubiertas": [
         "programacion",
-        "backend"
+        "gestion_agil",
+        "backend",
+        "requisitos",
+        "frontend",
+        "infraestructura",
+        "devops",
+        "arquitectura"
        ],
        "competencias_nuevas": [],
        "competencias_especializa": [
         "programacion",
-        "backend"
+        "gestion_agil",
+        "backend",
+        "requisitos",
+        "frontend",
+        "infraestructura",
+        "devops",
+        "arquitectura"
        ],
-       "relevancia_rol": 0.0044,
+       "relevancia_rol": 0.0093,
        "ofertada_en_periodo_capturado": true,
        "grupo": "1",
-       "docente": "Francisco Javier Moreno Arboleda",
+       "docente": "Fernan Alonso Villa Garzon",
        "bloques": [
         {
-         "dia": 3,
-         "inicio": 840,
-         "fin": 960
+         "dia": 2,
+         "inicio": 720,
+         "fin": 840
         },
         {
-         "dia": 5,
-         "inicio": 840,
-         "fin": 960
+         "dia": 4,
+         "inicio": 720,
+         "fin": 840
         }
        ],
-       "horario_texto": "Miércoles 14:00–16:00, Viernes 14:00–16:00",
-       "aulas": "AULA ESPECIAL. M8B-99-14. BLOQUE M8B. SALON. | AULA ESPECIAL. M8B-99-14. BLOQUE M8B. SALON.",
-       "cupos_al_capturar": 18,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Programación y algoritmos (11%), Desarrollo backend y APIs (1%)."
+       "horario_texto": "Martes 12:00–14:00, Jueves 12:00–14:00",
+       "aulas": "AULA ESPECIAL. M8-202. BLOQUE M8. SALON. | AULA ESPECIAL. M8-202. BLOQUE M8. SALON.",
+       "cupos_al_capturar": 6,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Programación y algoritmos (11%), Gestión de proyectos y métodos ágiles (2%), Desarrollo backend y APIs (1%), Ingeniería de requisitos (1%), Desarrollo web frontend (1%), Infraestructura, sistemas operativos y soporte (<1%), DevOps, integración y despliegue (<1%), Arquitectura y diseño de software (<1%)."
       }
      ]
     },
@@ -255,6 +270,7 @@
      "firme": false,
      "creditos": 18,
      "creditos_libre_eleccion_externos": 0,
+     "bloques_libre_eleccion": [],
      "asignaturas": [
       {
        "codigo": "3010440",
@@ -302,12 +318,18 @@
        "tipologia": "fundamentacion_optativa",
        "agrupacion": "ciencias_basicas",
        "obligatoria": false,
-       "competencias_cubiertas": [],
+       "competencias_cubiertas": [
+        "estadistica",
+        "ml_ia"
+       ],
        "competencias_nuevas": [],
-       "competencias_especializa": [],
-       "relevancia_rol": 0.0,
+       "competencias_especializa": [
+        "estadistica",
+        "ml_ia"
+       ],
+       "relevancia_rol": 0.0029,
        "ofertada_en_periodo_capturado": true,
-       "justificacion": "Optativa elegida por el optimizador. Completa créditos optativos exigidos sin restar cobertura."
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Estadística (6%), Machine learning e IA (2%)."
       },
       {
        "codigo": "3006931",
@@ -362,6 +384,7 @@
      "firme": false,
      "creditos": 18,
      "creditos_libre_eleccion_externos": 0,
+     "bloques_libre_eleccion": [],
      "asignaturas": [
       {
        "codigo": "3010415",
@@ -403,114 +426,14 @@
        "tipologia": "disciplinar_obligatoria",
        "agrupacion": "proyectos_en_ingenieria",
        "obligatoria": true,
-       "competencias_cubiertas": [],
+       "competencias_cubiertas": [
+        "gestion_agil"
+       ],
        "competencias_nuevas": [],
        "competencias_especializa": [],
-       "relevancia_rol": 0.0,
+       "relevancia_rol": 0.0005,
        "ofertada_en_periodo_capturado": true,
        "justificacion": "Obligatoria del plan."
-      },
-      {
-       "codigo": "3007872",
-       "nombre": "Sistemas Complejos",
-       "creditos": 3,
-       "tipologia": "disciplinar_optativa",
-       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
-       "obligatoria": false,
-       "competencias_cubiertas": [
-        "estadistica"
-       ],
-       "competencias_nuevas": [],
-       "competencias_especializa": [
-        "estadistica"
-       ],
-       "relevancia_rol": 0.0047,
-       "ofertada_en_periodo_capturado": true,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Estadística (6%)."
-      },
-      {
-       "codigo": "3010762",
-       "nombre": "Fundamentos de arquitectura de software",
-       "creditos": 3,
-       "tipologia": "disciplinar_optativa",
-       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
-       "obligatoria": false,
-       "competencias_cubiertas": [
-        "programacion",
-        "gestion_agil",
-        "backend",
-        "requisitos",
-        "frontend",
-        "infraestructura",
-        "arquitectura",
-        "devops"
-       ],
-       "competencias_nuevas": [],
-       "competencias_especializa": [
-        "programacion",
-        "gestion_agil",
-        "backend",
-        "requisitos",
-        "frontend",
-        "infraestructura",
-        "arquitectura",
-        "devops"
-       ],
-       "relevancia_rol": 0.0093,
-       "ofertada_en_periodo_capturado": true,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Programación y algoritmos (11%), Gestión de proyectos y métodos ágiles (2%), Desarrollo backend y APIs (1%), Ingeniería de requisitos (1%), Desarrollo web frontend (1%), Infraestructura, sistemas operativos y soporte (<1%), Arquitectura y diseño de software (<1%), DevOps, integración y despliegue (<1%)."
-      },
-      {
-       "codigo": "3011034",
-       "nombre": "Servicios en la Nube",
-       "creditos": 3,
-       "tipologia": "disciplinar_optativa",
-       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
-       "obligatoria": false,
-       "competencias_cubiertas": [
-        "nube",
-        "ml_ia"
-       ],
-       "competencias_nuevas": [],
-       "competencias_especializa": [
-        "nube",
-        "ml_ia"
-       ],
-       "relevancia_rol": 0.0045,
-       "ofertada_en_periodo_capturado": true,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Computación en la nube (2%), Machine learning e IA (2%)."
-      }
-     ]
-    },
-    {
-     "indice": 4,
-     "firme": false,
-     "creditos": 18,
-     "creditos_libre_eleccion_externos": 4,
-     "asignaturas": [
-      {
-       "codigo": "3006927",
-       "nombre": "Estadística Descriptiva y Exploratoria",
-       "creditos": 4,
-       "tipologia": "fundamentacion_optativa",
-       "agrupacion": "ciencias_basicas",
-       "obligatoria": false,
-       "competencias_cubiertas": [
-        "analisis_bi",
-        "bases_datos_sql",
-        "estadistica",
-        "ingenieria_datos"
-       ],
-       "competencias_nuevas": [],
-       "competencias_especializa": [
-        "analisis_bi",
-        "bases_datos_sql",
-        "estadistica",
-        "ingenieria_datos"
-       ],
-       "relevancia_rol": 0.026,
-       "ofertada_en_periodo_capturado": true,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Análisis de datos y BI (38%), Bases de datos y SQL (23%), Estadística (6%), Ingeniería de datos (6%)."
       },
       {
        "codigo": "3007848",
@@ -541,11 +464,100 @@
        "justificacion": "Optativa elegida por el optimizador. Especializa en: Análisis de datos y BI (38%), Bases de datos y SQL (23%), Ingeniería de datos (6%), Computación en la nube (2%), Desarrollo backend y APIs (1%), Infraestructura, sistemas operativos y soporte (<1%). No se ofreció en el periodo capturado: confirmar que se abra."
       },
       {
-       "codigo": "3009137",
-       "nombre": "Estadística III",
+       "codigo": "3007850",
+       "nombre": "Diseño y Construcción de Productos de Software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
+       "obligatoria": false,
+       "competencias_cubiertas": [
+        "bases_datos_sql",
+        "ingenieria_datos",
+        "erp",
+        "gestion_agil",
+        "requisitos",
+        "seguridad",
+        "calidad",
+        "devops",
+        "arquitectura"
+       ],
+       "competencias_nuevas": [],
+       "competencias_especializa": [
+        "bases_datos_sql",
+        "ingenieria_datos",
+        "erp",
+        "gestion_agil",
+        "requisitos",
+        "seguridad",
+        "calidad",
+        "devops",
+        "arquitectura"
+       ],
+       "relevancia_rol": 0.0094,
+       "ofertada_en_periodo_capturado": false,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Bases de datos y SQL (23%), Ingeniería de datos (6%), Sistemas empresariales (ERP) (3%), Gestión de proyectos y métodos ágiles (2%), Ingeniería de requisitos (1%), Seguridad informática (1%), Calidad y pruebas de software (1%), DevOps, integración y despliegue (<1%), Arquitectura y diseño de software (<1%). No se ofreció en el periodo capturado: confirmar que se abra."
+      },
+      {
+       "codigo": "3011034",
+       "nombre": "Servicios en la Nube",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
+       "obligatoria": false,
+       "competencias_cubiertas": [
+        "nube",
+        "ml_ia"
+       ],
+       "competencias_nuevas": [],
+       "competencias_especializa": [
+        "nube",
+        "ml_ia"
+       ],
+       "relevancia_rol": 0.0045,
+       "ofertada_en_periodo_capturado": true,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Computación en la nube (2%), Machine learning e IA (2%)."
+      }
+     ]
+    },
+    {
+     "indice": 4,
+     "firme": false,
+     "creditos": 18,
+     "creditos_libre_eleccion_externos": 4,
+     "bloques_libre_eleccion": [
+      4
+     ],
+     "asignaturas": [
+      {
+       "codigo": "3006927",
+       "nombre": "Estadística Descriptiva y Exploratoria",
        "creditos": 4,
        "tipologia": "fundamentacion_optativa",
        "agrupacion": "ciencias_basicas",
+       "obligatoria": false,
+       "competencias_cubiertas": [
+        "analisis_bi",
+        "bases_datos_sql",
+        "estadistica",
+        "ingenieria_datos"
+       ],
+       "competencias_nuevas": [],
+       "competencias_especializa": [
+        "analisis_bi",
+        "bases_datos_sql",
+        "estadistica",
+        "ingenieria_datos"
+       ],
+       "relevancia_rol": 0.026,
+       "ofertada_en_periodo_capturado": true,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Análisis de datos y BI (38%), Bases de datos y SQL (23%), Estadística (6%), Ingeniería de datos (6%)."
+      },
+      {
+       "codigo": "3007872",
+       "nombre": "Sistemas Complejos",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
        "obligatoria": false,
        "competencias_cubiertas": [
         "estadistica"
@@ -554,9 +566,29 @@
        "competencias_especializa": [
         "estadistica"
        ],
-       "relevancia_rol": 0.0043,
+       "relevancia_rol": 0.0047,
        "ofertada_en_periodo_capturado": true,
        "justificacion": "Optativa elegida por el optimizador. Especializa en: Estadística (6%)."
+      },
+      {
+       "codigo": "3009137",
+       "nombre": "Estadística III",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "agrupacion": "ciencias_basicas",
+       "obligatoria": false,
+       "competencias_cubiertas": [
+        "estadistica",
+        "ml_ia"
+       ],
+       "competencias_nuevas": [],
+       "competencias_especializa": [
+        "estadistica",
+        "ml_ia"
+       ],
+       "relevancia_rol": 0.005,
+       "ofertada_en_periodo_capturado": true,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Estadística (6%), Machine learning e IA (2%)."
       },
       {
        "codigo": "3011176",
@@ -587,6 +619,13 @@
      "firme": false,
      "creditos": 18,
      "creditos_libre_eleccion_externos": 14,
+     "bloques_libre_eleccion": [
+      3,
+      3,
+      3,
+      3,
+      2
+     ],
      "asignaturas": [
       {
        "codigo": "3010439",
@@ -595,10 +634,12 @@
        "tipologia": "disciplinar_obligatoria",
        "agrupacion": "proyectos_en_ingenieria",
        "obligatoria": true,
-       "competencias_cubiertas": [],
+       "competencias_cubiertas": [
+        "gestion_agil"
+       ],
        "competencias_nuevas": [],
        "competencias_especializa": [],
-       "relevancia_rol": 0.0,
+       "relevancia_rol": 0.0005,
        "ofertada_en_periodo_capturado": true,
        "justificacion": "Obligatoria del plan."
       }
@@ -609,6 +650,13 @@
      "firme": false,
      "creditos": 14,
      "creditos_libre_eleccion_externos": 14,
+     "bloques_libre_eleccion": [
+      3,
+      3,
+      3,
+      3,
+      2
+     ],
      "asignaturas": []
     },
     {
@@ -616,6 +664,7 @@
      "firme": false,
      "creditos": 6,
      "creditos_libre_eleccion_externos": 0,
+     "bloques_libre_eleccion": [],
      "asignaturas": [
       {
        "codigo": "3007868",
@@ -799,13 +848,16 @@
    "estado_solver": "óptimo",
    "segundos_solver": 0.11,
    "cobertura": 1.0,
-   "relevancia_optativas": 0.1704,
+   "relevancia_optativas": 0.176,
    "semestres": [
     {
      "indice": 1,
      "firme": true,
      "creditos": 18,
      "creditos_libre_eleccion_externos": 2,
+     "bloques_libre_eleccion": [
+      2
+     ],
      "asignaturas": [
       {
        "codigo": "3010408",
@@ -814,28 +866,30 @@
        "tipologia": "disciplinar_obligatoria",
        "agrupacion": "proyectos_en_ingenieria",
        "obligatoria": true,
-       "competencias_cubiertas": [],
+       "competencias_cubiertas": [
+        "gestion_agil"
+       ],
        "competencias_nuevas": [],
        "competencias_especializa": [],
-       "relevancia_rol": 0.0,
+       "relevancia_rol": 0.0005,
        "ofertada_en_periodo_capturado": true,
-       "grupo": "2",
-       "docente": "Nestor Ricardo Rojas Reyes",
+       "grupo": "3",
+       "docente": "Diego Alexander Herrera Uribe",
        "bloques": [
         {
-         "dia": 2,
-         "inicio": 600,
-         "fin": 720
+         "dia": 3,
+         "inicio": 480,
+         "fin": 600
         },
         {
-         "dia": 4,
-         "inicio": 600,
-         "fin": 720
+         "dia": 5,
+         "inicio": 480,
+         "fin": 600
         }
        ],
-       "horario_texto": "Martes 10:00–12:00, Jueves 10:00–12:00",
-       "aulas": "AULA GENERAL. 04-109. BLOQUE 04. SALON. | AULA GENERAL. 04-109. BLOQUE 04. SALON.",
-       "cupos_al_capturar": 3,
+       "horario_texto": "Miércoles 08:00–10:00, Viernes 08:00–10:00",
+       "aulas": "AULA GENERAL - UNIFICADA 04-208. 04-207. BLOQUE 04. SALON. | AULA GENERAL - UNIFICADA 04-208. 04-207. BLOQUE 04. SALON.",
+       "cupos_al_capturar": 0,
        "justificacion": "Obligatoria del plan."
       },
       {
@@ -937,8 +991,8 @@
         "requisitos",
         "frontend",
         "infraestructura",
-        "arquitectura",
-        "devops"
+        "devops",
+        "arquitectura"
        ],
        "competencias_nuevas": [],
        "competencias_especializa": [
@@ -948,8 +1002,8 @@
         "requisitos",
         "frontend",
         "infraestructura",
-        "arquitectura",
-        "devops"
+        "devops",
+        "arquitectura"
        ],
        "relevancia_rol": 0.0093,
        "ofertada_en_periodo_capturado": true,
@@ -970,47 +1024,50 @@
        "horario_texto": "Martes 12:00–14:00, Jueves 12:00–14:00",
        "aulas": "AULA ESPECIAL. M8-202. BLOQUE M8. SALON. | AULA ESPECIAL. M8-202. BLOQUE M8. SALON.",
        "cupos_al_capturar": 6,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Programación y algoritmos (11%), Gestión de proyectos y métodos ágiles (2%), Desarrollo backend y APIs (1%), Ingeniería de requisitos (1%), Desarrollo web frontend (1%), Infraestructura, sistemas operativos y soporte (<1%), Arquitectura y diseño de software (<1%), DevOps, integración y despliegue (<1%)."
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Programación y algoritmos (11%), Gestión de proyectos y métodos ágiles (2%), Desarrollo backend y APIs (1%), Ingeniería de requisitos (1%), Desarrollo web frontend (1%), Infraestructura, sistemas operativos y soporte (<1%), DevOps, integración y despliegue (<1%), Arquitectura y diseño de software (<1%)."
       },
       {
-       "codigo": "3011034",
-       "nombre": "Servicios en la Nube",
+       "codigo": "3011176",
+       "nombre": "Procesamiento de Lenguaje Natural",
        "creditos": 3,
        "tipologia": "disciplinar_optativa",
        "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
        "obligatoria": false,
        "competencias_cubiertas": [
-        "nube",
-        "ml_ia"
+        "programacion",
+        "ml_ia",
+        "ia_generativa"
        ],
        "competencias_nuevas": [],
        "competencias_especializa": [
-        "nube",
-        "ml_ia"
+        "programacion",
+        "ml_ia",
+        "ia_generativa"
        ],
-       "relevancia_rol": 0.0045,
+       "relevancia_rol": 0.012,
        "ofertada_en_periodo_capturado": true,
        "grupo": "1",
-       "docente": "Gustavo Adolfo Perez Zapata",
+       "docente": "Jaime Alberto Guzman ",
        "bloques": [
         {
          "dia": 3,
-         "inicio": 480,
-         "fin": 720
+         "inicio": 960,
+         "fin": 1200
         }
        ],
-       "horario_texto": "Miércoles 08:00–12:00",
-       "aulas": "Cursos Dirigidos o virtuales de la Sede. Virtual-4. Aulas virtuales. SALA DE INFORMATICA O DE COMPUTO.",
-       "cupos_al_capturar": 3,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Computación en la nube (2%), Machine learning e IA (2%)."
+       "horario_texto": "Miércoles 16:00–20:00",
+       "aulas": "SALA DE CÓMPUTO. M7-502A. BLOQUE M7. SALA DE INFORMATICA O DE COMPUTO.",
+       "cupos_al_capturar": 11,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Programación y algoritmos (11%), Machine learning e IA (2%), IA generativa y LLM (2%)."
       }
      ]
     },
     {
      "indice": 2,
      "firme": false,
-     "creditos": 18,
-     "creditos_libre_eleccion_externos": 1,
+     "creditos": 17,
+     "creditos_libre_eleccion_externos": 0,
+     "bloques_libre_eleccion": [],
      "asignaturas": [
       {
        "codigo": "3010407",
@@ -1019,10 +1076,12 @@
        "tipologia": "disciplinar_obligatoria",
        "agrupacion": "proyectos_en_ingenieria",
        "obligatoria": true,
-       "competencias_cubiertas": [],
+       "competencias_cubiertas": [
+        "gestion_agil"
+       ],
        "competencias_nuevas": [],
        "competencias_especializa": [],
-       "relevancia_rol": 0.0,
+       "relevancia_rol": 0.0005,
        "ofertada_en_periodo_capturado": true,
        "justificacion": "Obligatoria del plan."
       },
@@ -1073,6 +1132,40 @@
        "justificacion": "Optativa elegida por el optimizador. Especializa en: Análisis de datos y BI (38%), Bases de datos y SQL (23%), Ingeniería de datos (6%), Computación en la nube (2%), Desarrollo backend y APIs (1%), Infraestructura, sistemas operativos y soporte (<1%). No se ofreció en el periodo capturado: confirmar que se abra."
       },
       {
+       "codigo": "3007850",
+       "nombre": "Diseño y Construcción de Productos de Software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
+       "obligatoria": false,
+       "competencias_cubiertas": [
+        "bases_datos_sql",
+        "ingenieria_datos",
+        "erp",
+        "gestion_agil",
+        "requisitos",
+        "seguridad",
+        "calidad",
+        "devops",
+        "arquitectura"
+       ],
+       "competencias_nuevas": [],
+       "competencias_especializa": [
+        "bases_datos_sql",
+        "ingenieria_datos",
+        "erp",
+        "gestion_agil",
+        "requisitos",
+        "seguridad",
+        "calidad",
+        "devops",
+        "arquitectura"
+       ],
+       "relevancia_rol": 0.0094,
+       "ofertada_en_periodo_capturado": false,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Bases de datos y SQL (23%), Ingeniería de datos (6%), Sistemas empresariales (ERP) (3%), Gestión de proyectos y métodos ágiles (2%), Ingeniería de requisitos (1%), Seguridad informática (1%), Calidad y pruebas de software (1%), DevOps, integración y despliegue (<1%), Arquitectura y diseño de software (<1%). No se ofreció en el periodo capturado: confirmar que se abra."
+      },
+      {
        "codigo": "3009137",
        "nombre": "Estadística III",
        "creditos": 4,
@@ -1080,37 +1173,17 @@
        "agrupacion": "ciencias_basicas",
        "obligatoria": false,
        "competencias_cubiertas": [
-        "estadistica"
+        "estadistica",
+        "ml_ia"
        ],
        "competencias_nuevas": [],
        "competencias_especializa": [
-        "estadistica"
+        "estadistica",
+        "ml_ia"
        ],
-       "relevancia_rol": 0.0043,
+       "relevancia_rol": 0.005,
        "ofertada_en_periodo_capturado": true,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Estadística (6%)."
-      },
-      {
-       "codigo": "3011176",
-       "nombre": "Procesamiento de Lenguaje Natural",
-       "creditos": 3,
-       "tipologia": "disciplinar_optativa",
-       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
-       "obligatoria": false,
-       "competencias_cubiertas": [
-        "programacion",
-        "ml_ia",
-        "ia_generativa"
-       ],
-       "competencias_nuevas": [],
-       "competencias_especializa": [
-        "programacion",
-        "ml_ia",
-        "ia_generativa"
-       ],
-       "relevancia_rol": 0.012,
-       "ofertada_en_periodo_capturado": true,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Programación y algoritmos (11%), Machine learning e IA (2%), IA generativa y LLM (2%)."
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Estadística (6%), Machine learning e IA (2%)."
       }
      ]
     },
@@ -1119,6 +1192,13 @@
      "firme": false,
      "creditos": 18,
      "creditos_libre_eleccion_externos": 14,
+     "bloques_libre_eleccion": [
+      3,
+      3,
+      3,
+      3,
+      2
+     ],
      "asignaturas": [
       {
        "codigo": "3006927",
@@ -1149,8 +1229,12 @@
     {
      "indice": 4,
      "firme": false,
-     "creditos": 16,
-     "creditos_libre_eleccion_externos": 6,
+     "creditos": 17,
+     "creditos_libre_eleccion_externos": 7,
+     "bloques_libre_eleccion": [
+      3,
+      4
+     ],
      "asignaturas": [
       {
        "codigo": "3007868",
@@ -1179,10 +1263,12 @@
        "tipologia": "disciplinar_obligatoria",
        "agrupacion": "proyectos_en_ingenieria",
        "obligatoria": true,
-       "competencias_cubiertas": [],
+       "competencias_cubiertas": [
+        "gestion_agil"
+       ],
        "competencias_nuevas": [],
        "competencias_especializa": [],
-       "relevancia_rol": 0.0,
+       "relevancia_rol": 0.0005,
        "ofertada_en_periodo_capturado": true,
        "justificacion": "Obligatoria del plan."
       }
@@ -1333,49 +1419,17 @@
    "h_min": 6,
    "horizonte_usado": 6,
    "estado_solver": "óptimo",
-   "segundos_solver": 0.32,
+   "segundos_solver": 0.26,
    "cobertura": 1.0,
-   "relevancia_optativas": 0.2084,
+   "relevancia_optativas": 0.2341,
    "semestres": [
     {
      "indice": 1,
      "firme": true,
      "creditos": 18,
      "creditos_libre_eleccion_externos": 0,
+     "bloques_libre_eleccion": [],
      "asignaturas": [
-      {
-       "codigo": "3010415",
-       "nombre": "Introducción al Análisis de Decisiones",
-       "creditos": 3,
-       "tipologia": "disciplinar_obligatoria",
-       "agrupacion": "sistemas",
-       "obligatoria": true,
-       "competencias_cubiertas": [
-        "analisis_bi"
-       ],
-       "competencias_nuevas": [],
-       "competencias_especializa": [],
-       "relevancia_rol": 0.0,
-       "ofertada_en_periodo_capturado": true,
-       "grupo": "2",
-       "docente": "Gloria Patricia Jaramillo Alvarez",
-       "bloques": [
-        {
-         "dia": 2,
-         "inicio": 840,
-         "fin": 960
-        },
-        {
-         "dia": 3,
-         "inicio": 960,
-         "fin": 1080
-        }
-       ],
-       "horario_texto": "Martes 14:00–16:00, Miércoles 16:00–18:00",
-       "aulas": "SALA DE CÓMPUTO. M7-502B. BLOQUE M7. SALA DE INFORMATICA O DE COMPUTO. | AUDITORIO PETER SANTAMARIA. M8-102. BLOQUE M8. AUDITORIO.",
-       "cupos_al_capturar": 3,
-       "justificacion": "Obligatoria del plan."
-      },
       {
        "codigo": "3010440",
        "nombre": "Calidad de Software",
@@ -1456,10 +1510,12 @@
        "tipologia": "disciplinar_obligatoria",
        "agrupacion": "proyectos_en_ingenieria",
        "obligatoria": true,
-       "competencias_cubiertas": [],
+       "competencias_cubiertas": [
+        "gestion_agil"
+       ],
        "competencias_nuevas": [],
        "competencias_especializa": [],
-       "relevancia_rol": 0.0,
+       "relevancia_rol": 0.001,
        "ofertada_en_periodo_capturado": true,
        "grupo": "4",
        "docente": "Karol Zapata Acosta",
@@ -1481,36 +1537,53 @@
        "justificacion": "Obligatoria del plan."
       },
       {
-       "codigo": "3011019",
-       "nombre": "Desarrollo Web I",
+       "codigo": "3010762",
+       "nombre": "Fundamentos de arquitectura de software",
        "creditos": 3,
        "tipologia": "disciplinar_optativa",
        "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
        "obligatoria": false,
        "competencias_cubiertas": [
         "backend",
-        "frontend"
+        "programacion",
+        "arquitectura",
+        "devops",
+        "frontend",
+        "gestion_agil",
+        "infraestructura",
+        "requisitos"
        ],
        "competencias_nuevas": [],
        "competencias_especializa": [
         "backend",
-        "frontend"
+        "programacion",
+        "arquitectura",
+        "devops",
+        "frontend",
+        "gestion_agil",
+        "infraestructura",
+        "requisitos"
        ],
-       "relevancia_rol": 0.0324,
+       "relevancia_rol": 0.0396,
        "ofertada_en_periodo_capturado": true,
        "grupo": "1",
-       "docente": "JAIME FERNANDO MEZA MEZA",
+       "docente": "Fernan Alonso Villa Garzon",
        "bloques": [
         {
-         "dia": 6,
-         "inicio": 480,
-         "fin": 720
+         "dia": 2,
+         "inicio": 720,
+         "fin": 840
+        },
+        {
+         "dia": 4,
+         "inicio": 720,
+         "fin": 840
         }
        ],
-       "horario_texto": "Sábado 08:00–12:00",
-       "aulas": "AUDITORIO. 12-304. BLOQUE 12. AUDITORIO.",
-       "cupos_al_capturar": 7,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Desarrollo backend y APIs (20%), Desarrollo web frontend (3%)."
+       "horario_texto": "Martes 12:00–14:00, Jueves 12:00–14:00",
+       "aulas": "AULA ESPECIAL. M8-202. BLOQUE M8. SALON. | AULA ESPECIAL. M8-202. BLOQUE M8. SALON.",
+       "cupos_al_capturar": 6,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Desarrollo backend y APIs (20%), Programación y algoritmos (18%), Arquitectura y diseño de software (10%), DevOps, integración y despliegue (10%), Desarrollo web frontend (3%), Gestión de proyectos y métodos ágiles (3%), Infraestructura, sistemas operativos y soporte (1%), Ingeniería de requisitos (1%)."
       },
       {
        "codigo": "3011034",
@@ -1543,14 +1616,51 @@
        "aulas": "Cursos Dirigidos o virtuales de la Sede. Virtual-4. Aulas virtuales. SALA DE INFORMATICA O DE COMPUTO.",
        "cupos_al_capturar": 3,
        "justificacion": "Optativa elegida por el optimizador. Especializa en: Computación en la nube (8%), Machine learning e IA (1%)."
+      },
+      {
+       "codigo": "3011418",
+       "nombre": "Testing de software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
+       "obligatoria": false,
+       "competencias_cubiertas": [
+        "backend",
+        "arquitectura",
+        "devops",
+        "calidad"
+       ],
+       "competencias_nuevas": [],
+       "competencias_especializa": [
+        "backend",
+        "arquitectura",
+        "devops",
+        "calidad"
+       ],
+       "relevancia_rol": 0.021,
+       "ofertada_en_periodo_capturado": true,
+       "grupo": "1",
+       "docente": "Albeiro Espinosa Bedoya",
+       "bloques": [
+        {
+         "dia": 3,
+         "inicio": 840,
+         "fin": 1080
+        }
+       ],
+       "horario_texto": "Miércoles 14:00–18:00",
+       "aulas": "AULA ESPECIAL - LEONARDO DA VINCI. M3-206. BLOQUE M3. SALON.",
+       "cupos_al_capturar": 3,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Desarrollo backend y APIs (20%), Arquitectura y diseño de software (10%), DevOps, integración y despliegue (10%), Calidad y pruebas de software (6%)."
       }
      ]
     },
     {
      "indice": 2,
      "firme": false,
-     "creditos": 18,
+     "creditos": 17,
      "creditos_libre_eleccion_externos": 0,
+     "bloques_libre_eleccion": [],
      "asignaturas": [
       {
        "codigo": "3010407",
@@ -1559,40 +1669,32 @@
        "tipologia": "disciplinar_obligatoria",
        "agrupacion": "proyectos_en_ingenieria",
        "obligatoria": true,
-       "competencias_cubiertas": [],
+       "competencias_cubiertas": [
+        "gestion_agil"
+       ],
        "competencias_nuevas": [],
        "competencias_especializa": [],
-       "relevancia_rol": 0.0,
+       "relevancia_rol": 0.001,
        "ofertada_en_periodo_capturado": true,
        "justificacion": "Obligatoria del plan."
       },
       {
-       "codigo": "1000017-M",
-       "nombre": "Física de Electricidad y Magnetismo",
+       "codigo": "3006915",
+       "nombre": "Estadística II",
        "creditos": 4,
        "tipologia": "fundamentacion_optativa",
        "agrupacion": "ciencias_basicas",
        "obligatoria": false,
-       "competencias_cubiertas": [],
+       "competencias_cubiertas": [
+        "ml_ia"
+       ],
        "competencias_nuevas": [],
-       "competencias_especializa": [],
-       "relevancia_rol": 0.0,
+       "competencias_especializa": [
+        "ml_ia"
+       ],
+       "relevancia_rol": 0.0003,
        "ofertada_en_periodo_capturado": true,
-       "justificacion": "Optativa elegida por el optimizador. Completa créditos optativos exigidos sin restar cobertura."
-      },
-      {
-       "codigo": "3006907",
-       "nombre": "Métodos Numéricos",
-       "creditos": 4,
-       "tipologia": "fundamentacion_optativa",
-       "agrupacion": "ciencias_basicas",
-       "obligatoria": false,
-       "competencias_cubiertas": [],
-       "competencias_nuevas": [],
-       "competencias_especializa": [],
-       "relevancia_rol": 0.0,
-       "ofertada_en_periodo_capturado": true,
-       "justificacion": "Optativa elegida por el optimizador. Completa créditos optativos exigidos sin restar cobertura."
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Machine learning e IA (1%)."
       },
       {
        "codigo": "3006931",
@@ -1609,28 +1711,58 @@
        "justificacion": "Optativa elegida por el optimizador. Completa créditos optativos exigidos sin restar cobertura."
       },
       {
-       "codigo": "3011174",
-       "nombre": "Integración y Despliegue de Software",
+       "codigo": "3007850",
+       "nombre": "Diseño y Construcción de Productos de Software",
        "creditos": 3,
        "tipologia": "disciplinar_optativa",
        "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
        "obligatoria": false,
        "competencias_cubiertas": [
-        "programacion",
+        "bases_datos_sql",
         "arquitectura",
         "devops",
-        "calidad"
+        "calidad",
+        "seguridad",
+        "gestion_agil",
+        "ingenieria_datos",
+        "erp",
+        "requisitos"
        ],
        "competencias_nuevas": [],
        "competencias_especializa": [
-        "programacion",
+        "bases_datos_sql",
         "arquitectura",
         "devops",
-        "calidad"
+        "calidad",
+        "seguridad",
+        "gestion_agil",
+        "ingenieria_datos",
+        "erp",
+        "requisitos"
        ],
-       "relevancia_rol": 0.0113,
+       "relevancia_rol": 0.0183,
+       "ofertada_en_periodo_capturado": false,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Bases de datos y SQL (13%), Arquitectura y diseño de software (10%), DevOps, integración y despliegue (10%), Calidad y pruebas de software (6%), Seguridad informática (3%), Gestión de proyectos y métodos ágiles (3%), Ingeniería de datos (1%), Sistemas empresariales (ERP) (1%), Ingeniería de requisitos (1%). No se ofreció en el periodo capturado: confirmar que se abra."
+      },
+      {
+       "codigo": "3011019",
+       "nombre": "Desarrollo Web I",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
+       "obligatoria": false,
+       "competencias_cubiertas": [
+        "backend",
+        "frontend"
+       ],
+       "competencias_nuevas": [],
+       "competencias_especializa": [
+        "backend",
+        "frontend"
+       ],
+       "relevancia_rol": 0.0324,
        "ofertada_en_periodo_capturado": true,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Programación y algoritmos (18%), Arquitectura y diseño de software (10%), DevOps, integración y despliegue (10%), Calidad y pruebas de software (6%)."
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Desarrollo backend y APIs (20%), Desarrollo web frontend (3%)."
       }
      ]
     },
@@ -1638,29 +1770,40 @@
      "indice": 3,
      "firme": false,
      "creditos": 18,
-     "creditos_libre_eleccion_externos": 2,
+     "creditos_libre_eleccion_externos": 0,
+     "bloques_libre_eleccion": [],
      "asignaturas": [
       {
-       "codigo": "3006927",
-       "nombre": "Estadística Descriptiva y Exploratoria",
-       "creditos": 4,
-       "tipologia": "fundamentacion_optativa",
-       "agrupacion": "ciencias_basicas",
-       "obligatoria": false,
+       "codigo": "3010415",
+       "nombre": "Introducción al Análisis de Decisiones",
+       "creditos": 3,
+       "tipologia": "disciplinar_obligatoria",
+       "agrupacion": "sistemas",
+       "obligatoria": true,
        "competencias_cubiertas": [
-        "bases_datos_sql",
-        "ingenieria_datos",
         "analisis_bi"
        ],
        "competencias_nuevas": [],
-       "competencias_especializa": [
-        "bases_datos_sql",
-        "ingenieria_datos",
+       "competencias_especializa": [],
+       "relevancia_rol": 0.0,
+       "ofertada_en_periodo_capturado": true,
+       "justificacion": "Obligatoria del plan."
+      },
+      {
+       "codigo": "3011020",
+       "nombre": "Fundamentos de Analítica",
+       "creditos": 3,
+       "tipologia": "disciplinar_obligatoria",
+       "agrupacion": "ciencias_de_la_computacion",
+       "obligatoria": true,
+       "competencias_cubiertas": [
         "analisis_bi"
        ],
-       "relevancia_rol": 0.0027,
+       "competencias_nuevas": [],
+       "competencias_especializa": [],
+       "relevancia_rol": 0.0002,
        "ofertada_en_periodo_capturado": true,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Bases de datos y SQL (13%), Ingeniería de datos (1%), Análisis de datos y BI (<1%)."
+       "justificacion": "Obligatoria del plan."
       },
       {
        "codigo": "3007848",
@@ -1691,36 +1834,110 @@
        "justificacion": "Optativa elegida por el optimizador. Especializa en: Desarrollo backend y APIs (20%), Bases de datos y SQL (13%), Computación en la nube (8%), Infraestructura, sistemas operativos y soporte (1%), Ingeniería de datos (1%), Análisis de datos y BI (<1%). No se ofreció en el periodo capturado: confirmar que se abra."
       },
       {
-       "codigo": "3007850",
-       "nombre": "Diseño y Construcción de Productos de Software",
+       "codigo": "3011173",
+       "nombre": "Diseño de Experiencia de Usuario",
        "creditos": 3,
        "tipologia": "disciplinar_optativa",
        "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
        "obligatoria": false,
        "competencias_cubiertas": [
+        "programacion",
         "arquitectura",
-        "devops",
         "calidad",
-        "seguridad",
-        "gestion_agil",
-        "ingenieria_datos",
-        "erp",
+        "frontend",
         "requisitos"
        ],
        "competencias_nuevas": [],
        "competencias_especializa": [
+        "programacion",
         "arquitectura",
-        "devops",
         "calidad",
-        "seguridad",
-        "gestion_agil",
-        "ingenieria_datos",
-        "erp",
+        "frontend",
         "requisitos"
        ],
-       "relevancia_rol": 0.0141,
+       "relevancia_rol": 0.0221,
        "ofertada_en_periodo_capturado": false,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Arquitectura y diseño de software (10%), DevOps, integración y despliegue (10%), Calidad y pruebas de software (6%), Seguridad informática (3%), Gestión de proyectos y métodos ágiles (3%), Ingeniería de datos (1%), Sistemas empresariales (ERP) (1%), Ingeniería de requisitos (1%). No se ofreció en el periodo capturado: confirmar que se abra."
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Programación y algoritmos (18%), Arquitectura y diseño de software (10%), Calidad y pruebas de software (6%), Desarrollo web frontend (3%), Ingeniería de requisitos (1%). No se ofreció en el periodo capturado: confirmar que se abra."
+      },
+      {
+       "codigo": "3011174",
+       "nombre": "Integración y Despliegue de Software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
+       "obligatoria": false,
+       "competencias_cubiertas": [
+        "programacion",
+        "arquitectura",
+        "devops",
+        "calidad"
+       ],
+       "competencias_nuevas": [],
+       "competencias_especializa": [
+        "programacion",
+        "arquitectura",
+        "devops",
+        "calidad"
+       ],
+       "relevancia_rol": 0.0113,
+       "ofertada_en_periodo_capturado": true,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Programación y algoritmos (18%), Arquitectura y diseño de software (10%), DevOps, integración y despliegue (10%), Calidad y pruebas de software (6%)."
+      },
+      {
+       "codigo": "3011176",
+       "nombre": "Procesamiento de Lenguaje Natural",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
+       "obligatoria": false,
+       "competencias_cubiertas": [
+        "programacion",
+        "ia_generativa",
+        "ml_ia"
+       ],
+       "competencias_nuevas": [],
+       "competencias_especializa": [
+        "programacion",
+        "ia_generativa",
+        "ml_ia"
+       ],
+       "relevancia_rol": 0.0171,
+       "ofertada_en_periodo_capturado": true,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Programación y algoritmos (18%), IA generativa y LLM (3%), Machine learning e IA (1%)."
+      }
+     ]
+    },
+    {
+     "indice": 4,
+     "firme": false,
+     "creditos": 18,
+     "creditos_libre_eleccion_externos": 7,
+     "bloques_libre_eleccion": [
+      3,
+      4
+     ],
+     "asignaturas": [
+      {
+       "codigo": "3006927",
+       "nombre": "Estadística Descriptiva y Exploratoria",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "agrupacion": "ciencias_basicas",
+       "obligatoria": false,
+       "competencias_cubiertas": [
+        "bases_datos_sql",
+        "ingenieria_datos",
+        "analisis_bi"
+       ],
+       "competencias_nuevas": [],
+       "competencias_especializa": [
+        "bases_datos_sql",
+        "ingenieria_datos",
+        "analisis_bi"
+       ],
+       "relevancia_rol": 0.0027,
+       "ofertada_en_periodo_capturado": true,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Bases de datos y SQL (13%), Ingeniería de datos (1%), Análisis de datos y BI (<1%)."
       },
       {
        "codigo": "3007851",
@@ -1755,51 +1972,38 @@
        "justificacion": "Optativa elegida por el optimizador. Especializa en: Arquitectura y diseño de software (10%), DevOps, integración y despliegue (10%), Calidad y pruebas de software (6%), Seguridad informática (3%), Gestión de proyectos y métodos ágiles (3%), Sistemas empresariales (ERP) (1%), Ingeniería de requisitos (1%), Análisis de datos y BI (<1%). No se ofreció en el periodo capturado: confirmar que se abra."
       },
       {
-       "codigo": "3011176",
-       "nombre": "Procesamiento de Lenguaje Natural",
-       "creditos": 3,
-       "tipologia": "disciplinar_optativa",
-       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
+       "codigo": "3009137",
+       "nombre": "Estadística III",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "agrupacion": "ciencias_basicas",
        "obligatoria": false,
        "competencias_cubiertas": [
-        "programacion",
-        "ia_generativa",
         "ml_ia"
        ],
        "competencias_nuevas": [],
        "competencias_especializa": [
-        "programacion",
-        "ia_generativa",
         "ml_ia"
        ],
-       "relevancia_rol": 0.0171,
+       "relevancia_rol": 0.0003,
        "ofertada_en_periodo_capturado": true,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Programación y algoritmos (18%), IA generativa y LLM (3%), Machine learning e IA (1%)."
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Machine learning e IA (1%)."
       }
      ]
     },
     {
-     "indice": 4,
+     "indice": 5,
      "firme": false,
      "creditos": 18,
-     "creditos_libre_eleccion_externos": 5,
+     "creditos_libre_eleccion_externos": 14,
+     "bloques_libre_eleccion": [
+      3,
+      3,
+      3,
+      3,
+      2
+     ],
      "asignaturas": [
-      {
-       "codigo": "3011020",
-       "nombre": "Fundamentos de Analítica",
-       "creditos": 3,
-       "tipologia": "disciplinar_obligatoria",
-       "agrupacion": "ciencias_de_la_computacion",
-       "obligatoria": true,
-       "competencias_cubiertas": [
-        "analisis_bi"
-       ],
-       "competencias_nuevas": [],
-       "competencias_especializa": [],
-       "relevancia_rol": 0.0002,
-       "ofertada_en_periodo_capturado": true,
-       "justificacion": "Obligatoria del plan."
-      },
       {
        "codigo": "3010439",
        "nombre": "Proyecto Integrado de Ingeniería",
@@ -1807,85 +2011,23 @@
        "tipologia": "disciplinar_obligatoria",
        "agrupacion": "proyectos_en_ingenieria",
        "obligatoria": true,
-       "competencias_cubiertas": [],
+       "competencias_cubiertas": [
+        "gestion_agil"
+       ],
        "competencias_nuevas": [],
        "competencias_especializa": [],
-       "relevancia_rol": 0.0,
+       "relevancia_rol": 0.001,
        "ofertada_en_periodo_capturado": true,
        "justificacion": "Obligatoria del plan."
-      },
-      {
-       "codigo": "3010762",
-       "nombre": "Fundamentos de arquitectura de software",
-       "creditos": 3,
-       "tipologia": "disciplinar_optativa",
-       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
-       "obligatoria": false,
-       "competencias_cubiertas": [
-        "backend",
-        "programacion",
-        "arquitectura",
-        "devops",
-        "frontend",
-        "gestion_agil",
-        "infraestructura",
-        "requisitos"
-       ],
-       "competencias_nuevas": [],
-       "competencias_especializa": [
-        "backend",
-        "programacion",
-        "arquitectura",
-        "devops",
-        "frontend",
-        "gestion_agil",
-        "infraestructura",
-        "requisitos"
-       ],
-       "relevancia_rol": 0.0396,
-       "ofertada_en_periodo_capturado": true,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Desarrollo backend y APIs (20%), Programación y algoritmos (18%), Arquitectura y diseño de software (10%), DevOps, integración y despliegue (10%), Desarrollo web frontend (3%), Gestión de proyectos y métodos ágiles (3%), Infraestructura, sistemas operativos y soporte (1%), Ingeniería de requisitos (1%)."
-      },
-      {
-       "codigo": "3011173",
-       "nombre": "Diseño de Experiencia de Usuario",
-       "creditos": 3,
-       "tipologia": "disciplinar_optativa",
-       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
-       "obligatoria": false,
-       "competencias_cubiertas": [
-        "programacion",
-        "arquitectura",
-        "calidad",
-        "frontend",
-        "requisitos"
-       ],
-       "competencias_nuevas": [],
-       "competencias_especializa": [
-        "programacion",
-        "arquitectura",
-        "calidad",
-        "frontend",
-        "requisitos"
-       ],
-       "relevancia_rol": 0.0221,
-       "ofertada_en_periodo_capturado": false,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Programación y algoritmos (18%), Arquitectura y diseño de software (10%), Calidad y pruebas de software (6%), Desarrollo web frontend (3%), Ingeniería de requisitos (1%). No se ofreció en el periodo capturado: confirmar que se abra."
       }
      ]
-    },
-    {
-     "indice": 5,
-     "firme": false,
-     "creditos": 17,
-     "creditos_libre_eleccion_externos": 17,
-     "asignaturas": []
     },
     {
      "indice": 6,
      "firme": false,
      "creditos": 6,
      "creditos_libre_eleccion_externos": 0,
+     "bloques_libre_eleccion": [],
      "asignaturas": [
       {
        "codigo": "3007868",
@@ -1939,13 +2081,13 @@
     "tecnologias_de_aplicacion_y_desarrollo_profesional": {
      "exigidos": 22,
      "aprobados": 0,
-     "planeados": 27
+     "planeados": 30
     },
     "libre_eleccion": {
      "exigidos": 32,
      "aprobados": 3,
-     "planeados_con_optativas_extra": 5,
-     "planeados_externos": 24
+     "planeados_con_optativas_extra": 8,
+     "planeados_externos": 21
     }
    },
    "relajaciones": [],
@@ -2065,15 +2207,18 @@
    "h_min": 5,
    "horizonte_usado": 5,
    "estado_solver": "óptimo",
-   "segundos_solver": 0.23,
+   "segundos_solver": 0.25,
    "cobertura": 1.0,
-   "relevancia_optativas": 0.149,
+   "relevancia_optativas": 0.1747,
    "semestres": [
     {
      "indice": 1,
      "firme": true,
      "creditos": 15,
-     "creditos_libre_eleccion_externos": 1,
+     "creditos_libre_eleccion_externos": 2,
+     "bloques_libre_eleccion": [
+      2
+     ],
      "asignaturas": [
       {
        "codigo": "3010407",
@@ -2082,60 +2227,31 @@
        "tipologia": "disciplinar_obligatoria",
        "agrupacion": "proyectos_en_ingenieria",
        "obligatoria": true,
-       "competencias_cubiertas": [],
+       "competencias_cubiertas": [
+        "gestion_agil"
+       ],
        "competencias_nuevas": [],
        "competencias_especializa": [],
-       "relevancia_rol": 0.0,
+       "relevancia_rol": 0.001,
        "ofertada_en_periodo_capturado": true,
-       "grupo": "7",
-       "docente": "Juan Pablo Valencia Rodriguez",
+       "grupo": "1",
+       "docente": "Laura Marcela Londoño Vasquez",
        "bloques": [
         {
          "dia": 2,
-         "inicio": 1080,
-         "fin": 1200
+         "inicio": 480,
+         "fin": 600
         },
         {
          "dia": 4,
-         "inicio": 1080,
-         "fin": 1200
+         "inicio": 480,
+         "fin": 600
         }
        ],
-       "horario_texto": "Martes 18:00–20:00, Jueves 18:00–20:00",
+       "horario_texto": "Martes 08:00–10:00, Jueves 08:00–10:00",
        "aulas": "AULA. M3-116. BLOQUE M3. SALON. | AULA. M3-116. BLOQUE M3. SALON.",
-       "cupos_al_capturar": 0,
+       "cupos_al_capturar": 1,
        "justificacion": "Obligatoria del plan."
-      },
-      {
-       "codigo": "3006907",
-       "nombre": "Métodos Numéricos",
-       "creditos": 4,
-       "tipologia": "fundamentacion_optativa",
-       "agrupacion": "ciencias_basicas",
-       "obligatoria": false,
-       "competencias_cubiertas": [],
-       "competencias_nuevas": [],
-       "competencias_especializa": [],
-       "relevancia_rol": 0.0,
-       "ofertada_en_periodo_capturado": true,
-       "grupo": "2",
-       "docente": "Manuela Bastidas Olivares",
-       "bloques": [
-        {
-         "dia": 2,
-         "inicio": 960,
-         "fin": 1080
-        },
-        {
-         "dia": 4,
-         "inicio": 960,
-         "fin": 1080
-        }
-       ],
-       "horario_texto": "Martes 16:00–18:00, Jueves 16:00–18:00",
-       "aulas": "AULA TIPO AUDITORIO GABRIEL GARCÍA MORENO. 12-201. BLOQUE 12. AUDITORIO. | AULA TIPO AUDITORIO GABRIEL GARCÍA MORENO. 12-201. BLOQUE 12. AUDITORIO.",
-       "cupos_al_capturar": 10,
-       "justificacion": "Optativa elegida por el optimizador. Completa créditos optativos exigidos sin restar cobertura."
       },
       {
        "codigo": "3007595",
@@ -2161,28 +2277,28 @@
        ],
        "relevancia_rol": 0.0133,
        "ofertada_en_periodo_capturado": true,
-       "grupo": "1",
+       "grupo": "2",
        "docente": "Omar Augusto Roa Romero",
        "bloques": [
         {
          "dia": 1,
-         "inicio": 720,
-         "fin": 840
+         "inicio": 960,
+         "fin": 1080
         },
         {
-         "dia": 3,
-         "inicio": 720,
-         "fin": 840
+         "dia": 2,
+         "inicio": 960,
+         "fin": 1080
         },
         {
-         "dia": 5,
-         "inicio": 720,
-         "fin": 840
+         "dia": 4,
+         "inicio": 960,
+         "fin": 1080
         }
        ],
-       "horario_texto": "Lunes 12:00–14:00, Miércoles 12:00–14:00, Viernes 12:00–14:00",
+       "horario_texto": "Lunes 16:00–18:00, Martes 16:00–18:00, Jueves 16:00–18:00",
        "aulas": "SALA DE CÓMPUTO - CISCO CERTIFIED NETWORK ASSOCIEATE (CISCO CCNA). M2-101. BLOQUE M2. SALA DE INFORMATICA O DE COMPUTO. | SALA DE CÓMPUTO - CISCO CERTIFIED NETWORK ASSOCIEATE (CISCO CCNA). M2-101. BLOQUE M2. SALA DE INFORMATICA O DE COMPUTO. | SALA DE CÓMPUTO - CISCO CERTIFIED NETWORK ASSOCIEATE (CISCO CCNA). M2-101. BLOQUE M2. SALA DE INFORMATICA O DE COMPUTO.",
-       "cupos_al_capturar": 3,
+       "cupos_al_capturar": 6,
        "justificacion": "Optativa elegida por el optimizador. Especializa en: Desarrollo backend y APIs (20%), Computación en la nube (8%), Seguridad informática (3%), Desarrollo web frontend (3%), Ingeniería de datos (1%)."
       },
       {
@@ -2216,28 +2332,67 @@
        "aulas": "Cursos Dirigidos o virtuales de la Sede. Virtual-4. Aulas virtuales. SALA DE INFORMATICA O DE COMPUTO.",
        "cupos_al_capturar": 3,
        "justificacion": "Optativa elegida por el optimizador. Especializa en: Computación en la nube (8%), Machine learning e IA (1%)."
+      },
+      {
+       "codigo": "3011176",
+       "nombre": "Procesamiento de Lenguaje Natural",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
+       "obligatoria": false,
+       "competencias_cubiertas": [
+        "programacion",
+        "ia_generativa",
+        "ml_ia"
+       ],
+       "competencias_nuevas": [],
+       "competencias_especializa": [
+        "programacion",
+        "ia_generativa",
+        "ml_ia"
+       ],
+       "relevancia_rol": 0.0171,
+       "ofertada_en_periodo_capturado": true,
+       "grupo": "1",
+       "docente": "Jaime Alberto Guzman ",
+       "bloques": [
+        {
+         "dia": 3,
+         "inicio": 960,
+         "fin": 1200
+        }
+       ],
+       "horario_texto": "Miércoles 16:00–20:00",
+       "aulas": "SALA DE CÓMPUTO. M7-502A. BLOQUE M7. SALA DE INFORMATICA O DE COMPUTO.",
+       "cupos_al_capturar": 11,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Programación y algoritmos (18%), IA generativa y LLM (3%), Machine learning e IA (1%)."
       }
      ]
     },
     {
      "indice": 2,
      "firme": false,
-     "creditos": 15,
-     "creditos_libre_eleccion_externos": 1,
+     "creditos": 14,
+     "creditos_libre_eleccion_externos": 0,
+     "bloques_libre_eleccion": [],
      "asignaturas": [
       {
-       "codigo": "1000006-M",
-       "nombre": "Cálculo en Varias Variables",
+       "codigo": "3006915",
+       "nombre": "Estadística II",
        "creditos": 4,
        "tipologia": "fundamentacion_optativa",
        "agrupacion": "ciencias_basicas",
        "obligatoria": false,
-       "competencias_cubiertas": [],
+       "competencias_cubiertas": [
+        "ml_ia"
+       ],
        "competencias_nuevas": [],
-       "competencias_especializa": [],
-       "relevancia_rol": 0.0,
+       "competencias_especializa": [
+        "ml_ia"
+       ],
+       "relevancia_rol": 0.0003,
        "ofertada_en_periodo_capturado": true,
-       "justificacion": "Optativa elegida por el optimizador. Completa créditos optativos exigidos sin restar cobertura."
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Machine learning e IA (1%)."
       },
       {
        "codigo": "3006931",
@@ -2286,8 +2441,8 @@
        "justificacion": "Optativa elegida por el optimizador. Especializa en: Desarrollo backend y APIs (20%), Programación y algoritmos (18%), Arquitectura y diseño de software (10%), DevOps, integración y despliegue (10%), Desarrollo web frontend (3%), Gestión de proyectos y métodos ágiles (3%), Infraestructura, sistemas operativos y soporte (1%), Ingeniería de requisitos (1%)."
       },
       {
-       "codigo": "3011174",
-       "nombre": "Integración y Despliegue de Software",
+       "codigo": "3011173",
+       "nombre": "Diseño de Experiencia de Usuario",
        "creditos": 3,
        "tipologia": "disciplinar_optativa",
        "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
@@ -2295,27 +2450,30 @@
        "competencias_cubiertas": [
         "programacion",
         "arquitectura",
-        "devops",
-        "calidad"
+        "calidad",
+        "frontend",
+        "requisitos"
        ],
        "competencias_nuevas": [],
        "competencias_especializa": [
         "programacion",
         "arquitectura",
-        "devops",
-        "calidad"
+        "calidad",
+        "frontend",
+        "requisitos"
        ],
-       "relevancia_rol": 0.0113,
-       "ofertada_en_periodo_capturado": true,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Programación y algoritmos (18%), Arquitectura y diseño de software (10%), DevOps, integración y despliegue (10%), Calidad y pruebas de software (6%)."
+       "relevancia_rol": 0.0221,
+       "ofertada_en_periodo_capturado": false,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Programación y algoritmos (18%), Arquitectura y diseño de software (10%), Calidad y pruebas de software (6%), Desarrollo web frontend (3%), Ingeniería de requisitos (1%). No se ofreció en el periodo capturado: confirmar que se abra."
       }
      ]
     },
     {
      "indice": 3,
      "firme": false,
-     "creditos": 15,
-     "creditos_libre_eleccion_externos": 2,
+     "creditos": 14,
+     "creditos_libre_eleccion_externos": 0,
+     "bloques_libre_eleccion": [],
      "asignaturas": [
       {
        "codigo": "3006927",
@@ -2338,38 +2496,6 @@
        "relevancia_rol": 0.0027,
        "ofertada_en_periodo_capturado": true,
        "justificacion": "Optativa elegida por el optimizador. Especializa en: Bases de datos y SQL (13%), Ingeniería de datos (1%), Análisis de datos y BI (<1%)."
-      },
-      {
-       "codigo": "3007850",
-       "nombre": "Diseño y Construcción de Productos de Software",
-       "creditos": 3,
-       "tipologia": "disciplinar_optativa",
-       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
-       "obligatoria": false,
-       "competencias_cubiertas": [
-        "arquitectura",
-        "devops",
-        "calidad",
-        "seguridad",
-        "gestion_agil",
-        "ingenieria_datos",
-        "erp",
-        "requisitos"
-       ],
-       "competencias_nuevas": [],
-       "competencias_especializa": [
-        "arquitectura",
-        "devops",
-        "calidad",
-        "seguridad",
-        "gestion_agil",
-        "ingenieria_datos",
-        "erp",
-        "requisitos"
-       ],
-       "relevancia_rol": 0.0141,
-       "ofertada_en_periodo_capturado": false,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Arquitectura y diseño de software (10%), DevOps, integración y despliegue (10%), Calidad y pruebas de software (6%), Seguridad informática (3%), Gestión de proyectos y métodos ágiles (3%), Ingeniería de datos (1%), Sistemas empresariales (ERP) (1%), Ingeniería de requisitos (1%). No se ofreció en el periodo capturado: confirmar que se abra."
       },
       {
        "codigo": "3007851",
@@ -2404,26 +2530,46 @@
        "justificacion": "Optativa elegida por el optimizador. Especializa en: Arquitectura y diseño de software (10%), DevOps, integración y despliegue (10%), Calidad y pruebas de software (6%), Seguridad informática (3%), Gestión de proyectos y métodos ágiles (3%), Sistemas empresariales (ERP) (1%), Ingeniería de requisitos (1%), Análisis de datos y BI (<1%). No se ofreció en el periodo capturado: confirmar que se abra."
       },
       {
-       "codigo": "3011176",
-       "nombre": "Procesamiento de Lenguaje Natural",
+       "codigo": "3009137",
+       "nombre": "Estadística III",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "agrupacion": "ciencias_basicas",
+       "obligatoria": false,
+       "competencias_cubiertas": [
+        "ml_ia"
+       ],
+       "competencias_nuevas": [],
+       "competencias_especializa": [
+        "ml_ia"
+       ],
+       "relevancia_rol": 0.0003,
+       "ofertada_en_periodo_capturado": true,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Machine learning e IA (1%)."
+      },
+      {
+       "codigo": "3011174",
+       "nombre": "Integración y Despliegue de Software",
        "creditos": 3,
        "tipologia": "disciplinar_optativa",
        "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
        "obligatoria": false,
        "competencias_cubiertas": [
         "programacion",
-        "ia_generativa",
-        "ml_ia"
+        "arquitectura",
+        "devops",
+        "calidad"
        ],
        "competencias_nuevas": [],
        "competencias_especializa": [
         "programacion",
-        "ia_generativa",
-        "ml_ia"
+        "arquitectura",
+        "devops",
+        "calidad"
        ],
-       "relevancia_rol": 0.0171,
+       "relevancia_rol": 0.0113,
        "ofertada_en_periodo_capturado": true,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Programación y algoritmos (18%), IA generativa y LLM (3%), Machine learning e IA (1%)."
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Programación y algoritmos (18%), Arquitectura y diseño de software (10%), DevOps, integración y despliegue (10%), Calidad y pruebas de software (6%)."
       }
      ]
     },
@@ -2431,7 +2577,10 @@
      "indice": 4,
      "firme": false,
      "creditos": 14,
-     "creditos_libre_eleccion_externos": 7,
+     "creditos_libre_eleccion_externos": 4,
+     "bloques_libre_eleccion": [
+      4
+     ],
      "asignaturas": [
       {
        "codigo": "3010439",
@@ -2440,46 +2589,83 @@
        "tipologia": "disciplinar_obligatoria",
        "agrupacion": "proyectos_en_ingenieria",
        "obligatoria": true,
-       "competencias_cubiertas": [],
+       "competencias_cubiertas": [
+        "gestion_agil"
+       ],
        "competencias_nuevas": [],
        "competencias_especializa": [],
-       "relevancia_rol": 0.0,
+       "relevancia_rol": 0.001,
        "ofertada_en_periodo_capturado": true,
        "justificacion": "Obligatoria del plan."
       },
       {
-       "codigo": "3011173",
-       "nombre": "Diseño de Experiencia de Usuario",
+       "codigo": "3007850",
+       "nombre": "Diseño y Construcción de Productos de Software",
        "creditos": 3,
        "tipologia": "disciplinar_optativa",
        "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
        "obligatoria": false,
        "competencias_cubiertas": [
-        "programacion",
+        "bases_datos_sql",
         "arquitectura",
+        "devops",
         "calidad",
-        "frontend",
+        "seguridad",
+        "gestion_agil",
+        "ingenieria_datos",
+        "erp",
         "requisitos"
        ],
        "competencias_nuevas": [],
        "competencias_especializa": [
-        "programacion",
+        "bases_datos_sql",
         "arquitectura",
+        "devops",
         "calidad",
-        "frontend",
+        "seguridad",
+        "gestion_agil",
+        "ingenieria_datos",
+        "erp",
         "requisitos"
        ],
-       "relevancia_rol": 0.0221,
+       "relevancia_rol": 0.0183,
        "ofertada_en_periodo_capturado": false,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Programación y algoritmos (18%), Arquitectura y diseño de software (10%), Calidad y pruebas de software (6%), Desarrollo web frontend (3%), Ingeniería de requisitos (1%). No se ofreció en el periodo capturado: confirmar que se abra."
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Bases de datos y SQL (13%), Arquitectura y diseño de software (10%), DevOps, integración y despliegue (10%), Calidad y pruebas de software (6%), Seguridad informática (3%), Gestión de proyectos y métodos ágiles (3%), Ingeniería de datos (1%), Sistemas empresariales (ERP) (1%), Ingeniería de requisitos (1%). No se ofreció en el periodo capturado: confirmar que se abra."
+      },
+      {
+       "codigo": "3011418",
+       "nombre": "Testing de software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
+       "obligatoria": false,
+       "competencias_cubiertas": [
+        "backend",
+        "arquitectura",
+        "devops",
+        "calidad"
+       ],
+       "competencias_nuevas": [],
+       "competencias_especializa": [
+        "backend",
+        "arquitectura",
+        "devops",
+        "calidad"
+       ],
+       "relevancia_rol": 0.021,
+       "ofertada_en_periodo_capturado": true,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Desarrollo backend y APIs (20%), Arquitectura y diseño de software (10%), DevOps, integración y despliegue (10%), Calidad y pruebas de software (6%)."
       }
      ]
     },
     {
      "indice": 5,
      "firme": false,
-     "creditos": 6,
-     "creditos_libre_eleccion_externos": 0,
+     "creditos": 8,
+     "creditos_libre_eleccion_externos": 2,
+     "bloques_libre_eleccion": [
+      2
+     ],
      "asignaturas": [
       {
        "codigo": "3007868",
@@ -2533,13 +2719,13 @@
     "tecnologias_de_aplicacion_y_desarrollo_profesional": {
      "exigidos": 22,
      "aprobados": 6,
-     "planeados": 25
+     "planeados": 28
     },
     "libre_eleccion": {
      "exigidos": 32,
      "aprobados": 12,
-     "planeados_con_optativas_extra": 9,
-     "planeados_externos": 11
+     "planeados_con_optativas_extra": 12,
+     "planeados_externos": 8
     }
    },
    "relajaciones": [],
@@ -2648,15 +2834,18 @@
    "h_min": 5,
    "horizonte_usado": 5,
    "estado_solver": "óptimo",
-   "segundos_solver": 0.18,
+   "segundos_solver": 0.22,
    "cobertura": 1.0,
-   "relevancia_optativas": 0.1791,
+   "relevancia_optativas": 0.1862,
    "semestres": [
     {
      "indice": 1,
      "firme": true,
      "creditos": 18,
      "creditos_libre_eleccion_externos": 2,
+     "bloques_libre_eleccion": [
+      2
+     ],
      "asignaturas": [
       {
        "codigo": "3010408",
@@ -2665,26 +2854,28 @@
        "tipologia": "disciplinar_obligatoria",
        "agrupacion": "proyectos_en_ingenieria",
        "obligatoria": true,
-       "competencias_cubiertas": [],
+       "competencias_cubiertas": [
+        "gestion_agil"
+       ],
        "competencias_nuevas": [],
        "competencias_especializa": [],
-       "relevancia_rol": 0.0,
+       "relevancia_rol": 0.0008,
        "ofertada_en_periodo_capturado": true,
-       "grupo": "7",
-       "docente": "Bell Manrique Losada",
+       "grupo": "6",
+       "docente": "María Luisa Villalba Morales",
        "bloques": [
         {
          "dia": 2,
-         "inicio": 960,
-         "fin": 1080
+         "inicio": 840,
+         "fin": 960
         },
         {
          "dia": 4,
-         "inicio": 960,
-         "fin": 1080
+         "inicio": 840,
+         "fin": 960
         }
        ],
-       "horario_texto": "Martes 16:00–18:00, Jueves 16:00–18:00",
+       "horario_texto": "Martes 14:00–16:00, Jueves 14:00–16:00",
        "aulas": "AULA GENERAL - UNIFICADA 04-208. 04-207. BLOQUE 04. SALON. | AULA GENERAL - UNIFICADA 04-208. 04-207. BLOQUE 04. SALON.",
        "cupos_al_capturar": 1,
        "justificacion": "Obligatoria del plan."
@@ -2713,28 +2904,28 @@
        ],
        "relevancia_rol": 0.0149,
        "ofertada_en_periodo_capturado": true,
-       "grupo": "1",
+       "grupo": "2",
        "docente": "Omar Augusto Roa Romero",
        "bloques": [
         {
          "dia": 1,
-         "inicio": 720,
-         "fin": 840
+         "inicio": 960,
+         "fin": 1080
         },
         {
-         "dia": 3,
-         "inicio": 720,
-         "fin": 840
+         "dia": 2,
+         "inicio": 960,
+         "fin": 1080
         },
         {
-         "dia": 5,
-         "inicio": 720,
-         "fin": 840
+         "dia": 4,
+         "inicio": 960,
+         "fin": 1080
         }
        ],
-       "horario_texto": "Lunes 12:00–14:00, Miércoles 12:00–14:00, Viernes 12:00–14:00",
+       "horario_texto": "Lunes 16:00–18:00, Martes 16:00–18:00, Jueves 16:00–18:00",
        "aulas": "SALA DE CÓMPUTO - CISCO CERTIFIED NETWORK ASSOCIEATE (CISCO CCNA). M2-101. BLOQUE M2. SALA DE INFORMATICA O DE COMPUTO. | SALA DE CÓMPUTO - CISCO CERTIFIED NETWORK ASSOCIEATE (CISCO CCNA). M2-101. BLOQUE M2. SALA DE INFORMATICA O DE COMPUTO. | SALA DE CÓMPUTO - CISCO CERTIFIED NETWORK ASSOCIEATE (CISCO CCNA). M2-101. BLOQUE M2. SALA DE INFORMATICA O DE COMPUTO.",
-       "cupos_al_capturar": 3,
+       "cupos_al_capturar": 6,
        "justificacion": "Optativa elegida por el optimizador. Especializa en: Ingeniería de datos (23%), Computación en la nube (16%), Seguridad informática (2%), Desarrollo backend y APIs (1%), Redes (<1%)."
       },
       {
@@ -2857,8 +3048,9 @@
     {
      "indice": 2,
      "firme": false,
-     "creditos": 18,
-     "creditos_libre_eleccion_externos": 1,
+     "creditos": 17,
+     "creditos_libre_eleccion_externos": 0,
+     "bloques_libre_eleccion": [],
      "asignaturas": [
       {
        "codigo": "3010407",
@@ -2867,10 +3059,12 @@
        "tipologia": "disciplinar_obligatoria",
        "agrupacion": "proyectos_en_ingenieria",
        "obligatoria": true,
-       "competencias_cubiertas": [],
+       "competencias_cubiertas": [
+        "gestion_agil"
+       ],
        "competencias_nuevas": [],
        "competencias_especializa": [],
-       "relevancia_rol": 0.0,
+       "relevancia_rol": 0.0008,
        "ofertada_en_periodo_capturado": true,
        "justificacion": "Obligatoria del plan."
       },
@@ -2881,12 +3075,18 @@
        "tipologia": "fundamentacion_optativa",
        "agrupacion": "ciencias_basicas",
        "obligatoria": false,
-       "competencias_cubiertas": [],
+       "competencias_cubiertas": [
+        "ml_ia",
+        "estadistica"
+       ],
        "competencias_nuevas": [],
-       "competencias_especializa": [],
-       "relevancia_rol": 0.0,
+       "competencias_especializa": [
+        "ml_ia",
+        "estadistica"
+       ],
+       "relevancia_rol": 0.0006,
        "ofertada_en_periodo_capturado": true,
-       "justificacion": "Optativa elegida por el optimizador. Completa créditos optativos exigidos sin restar cobertura."
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Machine learning e IA (1%), Estadística (<1%)."
       },
       {
        "codigo": "3006931",
@@ -2907,8 +3107,8 @@
        "justificacion": "Optativa elegida por el optimizador. Especializa en: Estadística (<1%)."
       },
       {
-       "codigo": "3007848",
-       "nombre": "Bases de Datos II",
+       "codigo": "3007850",
+       "nombre": "Diseño y Construcción de Productos de Software",
        "creditos": 3,
        "tipologia": "disciplinar_optativa",
        "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
@@ -2916,23 +3116,29 @@
        "competencias_cubiertas": [
         "ingenieria_datos",
         "bases_datos_sql",
-        "nube",
-        "analisis_bi",
-        "backend",
-        "infraestructura"
+        "devops",
+        "gestion_agil",
+        "seguridad",
+        "arquitectura",
+        "calidad",
+        "erp",
+        "requisitos"
        ],
        "competencias_nuevas": [],
        "competencias_especializa": [
         "ingenieria_datos",
         "bases_datos_sql",
-        "nube",
-        "analisis_bi",
-        "backend",
-        "infraestructura"
+        "devops",
+        "gestion_agil",
+        "seguridad",
+        "arquitectura",
+        "calidad",
+        "erp",
+        "requisitos"
        ],
-       "relevancia_rol": 0.086,
+       "relevancia_rol": 0.0154,
        "ofertada_en_periodo_capturado": false,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Ingeniería de datos (23%), Bases de datos y SQL (18%), Computación en la nube (16%), Análisis de datos y BI (9%), Desarrollo backend y APIs (1%), Infraestructura, sistemas operativos y soporte (<1%). No se ofreció en el periodo capturado: confirmar que se abra."
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Ingeniería de datos (23%), Bases de datos y SQL (18%), DevOps, integración y despliegue (6%), Gestión de proyectos y métodos ágiles (2%), Seguridad informática (2%), Arquitectura y diseño de software (2%), Calidad y pruebas de software (1%), Sistemas empresariales (ERP) (1%), Ingeniería de requisitos (1%). No se ofreció en el periodo capturado: confirmar que se abra."
       },
       {
        "codigo": "3011173",
@@ -2967,38 +3173,40 @@
      "firme": false,
      "creditos": 18,
      "creditos_libre_eleccion_externos": 11,
+     "bloques_libre_eleccion": [
+      3,
+      3,
+      3,
+      2
+     ],
      "asignaturas": [
       {
-       "codigo": "3007850",
-       "nombre": "Diseño y Construcción de Productos de Software",
+       "codigo": "3007848",
+       "nombre": "Bases de Datos II",
        "creditos": 3,
        "tipologia": "disciplinar_optativa",
        "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
        "obligatoria": false,
        "competencias_cubiertas": [
         "ingenieria_datos",
-        "devops",
-        "gestion_agil",
-        "arquitectura",
-        "seguridad",
-        "calidad",
-        "erp",
-        "requisitos"
+        "bases_datos_sql",
+        "nube",
+        "analisis_bi",
+        "backend",
+        "infraestructura"
        ],
        "competencias_nuevas": [],
        "competencias_especializa": [
         "ingenieria_datos",
-        "devops",
-        "gestion_agil",
-        "arquitectura",
-        "seguridad",
-        "calidad",
-        "erp",
-        "requisitos"
+        "bases_datos_sql",
+        "nube",
+        "analisis_bi",
+        "backend",
+        "infraestructura"
        ],
-       "relevancia_rol": 0.0095,
+       "relevancia_rol": 0.086,
        "ofertada_en_periodo_capturado": false,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Ingeniería de datos (23%), DevOps, integración y despliegue (6%), Gestión de proyectos y métodos ágiles (2%), Arquitectura y diseño de software (2%), Seguridad informática (2%), Calidad y pruebas de software (1%), Sistemas empresariales (ERP) (1%), Ingeniería de requisitos (1%). No se ofreció en el periodo capturado: confirmar que se abra."
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Ingeniería de datos (23%), Bases de datos y SQL (18%), Computación en la nube (16%), Análisis de datos y BI (9%), Desarrollo backend y APIs (1%), Infraestructura, sistemas operativos y soporte (<1%). No se ofreció en el periodo capturado: confirmar que se abra."
       },
       {
        "codigo": "3009137",
@@ -3008,23 +3216,31 @@
        "agrupacion": "ciencias_basicas",
        "obligatoria": false,
        "competencias_cubiertas": [
+        "ml_ia",
         "estadistica"
        ],
        "competencias_nuevas": [],
        "competencias_especializa": [
+        "ml_ia",
         "estadistica"
        ],
-       "relevancia_rol": 0.0003,
+       "relevancia_rol": 0.0008,
        "ofertada_en_periodo_capturado": true,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Estadística (<1%)."
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Machine learning e IA (1%), Estadística (<1%)."
       }
      ]
     },
     {
      "indice": 4,
      "firme": false,
-     "creditos": 16,
-     "creditos_libre_eleccion_externos": 12,
+     "creditos": 17,
+     "creditos_libre_eleccion_externos": 13,
+     "bloques_libre_eleccion": [
+      3,
+      3,
+      3,
+      4
+     ],
      "asignaturas": [
       {
        "codigo": "3010439",
@@ -3033,10 +3249,12 @@
        "tipologia": "disciplinar_obligatoria",
        "agrupacion": "proyectos_en_ingenieria",
        "obligatoria": true,
-       "competencias_cubiertas": [],
+       "competencias_cubiertas": [
+        "gestion_agil"
+       ],
        "competencias_nuevas": [],
        "competencias_especializa": [],
-       "relevancia_rol": 0.0,
+       "relevancia_rol": 0.0008,
        "ofertada_en_periodo_capturado": true,
        "justificacion": "Obligatoria del plan."
       }
@@ -3047,6 +3265,7 @@
      "firme": false,
      "creditos": 6,
      "creditos_libre_eleccion_externos": 0,
+     "bloques_libre_eleccion": [],
      "asignaturas": [
       {
        "codigo": "3007868",
@@ -3200,7 +3419,7 @@
   "h_min": 6,
   "semestres": 6,
   "cobertura": 1.0,
-  "segundos": 1.0,
+  "segundos": 0.4,
   "estado": "óptimo",
   "relajaciones": [],
   "violaciones": {
@@ -3220,16 +3439,50 @@
    "h_min": 6,
    "horizonte_usado": 6,
    "estado_solver": "óptimo",
-   "segundos_solver": 0.96,
+   "segundos_solver": 0.37,
    "cobertura": 1.0,
-   "relevancia_optativas": 0.2098,
+   "relevancia_optativas": 0.2234,
    "semestres": [
     {
      "indice": 1,
      "firme": true,
      "creditos": 18,
      "creditos_libre_eleccion_externos": 0,
+     "bloques_libre_eleccion": [],
      "asignaturas": [
+      {
+       "codigo": "3010415",
+       "nombre": "Introducción al Análisis de Decisiones",
+       "creditos": 3,
+       "tipologia": "disciplinar_obligatoria",
+       "agrupacion": "sistemas",
+       "obligatoria": true,
+       "competencias_cubiertas": [
+        "analisis_bi"
+       ],
+       "competencias_nuevas": [],
+       "competencias_especializa": [],
+       "relevancia_rol": 0.0001,
+       "ofertada_en_periodo_capturado": true,
+       "grupo": "1",
+       "docente": "Gloria Patricia Jaramillo Alvarez",
+       "bloques": [
+        {
+         "dia": 2,
+         "inicio": 960,
+         "fin": 1080
+        },
+        {
+         "dia": 3,
+         "inicio": 960,
+         "fin": 1080
+        }
+       ],
+       "horario_texto": "Martes 16:00–18:00, Miércoles 16:00–18:00",
+       "aulas": "SALA DE CÓMPUTO. M7-502B. BLOQUE M7. SALA DE INFORMATICA O DE COMPUTO. | AUDITORIO PETER SANTAMARIA. M8-102. BLOQUE M8. AUDITORIO.",
+       "cupos_al_capturar": 5,
+       "justificacion": "Obligatoria del plan."
+      },
       {
        "codigo": "3010440",
        "nombre": "Calidad de Software",
@@ -3248,23 +3501,23 @@
        "competencias_especializa": [],
        "relevancia_rol": 0.0111,
        "ofertada_en_periodo_capturado": true,
-       "grupo": "2",
+       "grupo": "1",
        "docente": "Albeiro Espinosa Bedoya",
        "bloques": [
         {
          "dia": 2,
-         "inicio": 960,
-         "fin": 1080
+         "inicio": 840,
+         "fin": 960
         },
         {
          "dia": 4,
-         "inicio": 960,
-         "fin": 1080
+         "inicio": 840,
+         "fin": 960
         }
        ],
-       "horario_texto": "Martes 16:00–18:00, Jueves 16:00–18:00",
-       "aulas": "AULA ESPECIAL. M8-201. BLOQUE M8. SALON. | AULA ESPECIAL. M8-201. BLOQUE M8. SALON.",
-       "cupos_al_capturar": 14,
+       "horario_texto": "Martes 14:00–16:00, Jueves 14:00–16:00",
+       "aulas": "AULA TIPO AUDITORIO. M8B-98-09. BLOQUE M8B. SALON. | AULA TIPO AUDITORIO. M8B-98-09. BLOQUE M8B. SALON.",
+       "cupos_al_capturar": 24,
        "justificacion": "Obligatoria del plan. Aporta por primera vez: Calidad y pruebas de software (8% del peso del rol), Seguridad informática (2% del peso del rol)."
       },
       {
@@ -3307,10 +3560,12 @@
        "tipologia": "disciplinar_obligatoria",
        "agrupacion": "proyectos_en_ingenieria",
        "obligatoria": true,
-       "competencias_cubiertas": [],
+       "competencias_cubiertas": [
+        "gestion_agil"
+       ],
        "competencias_nuevas": [],
        "competencias_especializa": [],
-       "relevancia_rol": 0.0,
+       "relevancia_rol": 0.0019,
        "ofertada_en_periodo_capturado": true,
        "grupo": "4",
        "docente": "Karol Zapata Acosta",
@@ -3413,36 +3668,6 @@
        "aulas": "AUDITORIO. 12-304. BLOQUE 12. AUDITORIO.",
        "cupos_al_capturar": 7,
        "justificacion": "Optativa elegida por el optimizador. Especializa en: Desarrollo web frontend (20%), Desarrollo backend y APIs (13%)."
-      },
-      {
-       "codigo": "3011034",
-       "nombre": "Servicios en la Nube",
-       "creditos": 3,
-       "tipologia": "disciplinar_optativa",
-       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
-       "obligatoria": false,
-       "competencias_cubiertas": [
-        "nube"
-       ],
-       "competencias_nuevas": [],
-       "competencias_especializa": [
-        "nube"
-       ],
-       "relevancia_rol": 0.0092,
-       "ofertada_en_periodo_capturado": true,
-       "grupo": "1",
-       "docente": "Gustavo Adolfo Perez Zapata",
-       "bloques": [
-        {
-         "dia": 3,
-         "inicio": 480,
-         "fin": 720
-        }
-       ],
-       "horario_texto": "Miércoles 08:00–12:00",
-       "aulas": "Cursos Dirigidos o virtuales de la Sede. Virtual-4. Aulas virtuales. SALA DE INFORMATICA O DE COMPUTO.",
-       "cupos_al_capturar": 3,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Computación en la nube (5%)."
       }
      ]
     },
@@ -3451,6 +3676,7 @@
      "firme": false,
      "creditos": 18,
      "creditos_libre_eleccion_externos": 0,
+     "bloques_libre_eleccion": [],
      "asignaturas": [
       {
        "codigo": "3010407",
@@ -3459,16 +3685,18 @@
        "tipologia": "disciplinar_obligatoria",
        "agrupacion": "proyectos_en_ingenieria",
        "obligatoria": true,
-       "competencias_cubiertas": [],
+       "competencias_cubiertas": [
+        "gestion_agil"
+       ],
        "competencias_nuevas": [],
        "competencias_especializa": [],
-       "relevancia_rol": 0.0,
+       "relevancia_rol": 0.0019,
        "ofertada_en_periodo_capturado": true,
        "justificacion": "Obligatoria del plan."
       },
       {
-       "codigo": "1000006-M",
-       "nombre": "Cálculo en Varias Variables",
+       "codigo": "3006907",
+       "nombre": "Métodos Numéricos",
        "creditos": 4,
        "tipologia": "fundamentacion_optativa",
        "agrupacion": "ciencias_basicas",
@@ -3513,36 +3741,24 @@
        "justificacion": "Optativa elegida por el optimizador. Especializa en: Desarrollo web frontend (20%). No se ofreció en el periodo capturado: confirmar que se abra."
       },
       {
-       "codigo": "3011173",
-       "nombre": "Diseño de Experiencia de Usuario",
+       "codigo": "3011176",
+       "nombre": "Procesamiento de Lenguaje Natural",
        "creditos": 3,
        "tipologia": "disciplinar_optativa",
        "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
        "obligatoria": false,
        "competencias_cubiertas": [
-        "frontend",
         "programacion",
-        "calidad",
-        "arquitectura",
-        "movil",
-        "ux_ui",
-        "requisitos"
+        "ia_generativa"
        ],
-       "competencias_nuevas": [
-        "movil"
-       ],
+       "competencias_nuevas": [],
        "competencias_especializa": [
-        "frontend",
         "programacion",
-        "calidad",
-        "arquitectura",
-        "movil",
-        "ux_ui",
-        "requisitos"
+        "ia_generativa"
        ],
-       "relevancia_rol": 0.02,
-       "ofertada_en_periodo_capturado": false,
-       "justificacion": "Optativa elegida por el optimizador. Aporta por primera vez: Desarrollo móvil (4% del peso del rol). Especializa en: Desarrollo web frontend (20%), Programación y algoritmos (15%), Calidad y pruebas de software (8%), Arquitectura y diseño de software (6%), Diseño UX/UI (2%), Ingeniería de requisitos (1%). No se ofreció en el periodo capturado: confirmar que se abra."
+       "relevancia_rol": 0.0143,
+       "ofertada_en_periodo_capturado": true,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Programación y algoritmos (15%), IA generativa y LLM (3%)."
       }
      ]
     },
@@ -3551,23 +3767,10 @@
      "firme": false,
      "creditos": 18,
      "creditos_libre_eleccion_externos": 2,
+     "bloques_libre_eleccion": [
+      2
+     ],
      "asignaturas": [
-      {
-       "codigo": "3010415",
-       "nombre": "Introducción al Análisis de Decisiones",
-       "creditos": 3,
-       "tipologia": "disciplinar_obligatoria",
-       "agrupacion": "sistemas",
-       "obligatoria": true,
-       "competencias_cubiertas": [
-        "analisis_bi"
-       ],
-       "competencias_nuevas": [],
-       "competencias_especializa": [],
-       "relevancia_rol": 0.0001,
-       "ofertada_en_periodo_capturado": true,
-       "justificacion": "Obligatoria del plan."
-      },
       {
        "codigo": "3011020",
        "nombre": "Fundamentos de Analítica",
@@ -3605,72 +3808,6 @@
        "justificacion": "Optativa elegida por el optimizador. Especializa en: Bases de datos y SQL (7%), Análisis de datos y BI (<1%)."
       },
       {
-       "codigo": "3011174",
-       "nombre": "Integración y Despliegue de Software",
-       "creditos": 3,
-       "tipologia": "disciplinar_optativa",
-       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
-       "obligatoria": false,
-       "competencias_cubiertas": [
-        "programacion",
-        "devops",
-        "calidad",
-        "arquitectura"
-       ],
-       "competencias_nuevas": [],
-       "competencias_especializa": [
-        "programacion",
-        "devops",
-        "calidad",
-        "arquitectura"
-       ],
-       "relevancia_rol": 0.0125,
-       "ofertada_en_periodo_capturado": true,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Programación y algoritmos (15%), DevOps, integración y despliegue (9%), Calidad y pruebas de software (8%), Arquitectura y diseño de software (6%)."
-      },
-      {
-       "codigo": "3011176",
-       "nombre": "Procesamiento de Lenguaje Natural",
-       "creditos": 3,
-       "tipologia": "disciplinar_optativa",
-       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
-       "obligatoria": false,
-       "competencias_cubiertas": [
-        "programacion",
-        "ia_generativa"
-       ],
-       "competencias_nuevas": [],
-       "competencias_especializa": [
-        "programacion",
-        "ia_generativa"
-       ],
-       "relevancia_rol": 0.0143,
-       "ofertada_en_periodo_capturado": true,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Programación y algoritmos (15%), IA generativa y LLM (3%)."
-      }
-     ]
-    },
-    {
-     "indice": 4,
-     "firme": false,
-     "creditos": 18,
-     "creditos_libre_eleccion_externos": 8,
-     "asignaturas": [
-      {
-       "codigo": "3010439",
-       "nombre": "Proyecto Integrado de Ingeniería",
-       "creditos": 4,
-       "tipologia": "disciplinar_obligatoria",
-       "agrupacion": "proyectos_en_ingenieria",
-       "obligatoria": true,
-       "competencias_cubiertas": [],
-       "competencias_nuevas": [],
-       "competencias_especializa": [],
-       "relevancia_rol": 0.0,
-       "ofertada_en_periodo_capturado": true,
-       "justificacion": "Obligatoria del plan."
-      },
-      {
        "codigo": "3007848",
        "nombre": "Bases de Datos II",
        "creditos": 3,
@@ -3695,6 +3832,97 @@
        "relevancia_rol": 0.0225,
        "ofertada_en_periodo_capturado": false,
        "justificacion": "Optativa elegida por el optimizador. Especializa en: Desarrollo backend y APIs (13%), Bases de datos y SQL (7%), Computación en la nube (5%), Análisis de datos y BI (<1%), Infraestructura, sistemas operativos y soporte (<1%). No se ofreció en el periodo capturado: confirmar que se abra."
+      },
+      {
+       "codigo": "3007850",
+       "nombre": "Diseño y Construcción de Productos de Software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
+       "obligatoria": false,
+       "competencias_cubiertas": [
+        "devops",
+        "calidad",
+        "bases_datos_sql",
+        "arquitectura",
+        "gestion_agil",
+        "seguridad",
+        "requisitos"
+       ],
+       "competencias_nuevas": [],
+       "competencias_especializa": [
+        "devops",
+        "calidad",
+        "bases_datos_sql",
+        "arquitectura",
+        "gestion_agil",
+        "seguridad",
+        "requisitos"
+       ],
+       "relevancia_rol": 0.015,
+       "ofertada_en_periodo_capturado": false,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: DevOps, integración y despliegue (9%), Calidad y pruebas de software (8%), Bases de datos y SQL (7%), Arquitectura y diseño de software (6%), Gestión de proyectos y métodos ágiles (6%), Seguridad informática (2%), Ingeniería de requisitos (1%). No se ofreció en el periodo capturado: confirmar que se abra."
+      },
+      {
+       "codigo": "3011173",
+       "nombre": "Diseño de Experiencia de Usuario",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
+       "obligatoria": false,
+       "competencias_cubiertas": [
+        "frontend",
+        "programacion",
+        "calidad",
+        "arquitectura",
+        "movil",
+        "ux_ui",
+        "requisitos"
+       ],
+       "competencias_nuevas": [
+        "movil"
+       ],
+       "competencias_especializa": [
+        "frontend",
+        "programacion",
+        "calidad",
+        "arquitectura",
+        "movil",
+        "ux_ui",
+        "requisitos"
+       ],
+       "relevancia_rol": 0.02,
+       "ofertada_en_periodo_capturado": false,
+       "justificacion": "Optativa elegida por el optimizador. Aporta por primera vez: Desarrollo móvil (4% del peso del rol). Especializa en: Desarrollo web frontend (20%), Programación y algoritmos (15%), Calidad y pruebas de software (8%), Arquitectura y diseño de software (6%), Diseño UX/UI (2%), Ingeniería de requisitos (1%). No se ofreció en el periodo capturado: confirmar que se abra."
+      }
+     ]
+    },
+    {
+     "indice": 4,
+     "firme": false,
+     "creditos": 18,
+     "creditos_libre_eleccion_externos": 8,
+     "bloques_libre_eleccion": [
+      3,
+      3,
+      2
+     ],
+     "asignaturas": [
+      {
+       "codigo": "3010439",
+       "nombre": "Proyecto Integrado de Ingeniería",
+       "creditos": 4,
+       "tipologia": "disciplinar_obligatoria",
+       "agrupacion": "proyectos_en_ingenieria",
+       "obligatoria": true,
+       "competencias_cubiertas": [
+        "gestion_agil"
+       ],
+       "competencias_nuevas": [],
+       "competencias_especializa": [],
+       "relevancia_rol": 0.0019,
+       "ofertada_en_periodo_capturado": true,
+       "justificacion": "Obligatoria del plan."
       },
       {
        "codigo": "3007851",
@@ -3725,6 +3953,30 @@
        "relevancia_rol": 0.0155,
        "ofertada_en_periodo_capturado": false,
        "justificacion": "Optativa elegida por el optimizador. Especializa en: DevOps, integración y despliegue (9%), Calidad y pruebas de software (8%), Arquitectura y diseño de software (6%), Gestión de proyectos y métodos ágiles (6%), Seguridad informática (2%), Ingeniería de requisitos (1%), Análisis de datos y BI (<1%). No se ofreció en el periodo capturado: confirmar que se abra."
+      },
+      {
+       "codigo": "3011418",
+       "nombre": "Testing de software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
+       "obligatoria": false,
+       "competencias_cubiertas": [
+        "backend",
+        "devops",
+        "calidad",
+        "arquitectura"
+       ],
+       "competencias_nuevas": [],
+       "competencias_especializa": [
+        "backend",
+        "devops",
+        "calidad",
+        "arquitectura"
+       ],
+       "relevancia_rol": 0.0203,
+       "ofertada_en_periodo_capturado": true,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Desarrollo backend y APIs (13%), DevOps, integración y despliegue (9%), Calidad y pruebas de software (8%), Arquitectura y diseño de software (6%)."
       }
      ]
     },
@@ -3733,6 +3985,14 @@
      "firme": false,
      "creditos": 18,
      "creditos_libre_eleccion_externos": 18,
+     "bloques_libre_eleccion": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
      "asignaturas": []
     },
     {
@@ -3740,6 +4000,9 @@
      "firme": false,
      "creditos": 8,
      "creditos_libre_eleccion_externos": 2,
+     "bloques_libre_eleccion": [
+      2
+     ],
      "asignaturas": [
       {
        "codigo": "3007868",
@@ -3915,15 +4178,16 @@
    "h_min": 5,
    "horizonte_usado": 5,
    "estado_solver": "óptimo",
-   "segundos_solver": 0.19,
+   "segundos_solver": 0.21,
    "cobertura": 1.0,
-   "relevancia_optativas": 0.1477,
+   "relevancia_optativas": 0.1687,
    "semestres": [
     {
      "indice": 1,
      "firme": true,
      "creditos": 18,
-     "creditos_libre_eleccion_externos": 1,
+     "creditos_libre_eleccion_externos": 0,
+     "bloques_libre_eleccion": [],
      "asignaturas": [
       {
        "codigo": "3010408",
@@ -3932,48 +4196,103 @@
        "tipologia": "disciplinar_obligatoria",
        "agrupacion": "proyectos_en_ingenieria",
        "obligatoria": true,
-       "competencias_cubiertas": [],
+       "competencias_cubiertas": [
+        "gestion_agil"
+       ],
        "competencias_nuevas": [],
        "competencias_especializa": [],
-       "relevancia_rol": 0.0,
+       "relevancia_rol": 0.0005,
        "ofertada_en_periodo_capturado": true,
-       "grupo": "2",
-       "docente": "Nestor Ricardo Rojas Reyes",
+       "grupo": "4",
+       "docente": "Karol Zapata Acosta",
        "bloques": [
         {
          "dia": 2,
-         "inicio": 600,
-         "fin": 720
+         "inicio": 480,
+         "fin": 600
         },
         {
          "dia": 4,
-         "inicio": 600,
-         "fin": 720
+         "inicio": 480,
+         "fin": 600
         }
        ],
-       "horario_texto": "Martes 10:00–12:00, Jueves 10:00–12:00",
-       "aulas": "AULA GENERAL. 04-109. BLOQUE 04. SALON. | AULA GENERAL. 04-109. BLOQUE 04. SALON.",
-       "cupos_al_capturar": 3,
+       "horario_texto": "Martes 08:00–10:00, Jueves 08:00–10:00",
+       "aulas": "AULA GENERAL - UNIFICADA 04-209. 04-206. BLOQUE 04. SALON. | AULA GENERAL - UNIFICADA 04-209. 04-206. BLOQUE 04. SALON.",
+       "cupos_al_capturar": 1,
        "justificacion": "Obligatoria del plan."
       },
       {
-       "codigo": "1000006-M",
-       "nombre": "Cálculo en Varias Variables",
-       "creditos": 4,
-       "tipologia": "fundamentacion_optativa",
-       "agrupacion": "ciencias_basicas",
+       "codigo": "3009150",
+       "nombre": "Redes Neuronales Artificiales y Algoritmos Bioinspirados",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
        "obligatoria": false,
        "competencias_cubiertas": [
-        "estadistica"
+        "ml_ia",
+        "programacion"
        ],
        "competencias_nuevas": [],
        "competencias_especializa": [
-        "estadistica"
+        "ml_ia",
+        "programacion"
        ],
-       "relevancia_rol": 0.0008,
+       "relevancia_rol": 0.0106,
        "ofertada_en_periodo_capturado": true,
        "grupo": "1",
-       "docente": "Hugo Javier Arbelaez Pulgarin",
+       "docente": "Juan David Ospina Arango",
+       "bloques": [
+        {
+         "dia": 2,
+         "inicio": 1080,
+         "fin": 1200
+        },
+        {
+         "dia": 4,
+         "inicio": 1080,
+         "fin": 1200
+        }
+       ],
+       "horario_texto": "Martes 18:00–20:00, Jueves 18:00–20:00",
+       "aulas": "Cursos Dirigidos o virtuales de la Sede. Virtual-4. Aulas virtuales. SALA DE INFORMATICA O DE COMPUTO. | Cursos Dirigidos o virtuales de la Sede. Virtual-4. Aulas virtuales. SALA DE INFORMATICA O DE COMPUTO.",
+       "cupos_al_capturar": 10,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Machine learning e IA (21%), Programación y algoritmos (11%)."
+      },
+      {
+       "codigo": "3010762",
+       "nombre": "Fundamentos de arquitectura de software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
+       "obligatoria": false,
+       "competencias_cubiertas": [
+        "programacion",
+        "devops",
+        "backend",
+        "arquitectura",
+        "gestion_agil",
+        "frontend",
+        "requisitos",
+        "infraestructura",
+        "ux_ui"
+       ],
+       "competencias_nuevas": [],
+       "competencias_especializa": [
+        "programacion",
+        "devops",
+        "backend",
+        "arquitectura",
+        "gestion_agil",
+        "frontend",
+        "requisitos",
+        "infraestructura",
+        "ux_ui"
+       ],
+       "relevancia_rol": 0.0162,
+       "ofertada_en_periodo_capturado": true,
+       "grupo": "1",
+       "docente": "Fernan Alonso Villa Garzon",
        "bloques": [
         {
          "dia": 2,
@@ -3987,59 +4306,41 @@
         }
        ],
        "horario_texto": "Martes 12:00–14:00, Jueves 12:00–14:00",
-       "aulas": "AULA TIPO AUDITORIO GABRIEL PANESSO ROBLEDO. 12-204. BLOQUE 12. AUDITORIO. | AULA TIPO AUDITORIO GABRIEL PANESSO ROBLEDO. 12-204. BLOQUE 12. AUDITORIO.",
-       "cupos_al_capturar": 12,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Estadística (6%)."
+       "aulas": "AULA ESPECIAL. M8-202. BLOQUE M8. SALON. | AULA ESPECIAL. M8-202. BLOQUE M8. SALON.",
+       "cupos_al_capturar": 6,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Programación y algoritmos (11%), DevOps, integración y despliegue (5%), Desarrollo backend y APIs (4%), Arquitectura y diseño de software (2%), Gestión de proyectos y métodos ágiles (1%), Desarrollo web frontend (1%), Ingeniería de requisitos (1%), Infraestructura, sistemas operativos y soporte (<1%), Diseño UX/UI (<1%)."
       },
       {
-       "codigo": "3007595",
-       "nombre": "Redes Teleinformáticas I",
-       "creditos": 4,
+       "codigo": "3011019",
+       "nombre": "Desarrollo Web I",
+       "creditos": 3,
        "tipologia": "disciplinar_optativa",
        "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
        "obligatoria": false,
        "competencias_cubiertas": [
-        "nube",
-        "ingenieria_datos",
         "backend",
-        "seguridad",
-        "frontend",
-        "redes"
+        "frontend"
        ],
        "competencias_nuevas": [],
        "competencias_especializa": [
-        "nube",
-        "ingenieria_datos",
         "backend",
-        "seguridad",
-        "frontend",
-        "redes"
+        "frontend"
        ],
-       "relevancia_rol": 0.0067,
+       "relevancia_rol": 0.0077,
        "ofertada_en_periodo_capturado": true,
        "grupo": "1",
-       "docente": "Omar Augusto Roa Romero",
+       "docente": "JAIME FERNANDO MEZA MEZA",
        "bloques": [
         {
-         "dia": 1,
-         "inicio": 720,
-         "fin": 840
-        },
-        {
-         "dia": 3,
-         "inicio": 720,
-         "fin": 840
-        },
-        {
-         "dia": 5,
-         "inicio": 720,
-         "fin": 840
+         "dia": 6,
+         "inicio": 480,
+         "fin": 720
         }
        ],
-       "horario_texto": "Lunes 12:00–14:00, Miércoles 12:00–14:00, Viernes 12:00–14:00",
-       "aulas": "SALA DE CÓMPUTO - CISCO CERTIFIED NETWORK ASSOCIEATE (CISCO CCNA). M2-101. BLOQUE M2. SALA DE INFORMATICA O DE COMPUTO. | SALA DE CÓMPUTO - CISCO CERTIFIED NETWORK ASSOCIEATE (CISCO CCNA). M2-101. BLOQUE M2. SALA DE INFORMATICA O DE COMPUTO. | SALA DE CÓMPUTO - CISCO CERTIFIED NETWORK ASSOCIEATE (CISCO CCNA). M2-101. BLOQUE M2. SALA DE INFORMATICA O DE COMPUTO.",
-       "cupos_al_capturar": 3,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Computación en la nube (8%), Ingeniería de datos (5%), Desarrollo backend y APIs (4%), Seguridad informática (1%), Desarrollo web frontend (1%), Redes (<1%)."
+       "horario_texto": "Sábado 08:00–12:00",
+       "aulas": "AUDITORIO. 12-304. BLOQUE 12. AUDITORIO.",
+       "cupos_al_capturar": 7,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Desarrollo backend y APIs (4%), Desarrollo web frontend (1%)."
       },
       {
        "codigo": "3011034",
@@ -4112,8 +4413,9 @@
     {
      "indice": 2,
      "firme": false,
-     "creditos": 18,
-     "creditos_libre_eleccion_externos": 2,
+     "creditos": 17,
+     "creditos_libre_eleccion_externos": 0,
+     "bloques_libre_eleccion": [],
      "asignaturas": [
       {
        "codigo": "3010407",
@@ -4122,12 +4424,34 @@
        "tipologia": "disciplinar_obligatoria",
        "agrupacion": "proyectos_en_ingenieria",
        "obligatoria": true,
-       "competencias_cubiertas": [],
+       "competencias_cubiertas": [
+        "gestion_agil"
+       ],
        "competencias_nuevas": [],
        "competencias_especializa": [],
-       "relevancia_rol": 0.0,
+       "relevancia_rol": 0.0005,
        "ofertada_en_periodo_capturado": true,
        "justificacion": "Obligatoria del plan."
+      },
+      {
+       "codigo": "3006915",
+       "nombre": "Estadística II",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "agrupacion": "ciencias_basicas",
+       "obligatoria": false,
+       "competencias_cubiertas": [
+        "ml_ia",
+        "estadistica"
+       ],
+       "competencias_nuevas": [],
+       "competencias_especializa": [
+        "ml_ia",
+        "estadistica"
+       ],
+       "relevancia_rol": 0.0087,
+       "ofertada_en_periodo_capturado": true,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Machine learning e IA (21%), Estadística (6%)."
       },
       {
        "codigo": "3006931",
@@ -4146,120 +4470,6 @@
        "relevancia_rol": 0.0025,
        "ofertada_en_periodo_capturado": true,
        "justificacion": "Optativa elegida por el optimizador. Especializa en: Estadística (6%)."
-      },
-      {
-       "codigo": "3010762",
-       "nombre": "Fundamentos de arquitectura de software",
-       "creditos": 3,
-       "tipologia": "disciplinar_optativa",
-       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
-       "obligatoria": false,
-       "competencias_cubiertas": [
-        "programacion",
-        "devops",
-        "backend",
-        "arquitectura",
-        "gestion_agil",
-        "frontend",
-        "requisitos",
-        "infraestructura",
-        "ux_ui"
-       ],
-       "competencias_nuevas": [],
-       "competencias_especializa": [
-        "programacion",
-        "devops",
-        "backend",
-        "arquitectura",
-        "gestion_agil",
-        "frontend",
-        "requisitos",
-        "infraestructura",
-        "ux_ui"
-       ],
-       "relevancia_rol": 0.0162,
-       "ofertada_en_periodo_capturado": true,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Programación y algoritmos (11%), DevOps, integración y despliegue (5%), Desarrollo backend y APIs (4%), Arquitectura y diseño de software (2%), Gestión de proyectos y métodos ágiles (1%), Desarrollo web frontend (1%), Ingeniería de requisitos (1%), Infraestructura, sistemas operativos y soporte (<1%), Diseño UX/UI (<1%)."
-      },
-      {
-       "codigo": "3011019",
-       "nombre": "Desarrollo Web I",
-       "creditos": 3,
-       "tipologia": "disciplinar_optativa",
-       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
-       "obligatoria": false,
-       "competencias_cubiertas": [
-        "backend",
-        "frontend"
-       ],
-       "competencias_nuevas": [],
-       "competencias_especializa": [
-        "backend",
-        "frontend"
-       ],
-       "relevancia_rol": 0.0077,
-       "ofertada_en_periodo_capturado": true,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Desarrollo backend y APIs (4%), Desarrollo web frontend (1%)."
-      },
-      {
-       "codigo": "3011173",
-       "nombre": "Diseño de Experiencia de Usuario",
-       "creditos": 3,
-       "tipologia": "disciplinar_optativa",
-       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
-       "obligatoria": false,
-       "competencias_cubiertas": [
-        "programacion",
-        "arquitectura",
-        "frontend",
-        "calidad",
-        "requisitos",
-        "ux_ui"
-       ],
-       "competencias_nuevas": [],
-       "competencias_especializa": [
-        "programacion",
-        "arquitectura",
-        "frontend",
-        "calidad",
-        "requisitos",
-        "ux_ui"
-       ],
-       "relevancia_rol": 0.009,
-       "ofertada_en_periodo_capturado": false,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Programación y algoritmos (11%), Arquitectura y diseño de software (2%), Desarrollo web frontend (1%), Calidad y pruebas de software (1%), Ingeniería de requisitos (1%), Diseño UX/UI (<1%). No se ofreció en el periodo capturado: confirmar que se abra."
-      }
-     ]
-    },
-    {
-     "indice": 3,
-     "firme": false,
-     "creditos": 18,
-     "creditos_libre_eleccion_externos": 11,
-     "asignaturas": [
-      {
-       "codigo": "3006927",
-       "nombre": "Estadística Descriptiva y Exploratoria",
-       "creditos": 4,
-       "tipologia": "fundamentacion_optativa",
-       "agrupacion": "ciencias_basicas",
-       "obligatoria": false,
-       "competencias_cubiertas": [
-        "bases_datos_sql",
-        "analisis_bi",
-        "estadistica",
-        "ingenieria_datos"
-       ],
-       "competencias_nuevas": [],
-       "competencias_especializa": [
-        "bases_datos_sql",
-        "analisis_bi",
-        "estadistica",
-        "ingenieria_datos"
-       ],
-       "relevancia_rol": 0.0117,
-       "ofertada_en_periodo_capturado": true,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Bases de datos y SQL (9%), Análisis de datos y BI (7%), Estadística (6%), Ingeniería de datos (5%)."
       },
       {
        "codigo": "3007848",
@@ -4288,14 +4498,120 @@
        "relevancia_rol": 0.0384,
        "ofertada_en_periodo_capturado": false,
        "justificacion": "Optativa elegida por el optimizador. Especializa en: Bases de datos y SQL (9%), Computación en la nube (8%), Análisis de datos y BI (7%), Ingeniería de datos (5%), Desarrollo backend y APIs (4%), Infraestructura, sistemas operativos y soporte (<1%). No se ofreció en el periodo capturado: confirmar que se abra."
+      },
+      {
+       "codigo": "3011173",
+       "nombre": "Diseño de Experiencia de Usuario",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
+       "obligatoria": false,
+       "competencias_cubiertas": [
+        "programacion",
+        "arquitectura",
+        "calidad",
+        "frontend",
+        "requisitos",
+        "ux_ui"
+       ],
+       "competencias_nuevas": [],
+       "competencias_especializa": [
+        "programacion",
+        "arquitectura",
+        "calidad",
+        "frontend",
+        "requisitos",
+        "ux_ui"
+       ],
+       "relevancia_rol": 0.009,
+       "ofertada_en_periodo_capturado": false,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Programación y algoritmos (11%), Arquitectura y diseño de software (2%), Calidad y pruebas de software (1%), Desarrollo web frontend (1%), Ingeniería de requisitos (1%), Diseño UX/UI (<1%). No se ofreció en el periodo capturado: confirmar que se abra."
+      }
+     ]
+    },
+    {
+     "indice": 3,
+     "firme": false,
+     "creditos": 18,
+     "creditos_libre_eleccion_externos": 11,
+     "bloques_libre_eleccion": [
+      3,
+      3,
+      3,
+      2
+     ],
+     "asignaturas": [
+      {
+       "codigo": "3006927",
+       "nombre": "Estadística Descriptiva y Exploratoria",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "agrupacion": "ciencias_basicas",
+       "obligatoria": false,
+       "competencias_cubiertas": [
+        "bases_datos_sql",
+        "analisis_bi",
+        "estadistica",
+        "ingenieria_datos"
+       ],
+       "competencias_nuevas": [],
+       "competencias_especializa": [
+        "bases_datos_sql",
+        "analisis_bi",
+        "estadistica",
+        "ingenieria_datos"
+       ],
+       "relevancia_rol": 0.0117,
+       "ofertada_en_periodo_capturado": true,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Bases de datos y SQL (9%), Análisis de datos y BI (7%), Estadística (6%), Ingeniería de datos (5%)."
+      },
+      {
+       "codigo": "3007850",
+       "nombre": "Diseño y Construcción de Productos de Software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
+       "obligatoria": false,
+       "competencias_cubiertas": [
+        "bases_datos_sql",
+        "devops",
+        "ingenieria_datos",
+        "arquitectura",
+        "gestion_agil",
+        "seguridad",
+        "calidad",
+        "requisitos",
+        "erp"
+       ],
+       "competencias_nuevas": [],
+       "competencias_especializa": [
+        "bases_datos_sql",
+        "devops",
+        "ingenieria_datos",
+        "arquitectura",
+        "gestion_agil",
+        "seguridad",
+        "calidad",
+        "requisitos",
+        "erp"
+       ],
+       "relevancia_rol": 0.0092,
+       "ofertada_en_periodo_capturado": false,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Bases de datos y SQL (9%), DevOps, integración y despliegue (5%), Ingeniería de datos (5%), Arquitectura y diseño de software (2%), Gestión de proyectos y métodos ágiles (1%), Seguridad informática (1%), Calidad y pruebas de software (1%), Ingeniería de requisitos (1%), Sistemas empresariales (ERP) (<1%). No se ofreció en el periodo capturado: confirmar que se abra."
       }
      ]
     },
     {
      "indice": 4,
      "firme": false,
-     "creditos": 16,
-     "creditos_libre_eleccion_externos": 12,
+     "creditos": 17,
+     "creditos_libre_eleccion_externos": 13,
+     "bloques_libre_eleccion": [
+      3,
+      3,
+      3,
+      4
+     ],
      "asignaturas": [
       {
        "codigo": "3010439",
@@ -4304,10 +4620,12 @@
        "tipologia": "disciplinar_obligatoria",
        "agrupacion": "proyectos_en_ingenieria",
        "obligatoria": true,
-       "competencias_cubiertas": [],
+       "competencias_cubiertas": [
+        "gestion_agil"
+       ],
        "competencias_nuevas": [],
        "competencias_especializa": [],
-       "relevancia_rol": 0.0,
+       "relevancia_rol": 0.0005,
        "ofertada_en_periodo_capturado": true,
        "justificacion": "Obligatoria del plan."
       }
@@ -4318,6 +4636,7 @@
      "firme": false,
      "creditos": 6,
      "creditos_libre_eleccion_externos": 0,
+     "bloques_libre_eleccion": [],
      "asignaturas": [
       {
        "codigo": "3007868",
@@ -4374,13 +4693,13 @@
     "tecnologias_de_aplicacion_y_desarrollo_profesional": {
      "exigidos": 22,
      "aprobados": 0,
-     "planeados": 22
+     "planeados": 24
     },
     "libre_eleccion": {
      "exigidos": 32,
      "aprobados": 6,
-     "planeados_con_optativas_extra": 0,
-     "planeados_externos": 26
+     "planeados_con_optativas_extra": 2,
+     "planeados_externos": 24
     }
    },
    "relajaciones": [],
@@ -4472,7 +4791,7 @@
   "h_min": 7,
   "semestres": 7,
   "cobertura": 1.0,
-  "segundos": 0.6,
+  "segundos": 0.4,
   "estado": "óptimo",
   "relajaciones": [],
   "violaciones": {
@@ -4492,15 +4811,18 @@
    "h_min": 7,
    "horizonte_usado": 7,
    "estado_solver": "óptimo",
-   "segundos_solver": 0.57,
+   "segundos_solver": 0.37,
    "cobertura": 1.0,
-   "relevancia_optativas": 0.1506,
+   "relevancia_optativas": 0.1793,
    "semestres": [
     {
      "indice": 1,
      "firme": true,
      "creditos": 20,
      "creditos_libre_eleccion_externos": 2,
+     "bloques_libre_eleccion": [
+      2
+     ],
      "asignaturas": [
       {
        "codigo": "3007324",
@@ -4584,13 +4906,14 @@
        "obligatoria": true,
        "competencias_cubiertas": [
         "ia_generativa",
+        "requisitos",
         "erp"
        ],
        "competencias_nuevas": [
         "erp"
        ],
        "competencias_especializa": [],
-       "relevancia_rol": 0.0005,
+       "relevancia_rol": 0.0007,
        "ofertada_en_periodo_capturado": true,
        "grupo": "1",
        "docente": "Maria Clara Gomez Alvarez",
@@ -4654,10 +4977,12 @@
        "tipologia": "disciplinar_obligatoria",
        "agrupacion": "proyectos_en_ingenieria",
        "obligatoria": true,
-       "competencias_cubiertas": [],
+       "competencias_cubiertas": [
+        "gestion_agil"
+       ],
        "competencias_nuevas": [],
        "competencias_especializa": [],
-       "relevancia_rol": 0.0,
+       "relevancia_rol": 0.0005,
        "ofertada_en_periodo_capturado": true,
        "grupo": "7",
        "docente": "Bell Manrique Losada",
@@ -4736,8 +5061,9 @@
     {
      "indice": 2,
      "firme": false,
-     "creditos": 20,
-     "creditos_libre_eleccion_externos": 1,
+     "creditos": 19,
+     "creditos_libre_eleccion_externos": 0,
+     "bloques_libre_eleccion": [],
      "asignaturas": [
       {
        "codigo": "3010651",
@@ -4747,13 +5073,14 @@
        "agrupacion": "ciencias_basicas",
        "obligatoria": true,
        "competencias_cubiertas": [
+        "analisis_bi",
         "estadistica"
        ],
        "competencias_nuevas": [
         "estadistica"
        ],
        "competencias_especializa": [],
-       "relevancia_rol": 0.0023,
+       "relevancia_rol": 0.0045,
        "ofertada_en_periodo_capturado": true,
        "justificacion": "Obligatoria del plan. Aporta por primera vez: Estadística (6% del peso del rol)."
       },
@@ -4820,10 +5147,12 @@
        "tipologia": "disciplinar_obligatoria",
        "agrupacion": "proyectos_en_ingenieria",
        "obligatoria": true,
-       "competencias_cubiertas": [],
+       "competencias_cubiertas": [
+        "gestion_agil"
+       ],
        "competencias_nuevas": [],
        "competencias_especializa": [],
-       "relevancia_rol": 0.0,
+       "relevancia_rol": 0.0005,
        "ofertada_en_periodo_capturado": true,
        "justificacion": "Obligatoria del plan."
       },
@@ -4850,8 +5179,9 @@
     {
      "indice": 3,
      "firme": false,
-     "creditos": 20,
+     "creditos": 19,
      "creditos_libre_eleccion_externos": 0,
+     "bloques_libre_eleccion": [],
      "asignaturas": [
       {
        "codigo": "3007331",
@@ -4913,40 +5243,18 @@
        "tipologia": "fundamentacion_optativa",
        "agrupacion": "ciencias_basicas",
        "obligatoria": false,
-       "competencias_cubiertas": [],
-       "competencias_nuevas": [],
-       "competencias_especializa": [],
-       "relevancia_rol": 0.0,
-       "ofertada_en_periodo_capturado": true,
-       "justificacion": "Optativa elegida por el optimizador. Completa créditos optativos exigidos sin restar cobertura."
-      },
-      {
-       "codigo": "3007595",
-       "nombre": "Redes Teleinformáticas I",
-       "creditos": 4,
-       "tipologia": "disciplinar_optativa",
-       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
-       "obligatoria": false,
        "competencias_cubiertas": [
-        "nube",
-        "ingenieria_datos",
-        "backend",
-        "seguridad",
-        "frontend",
-        "redes"
+        "ml_ia",
+        "estadistica"
        ],
        "competencias_nuevas": [],
        "competencias_especializa": [
-        "nube",
-        "ingenieria_datos",
-        "backend",
-        "seguridad",
-        "frontend",
-        "redes"
+        "ml_ia",
+        "estadistica"
        ],
-       "relevancia_rol": 0.0067,
+       "relevancia_rol": 0.0087,
        "ofertada_en_periodo_capturado": true,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Computación en la nube (8%), Ingeniería de datos (5%), Desarrollo backend y APIs (4%), Seguridad informática (1%), Desarrollo web frontend (1%), Redes (<1%)."
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Machine learning e IA (21%), Estadística (6%)."
       },
       {
        "codigo": "3011019",
@@ -4967,6 +5275,26 @@
        "relevancia_rol": 0.0077,
        "ofertada_en_periodo_capturado": true,
        "justificacion": "Optativa elegida por el optimizador. Especializa en: Desarrollo backend y APIs (4%), Desarrollo web frontend (1%)."
+      },
+      {
+       "codigo": "3011034",
+       "nombre": "Servicios en la Nube",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
+       "obligatoria": false,
+       "competencias_cubiertas": [
+        "ml_ia",
+        "nube"
+       ],
+       "competencias_nuevas": [],
+       "competencias_especializa": [
+        "ml_ia",
+        "nube"
+       ],
+       "relevancia_rol": 0.0147,
+       "ofertada_en_periodo_capturado": true,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Machine learning e IA (21%), Computación en la nube (8%)."
       }
      ]
     },
@@ -4975,24 +5303,8 @@
      "firme": false,
      "creditos": 20,
      "creditos_libre_eleccion_externos": 0,
+     "bloques_libre_eleccion": [],
      "asignaturas": [
-      {
-       "codigo": "3011020",
-       "nombre": "Fundamentos de Analítica",
-       "creditos": 3,
-       "tipologia": "disciplinar_obligatoria",
-       "agrupacion": "ciencias_de_la_computacion",
-       "obligatoria": true,
-       "competencias_cubiertas": [
-        "analisis_bi",
-        "estadistica"
-       ],
-       "competencias_nuevas": [],
-       "competencias_especializa": [],
-       "relevancia_rol": 0.0067,
-       "ofertada_en_periodo_capturado": true,
-       "justificacion": "Obligatoria del plan."
-      },
       {
        "codigo": "3006927",
        "nombre": "Estadística Descriptiva y Exploratoria",
@@ -5046,6 +5358,40 @@
        "justificacion": "Optativa elegida por el optimizador. Especializa en: Bases de datos y SQL (9%), Computación en la nube (8%), Análisis de datos y BI (7%), Ingeniería de datos (5%), Desarrollo backend y APIs (4%), Infraestructura, sistemas operativos y soporte (<1%). No se ofreció en el periodo capturado: confirmar que se abra."
       },
       {
+       "codigo": "3007850",
+       "nombre": "Diseño y Construcción de Productos de Software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
+       "obligatoria": false,
+       "competencias_cubiertas": [
+        "bases_datos_sql",
+        "devops",
+        "ingenieria_datos",
+        "arquitectura",
+        "gestion_agil",
+        "seguridad",
+        "calidad",
+        "requisitos",
+        "erp"
+       ],
+       "competencias_nuevas": [],
+       "competencias_especializa": [
+        "bases_datos_sql",
+        "devops",
+        "ingenieria_datos",
+        "arquitectura",
+        "gestion_agil",
+        "seguridad",
+        "calidad",
+        "requisitos",
+        "erp"
+       ],
+       "relevancia_rol": 0.0092,
+       "ofertada_en_periodo_capturado": false,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Bases de datos y SQL (9%), DevOps, integración y despliegue (5%), Ingeniería de datos (5%), Arquitectura y diseño de software (2%), Gestión de proyectos y métodos ágiles (1%), Seguridad informática (1%), Calidad y pruebas de software (1%), Ingeniería de requisitos (1%), Sistemas empresariales (ERP) (<1%). No se ofreció en el periodo capturado: confirmar que se abra."
+      },
+      {
        "codigo": "3009137",
        "nombre": "Estadística III",
        "creditos": 4,
@@ -5053,35 +5399,45 @@
        "agrupacion": "ciencias_basicas",
        "obligatoria": false,
        "competencias_cubiertas": [
+        "ml_ia",
         "estadistica"
        ],
        "competencias_nuevas": [],
        "competencias_especializa": [
+        "ml_ia",
         "estadistica"
        ],
-       "relevancia_rol": 0.0038,
+       "relevancia_rol": 0.0106,
        "ofertada_en_periodo_capturado": true,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Estadística (6%)."
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Machine learning e IA (21%), Estadística (6%)."
       },
       {
-       "codigo": "3011034",
-       "nombre": "Servicios en la Nube",
+       "codigo": "3011173",
+       "nombre": "Diseño de Experiencia de Usuario",
        "creditos": 3,
        "tipologia": "disciplinar_optativa",
        "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
        "obligatoria": false,
        "competencias_cubiertas": [
-        "ml_ia",
-        "nube"
+        "programacion",
+        "arquitectura",
+        "calidad",
+        "frontend",
+        "requisitos",
+        "ux_ui"
        ],
        "competencias_nuevas": [],
        "competencias_especializa": [
-        "ml_ia",
-        "nube"
+        "programacion",
+        "arquitectura",
+        "calidad",
+        "frontend",
+        "requisitos",
+        "ux_ui"
        ],
-       "relevancia_rol": 0.0147,
-       "ofertada_en_periodo_capturado": true,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Machine learning e IA (21%), Computación en la nube (8%)."
+       "relevancia_rol": 0.009,
+       "ofertada_en_periodo_capturado": false,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Programación y algoritmos (11%), Arquitectura y diseño de software (2%), Calidad y pruebas de software (1%), Desarrollo web frontend (1%), Ingeniería de requisitos (1%), Diseño UX/UI (<1%). No se ofreció en el periodo capturado: confirmar que se abra."
       },
       {
        "codigo": "3011176",
@@ -5111,7 +5467,11 @@
      "indice": 5,
      "firme": false,
      "creditos": 20,
-     "creditos_libre_eleccion_externos": 10,
+     "creditos_libre_eleccion_externos": 7,
+     "bloques_libre_eleccion": [
+      3,
+      4
+     ],
      "asignaturas": [
       {
        "codigo": "3010415",
@@ -5130,46 +5490,57 @@
        "justificacion": "Obligatoria del plan."
       },
       {
+       "codigo": "3011020",
+       "nombre": "Fundamentos de Analítica",
+       "creditos": 3,
+       "tipologia": "disciplinar_obligatoria",
+       "agrupacion": "ciencias_de_la_computacion",
+       "obligatoria": true,
+       "competencias_cubiertas": [
+        "analisis_bi",
+        "estadistica"
+       ],
+       "competencias_nuevas": [],
+       "competencias_especializa": [],
+       "relevancia_rol": 0.0067,
+       "ofertada_en_periodo_capturado": true,
+       "justificacion": "Obligatoria del plan."
+      },
+      {
        "codigo": "3010439",
        "nombre": "Proyecto Integrado de Ingeniería",
        "creditos": 4,
        "tipologia": "disciplinar_obligatoria",
        "agrupacion": "proyectos_en_ingenieria",
        "obligatoria": true,
-       "competencias_cubiertas": [],
+       "competencias_cubiertas": [
+        "gestion_agil"
+       ],
        "competencias_nuevas": [],
        "competencias_especializa": [],
-       "relevancia_rol": 0.0,
+       "relevancia_rol": 0.0005,
        "ofertada_en_periodo_capturado": true,
        "justificacion": "Obligatoria del plan."
       },
       {
-       "codigo": "3011173",
-       "nombre": "Diseño de Experiencia de Usuario",
+       "codigo": "3009150",
+       "nombre": "Redes Neuronales Artificiales y Algoritmos Bioinspirados",
        "creditos": 3,
        "tipologia": "disciplinar_optativa",
        "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
        "obligatoria": false,
        "competencias_cubiertas": [
-        "programacion",
-        "arquitectura",
-        "frontend",
-        "calidad",
-        "requisitos",
-        "ux_ui"
+        "ml_ia",
+        "programacion"
        ],
        "competencias_nuevas": [],
        "competencias_especializa": [
-        "programacion",
-        "arquitectura",
-        "frontend",
-        "calidad",
-        "requisitos",
-        "ux_ui"
+        "ml_ia",
+        "programacion"
        ],
-       "relevancia_rol": 0.009,
-       "ofertada_en_periodo_capturado": false,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Programación y algoritmos (11%), Arquitectura y diseño de software (2%), Desarrollo web frontend (1%), Calidad y pruebas de software (1%), Ingeniería de requisitos (1%), Diseño UX/UI (<1%). No se ofreció en el periodo capturado: confirmar que se abra."
+       "relevancia_rol": 0.0106,
+       "ofertada_en_periodo_capturado": true,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Machine learning e IA (21%), Programación y algoritmos (11%)."
       }
      ]
     },
@@ -5178,13 +5549,24 @@
      "firme": false,
      "creditos": 19,
      "creditos_libre_eleccion_externos": 19,
+     "bloques_libre_eleccion": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      4
+     ],
      "asignaturas": []
     },
     {
      "indice": 7,
      "firme": false,
-     "creditos": 6,
-     "creditos_libre_eleccion_externos": 0,
+     "creditos": 8,
+     "creditos_libre_eleccion_externos": 2,
+     "bloques_libre_eleccion": [
+      2
+     ],
      "asignaturas": [
       {
        "codigo": "3007868",
@@ -5241,13 +5623,13 @@
     "tecnologias_de_aplicacion_y_desarrollo_profesional": {
      "exigidos": 22,
      "aprobados": 0,
-     "planeados": 22
+     "planeados": 24
     },
     "libre_eleccion": {
      "exigidos": 32,
      "aprobados": 0,
-     "planeados_con_optativas_extra": 0,
-     "planeados_externos": 32
+     "planeados_con_optativas_extra": 2,
+     "planeados_externos": 30
     }
    },
    "relajaciones": [],
@@ -5346,7 +5728,7 @@
   "h_min": 4,
   "semestres": 4,
   "cobertura": 1.0,
-  "segundos": 0.3,
+  "segundos": 0.1,
   "estado": "óptimo",
   "relajaciones": [],
   "violaciones": {
@@ -5366,15 +5748,19 @@
    "h_min": 4,
    "horizonte_usado": 4,
    "estado_solver": "óptimo",
-   "segundos_solver": 0.23,
+   "segundos_solver": 0.12,
    "cobertura": 1.0,
-   "relevancia_optativas": 0.1863,
+   "relevancia_optativas": 0.1933,
    "semestres": [
     {
      "indice": 1,
      "firme": true,
      "creditos": 18,
-     "creditos_libre_eleccion_externos": 2,
+     "creditos_libre_eleccion_externos": 6,
+     "bloques_libre_eleccion": [
+      3,
+      3
+     ],
      "asignaturas": [
       {
        "codigo": "3010408",
@@ -5383,60 +5769,31 @@
        "tipologia": "disciplinar_obligatoria",
        "agrupacion": "proyectos_en_ingenieria",
        "obligatoria": true,
-       "competencias_cubiertas": [],
-       "competencias_nuevas": [],
-       "competencias_especializa": [],
-       "relevancia_rol": 0.0,
-       "ofertada_en_periodo_capturado": true,
-       "grupo": "3",
-       "docente": "Diego Alexander Herrera Uribe",
-       "bloques": [
-        {
-         "dia": 3,
-         "inicio": 480,
-         "fin": 600
-        },
-        {
-         "dia": 5,
-         "inicio": 480,
-         "fin": 600
-        }
+       "competencias_cubiertas": [
+        "gestion_agil"
        ],
-       "horario_texto": "Miércoles 08:00–10:00, Viernes 08:00–10:00",
-       "aulas": "AULA GENERAL - UNIFICADA 04-208. 04-207. BLOQUE 04. SALON. | AULA GENERAL - UNIFICADA 04-208. 04-207. BLOQUE 04. SALON.",
-       "cupos_al_capturar": 0,
-       "justificacion": "Obligatoria del plan."
-      },
-      {
-       "codigo": "3006907",
-       "nombre": "Métodos Numéricos",
-       "creditos": 4,
-       "tipologia": "fundamentacion_optativa",
-       "agrupacion": "ciencias_basicas",
-       "obligatoria": false,
-       "competencias_cubiertas": [],
        "competencias_nuevas": [],
        "competencias_especializa": [],
-       "relevancia_rol": 0.0,
+       "relevancia_rol": 0.0017,
        "ofertada_en_periodo_capturado": true,
-       "grupo": "2",
-       "docente": "Manuela Bastidas Olivares",
+       "grupo": "6",
+       "docente": "María Luisa Villalba Morales",
        "bloques": [
         {
          "dia": 2,
-         "inicio": 960,
-         "fin": 1080
+         "inicio": 840,
+         "fin": 960
         },
         {
          "dia": 4,
-         "inicio": 960,
-         "fin": 1080
+         "inicio": 840,
+         "fin": 960
         }
        ],
-       "horario_texto": "Martes 16:00–18:00, Jueves 16:00–18:00",
-       "aulas": "AULA TIPO AUDITORIO GABRIEL GARCÍA MORENO. 12-201. BLOQUE 12. AUDITORIO. | AULA TIPO AUDITORIO GABRIEL GARCÍA MORENO. 12-201. BLOQUE 12. AUDITORIO.",
-       "cupos_al_capturar": 10,
-       "justificacion": "Optativa elegida por el optimizador. Completa créditos optativos exigidos sin restar cobertura."
+       "horario_texto": "Martes 14:00–16:00, Jueves 14:00–16:00",
+       "aulas": "AULA GENERAL - UNIFICADA 04-208. 04-207. BLOQUE 04. SALON. | AULA GENERAL - UNIFICADA 04-208. 04-207. BLOQUE 04. SALON.",
+       "cupos_al_capturar": 1,
+       "justificacion": "Obligatoria del plan."
       },
       {
        "codigo": "3010762",
@@ -5522,38 +5879,40 @@
        "justificacion": "Optativa elegida por el optimizador. Especializa en: Desarrollo backend y APIs (15%), Desarrollo web frontend (14%)."
       },
       {
-       "codigo": "3011176",
-       "nombre": "Procesamiento de Lenguaje Natural",
+       "codigo": "3011418",
+       "nombre": "Testing de software",
        "creditos": 3,
        "tipologia": "disciplinar_optativa",
        "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
        "obligatoria": false,
        "competencias_cubiertas": [
-        "programacion",
-        "ia_generativa",
-        "ml_ia"
+        "backend",
+        "devops",
+        "arquitectura",
+        "calidad"
        ],
        "competencias_nuevas": [],
        "competencias_especializa": [
-        "programacion",
-        "ia_generativa",
-        "ml_ia"
+        "backend",
+        "devops",
+        "arquitectura",
+        "calidad"
        ],
-       "relevancia_rol": 0.0137,
+       "relevancia_rol": 0.0175,
        "ofertada_en_periodo_capturado": true,
        "grupo": "1",
-       "docente": "Jaime Alberto Guzman ",
+       "docente": "Albeiro Espinosa Bedoya",
        "bloques": [
         {
          "dia": 3,
-         "inicio": 960,
-         "fin": 1200
+         "inicio": 840,
+         "fin": 1080
         }
        ],
-       "horario_texto": "Miércoles 16:00–20:00",
-       "aulas": "SALA DE CÓMPUTO. M7-502A. BLOQUE M7. SALA DE INFORMATICA O DE COMPUTO.",
-       "cupos_al_capturar": 11,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Programación y algoritmos (12%), IA generativa y LLM (4%), Machine learning e IA (1%)."
+       "horario_texto": "Miércoles 14:00–18:00",
+       "aulas": "AULA ESPECIAL - LEONARDO DA VINCI. M3-206. BLOQUE M3. SALON.",
+       "cupos_al_capturar": 3,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Desarrollo backend y APIs (15%), DevOps, integración y despliegue (10%), Arquitectura y diseño de software (5%), Calidad y pruebas de software (5%)."
       }
      ]
     },
@@ -5561,7 +5920,8 @@
      "indice": 2,
      "firme": false,
      "creditos": 18,
-     "creditos_libre_eleccion_externos": 1,
+     "creditos_libre_eleccion_externos": 0,
+     "bloques_libre_eleccion": [],
      "asignaturas": [
       {
        "codigo": "3010407",
@@ -5570,12 +5930,32 @@
        "tipologia": "disciplinar_obligatoria",
        "agrupacion": "proyectos_en_ingenieria",
        "obligatoria": true,
-       "competencias_cubiertas": [],
+       "competencias_cubiertas": [
+        "gestion_agil"
+       ],
        "competencias_nuevas": [],
        "competencias_especializa": [],
-       "relevancia_rol": 0.0,
+       "relevancia_rol": 0.0017,
        "ofertada_en_periodo_capturado": true,
        "justificacion": "Obligatoria del plan."
+      },
+      {
+       "codigo": "3006915",
+       "nombre": "Estadística II",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "agrupacion": "ciencias_basicas",
+       "obligatoria": false,
+       "competencias_cubiertas": [
+        "ml_ia"
+       ],
+       "competencias_nuevas": [],
+       "competencias_especializa": [
+        "ml_ia"
+       ],
+       "relevancia_rol": 0.0003,
+       "ofertada_en_periodo_capturado": true,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Machine learning e IA (1%)."
       },
       {
        "codigo": "3006931",
@@ -5592,32 +5972,38 @@
        "justificacion": "Optativa elegida por el optimizador. Completa créditos optativos exigidos sin restar cobertura."
       },
       {
-       "codigo": "3007848",
-       "nombre": "Bases de Datos II",
+       "codigo": "3007850",
+       "nombre": "Diseño y Construcción de Productos de Software",
        "creditos": 3,
        "tipologia": "disciplinar_optativa",
        "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
        "obligatoria": false,
        "competencias_cubiertas": [
-        "backend",
         "bases_datos_sql",
-        "nube",
+        "devops",
+        "arquitectura",
+        "calidad",
+        "gestion_agil",
+        "seguridad",
+        "requisitos",
         "ingenieria_datos",
-        "analisis_bi",
-        "infraestructura"
+        "erp"
        ],
        "competencias_nuevas": [],
        "competencias_especializa": [
-        "backend",
         "bases_datos_sql",
-        "nube",
+        "devops",
+        "arquitectura",
+        "calidad",
+        "gestion_agil",
+        "seguridad",
+        "requisitos",
         "ingenieria_datos",
-        "analisis_bi",
-        "infraestructura"
+        "erp"
        ],
-       "relevancia_rol": 0.0353,
+       "relevancia_rol": 0.0157,
        "ofertada_en_periodo_capturado": false,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Desarrollo backend y APIs (15%), Bases de datos y SQL (11%), Computación en la nube (8%), Ingeniería de datos (1%), Análisis de datos y BI (<1%), Infraestructura, sistemas operativos y soporte (<1%). No se ofreció en el periodo capturado: confirmar que se abra."
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Bases de datos y SQL (11%), DevOps, integración y despliegue (10%), Arquitectura y diseño de software (5%), Calidad y pruebas de software (5%), Gestión de proyectos y métodos ágiles (5%), Seguridad informática (3%), Ingeniería de requisitos (1%), Ingeniería de datos (1%), Sistemas empresariales (ERP) (<1%). No se ofreció en el periodo capturado: confirmar que se abra."
       },
       {
        "codigo": "3010391",
@@ -5636,6 +6022,68 @@
        "relevancia_rol": 0.0033,
        "ofertada_en_periodo_capturado": false,
        "justificacion": "Optativa elegida por el optimizador. Especializa en: Desarrollo web frontend (14%). No se ofreció en el periodo capturado: confirmar que se abra."
+      }
+     ]
+    },
+    {
+     "indice": 3,
+     "firme": false,
+     "creditos": 18,
+     "creditos_libre_eleccion_externos": 5,
+     "bloques_libre_eleccion": [
+      3,
+      2
+     ],
+     "asignaturas": [
+      {
+       "codigo": "3006927",
+       "nombre": "Estadística Descriptiva y Exploratoria",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "agrupacion": "ciencias_basicas",
+       "obligatoria": false,
+       "competencias_cubiertas": [
+        "bases_datos_sql",
+        "ingenieria_datos",
+        "analisis_bi"
+       ],
+       "competencias_nuevas": [],
+       "competencias_especializa": [
+        "bases_datos_sql",
+        "ingenieria_datos",
+        "analisis_bi"
+       ],
+       "relevancia_rol": 0.0024,
+       "ofertada_en_periodo_capturado": true,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Bases de datos y SQL (11%), Ingeniería de datos (1%), Análisis de datos y BI (<1%)."
+      },
+      {
+       "codigo": "3007848",
+       "nombre": "Bases de Datos II",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
+       "obligatoria": false,
+       "competencias_cubiertas": [
+        "backend",
+        "bases_datos_sql",
+        "nube",
+        "ingenieria_datos",
+        "infraestructura",
+        "analisis_bi"
+       ],
+       "competencias_nuevas": [],
+       "competencias_especializa": [
+        "backend",
+        "bases_datos_sql",
+        "nube",
+        "ingenieria_datos",
+        "infraestructura",
+        "analisis_bi"
+       ],
+       "relevancia_rol": 0.0353,
+       "ofertada_en_periodo_capturado": false,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Desarrollo backend y APIs (15%), Bases de datos y SQL (11%), Computación en la nube (8%), Ingeniería de datos (1%), Infraestructura, sistemas operativos y soporte (<1%), Análisis de datos y BI (<1%). No se ofreció en el periodo capturado: confirmar que se abra."
       },
       {
        "codigo": "3011173",
@@ -5668,100 +6116,28 @@
        "relevancia_rol": 0.0155,
        "ofertada_en_periodo_capturado": false,
        "justificacion": "Optativa elegida por el optimizador. Aporta por primera vez: Desarrollo móvil (2% del peso del rol). Especializa en: Desarrollo web frontend (14%), Programación y algoritmos (12%), Arquitectura y diseño de software (5%), Calidad y pruebas de software (5%), Ingeniería de requisitos (1%), Diseño UX/UI (<1%). No se ofreció en el periodo capturado: confirmar que se abra."
-      }
-     ]
-    },
-    {
-     "indice": 3,
-     "firme": false,
-     "creditos": 18,
-     "creditos_libre_eleccion_externos": 8,
-     "asignaturas": [
+      },
       {
-       "codigo": "3006927",
-       "nombre": "Estadística Descriptiva y Exploratoria",
-       "creditos": 4,
-       "tipologia": "fundamentacion_optativa",
-       "agrupacion": "ciencias_basicas",
+       "codigo": "3011176",
+       "nombre": "Procesamiento de Lenguaje Natural",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
        "obligatoria": false,
        "competencias_cubiertas": [
-        "bases_datos_sql",
-        "ingenieria_datos",
-        "analisis_bi"
+        "programacion",
+        "ia_generativa",
+        "ml_ia"
        ],
        "competencias_nuevas": [],
        "competencias_especializa": [
-        "bases_datos_sql",
-        "ingenieria_datos",
-        "analisis_bi"
+        "programacion",
+        "ia_generativa",
+        "ml_ia"
        ],
-       "relevancia_rol": 0.0024,
+       "relevancia_rol": 0.0137,
        "ofertada_en_periodo_capturado": true,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Bases de datos y SQL (11%), Ingeniería de datos (1%), Análisis de datos y BI (<1%)."
-      },
-      {
-       "codigo": "3007850",
-       "nombre": "Diseño y Construcción de Productos de Software",
-       "creditos": 3,
-       "tipologia": "disciplinar_optativa",
-       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
-       "obligatoria": false,
-       "competencias_cubiertas": [
-        "devops",
-        "arquitectura",
-        "calidad",
-        "gestion_agil",
-        "seguridad",
-        "requisitos",
-        "ingenieria_datos",
-        "erp"
-       ],
-       "competencias_nuevas": [],
-       "competencias_especializa": [
-        "devops",
-        "arquitectura",
-        "calidad",
-        "gestion_agil",
-        "seguridad",
-        "requisitos",
-        "ingenieria_datos",
-        "erp"
-       ],
-       "relevancia_rol": 0.012,
-       "ofertada_en_periodo_capturado": false,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: DevOps, integración y despliegue (10%), Arquitectura y diseño de software (5%), Calidad y pruebas de software (5%), Gestión de proyectos y métodos ágiles (5%), Seguridad informática (3%), Ingeniería de requisitos (1%), Ingeniería de datos (1%), Sistemas empresariales (ERP) (<1%). No se ofreció en el periodo capturado: confirmar que se abra."
-      },
-      {
-       "codigo": "3007851",
-       "nombre": "Gestión de Proyectos de Software",
-       "creditos": 3,
-       "tipologia": "disciplinar_optativa",
-       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
-       "obligatoria": false,
-       "competencias_cubiertas": [
-        "devops",
-        "arquitectura",
-        "calidad",
-        "gestion_agil",
-        "seguridad",
-        "requisitos",
-        "analisis_bi",
-        "erp"
-       ],
-       "competencias_nuevas": [],
-       "competencias_especializa": [
-        "devops",
-        "arquitectura",
-        "calidad",
-        "gestion_agil",
-        "seguridad",
-        "requisitos",
-        "analisis_bi",
-        "erp"
-       ],
-       "relevancia_rol": 0.0145,
-       "ofertada_en_periodo_capturado": false,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: DevOps, integración y despliegue (10%), Arquitectura y diseño de software (5%), Calidad y pruebas de software (5%), Gestión de proyectos y métodos ágiles (5%), Seguridad informática (3%), Ingeniería de requisitos (1%), Análisis de datos y BI (<1%), Sistemas empresariales (ERP) (<1%). No se ofreció en el periodo capturado: confirmar que se abra."
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Programación y algoritmos (12%), IA generativa y LLM (4%), Machine learning e IA (1%)."
       }
      ]
     },
@@ -5770,6 +6146,9 @@
      "firme": false,
      "creditos": 14,
      "creditos_libre_eleccion_externos": 4,
+     "bloques_libre_eleccion": [
+      4
+     ],
      "asignaturas": [
       {
        "codigo": "3007868",
@@ -5798,10 +6177,12 @@
        "tipologia": "disciplinar_obligatoria",
        "agrupacion": "proyectos_en_ingenieria",
        "obligatoria": true,
-       "competencias_cubiertas": [],
+       "competencias_cubiertas": [
+        "gestion_agil"
+       ],
        "competencias_nuevas": [],
        "competencias_especializa": [],
-       "relevancia_rol": 0.0,
+       "relevancia_rol": 0.0017,
        "ofertada_en_periodo_capturado": true,
        "justificacion": "Obligatoria del plan."
       }
@@ -5938,7 +6319,7 @@
   "h_min": 9,
   "semestres": 9,
   "cobertura": 1.0,
-  "segundos": 1.4,
+  "segundos": 2.0,
   "estado": "óptimo",
   "relajaciones": [],
   "violaciones": {
@@ -5958,15 +6339,16 @@
    "h_min": 9,
    "horizonte_usado": 9,
    "estado_solver": "óptimo",
-   "segundos_solver": 1.36,
+   "segundos_solver": 1.95,
    "cobertura": 1.0,
-   "relevancia_optativas": 0.201,
+   "relevancia_optativas": 0.208,
    "semestres": [
     {
      "indice": 1,
      "firme": true,
-     "creditos": 18,
-     "creditos_libre_eleccion_externos": 1,
+     "creditos": 17,
+     "creditos_libre_eleccion_externos": 0,
+     "bloques_libre_eleccion": [],
      "asignaturas": [
       {
        "codigo": "1000008-M",
@@ -6006,10 +6388,14 @@
        "tipologia": "fundamentacion_obligatoria",
        "agrupacion": "ciencias_basicas",
        "obligatoria": true,
-       "competencias_cubiertas": [],
-       "competencias_nuevas": [],
+       "competencias_cubiertas": [
+        "programacion"
+       ],
+       "competencias_nuevas": [
+        "programacion"
+       ],
        "competencias_especializa": [],
-       "relevancia_rol": 0.0,
+       "relevancia_rol": 0.0041,
        "ofertada_en_periodo_capturado": true,
        "grupo": "1",
        "docente": "JUAN DIEGO DURANGO HIGINIO",
@@ -6028,7 +6414,7 @@
        "horario_texto": "Martes 08:00–10:00, Jueves 08:00–10:00",
        "aulas": "AUDITORIO. 12-302. BLOQUE 12. AUDITORIO. | AUDITORIO. 12-302. BLOQUE 12. AUDITORIO.",
        "cupos_al_capturar": 27,
-       "justificacion": "Obligatoria del plan."
+       "justificacion": "Obligatoria del plan. Aporta por primera vez: Programación y algoritmos (12% del peso del rol)."
       },
       {
        "codigo": "3010438",
@@ -6099,30 +6485,29 @@
         "requisitos"
        ],
        "competencias_nuevas": [
-        "programacion",
         "requisitos"
        ],
        "competencias_especializa": [],
        "relevancia_rol": 0.004,
        "ofertada_en_periodo_capturado": true,
-       "grupo": "8",
-       "docente": "JAIME FERNANDO MEZA MEZA",
+       "grupo": "17",
+       "docente": "Luis Alejandro Aguilar Londoño",
        "bloques": [
         {
-         "dia": 2,
-         "inicio": 840,
-         "fin": 960
-        },
-        {
-         "dia": 3,
+         "dia": 5,
          "inicio": 480,
          "fin": 600
+        },
+        {
+         "dia": 5,
+         "inicio": 840,
+         "fin": 960
         }
        ],
-       "horario_texto": "Martes 14:00–16:00, Miércoles 08:00–10:00",
-       "aulas": "AUDITORIO. 12-302. BLOQUE 12. AUDITORIO. | SALA DE CÓMPUTO. 04-205. BLOQUE 04. SALA DE INFORMATICA O DE COMPUTO.",
-       "cupos_al_capturar": 20,
-       "justificacion": "Obligatoria del plan. Aporta por primera vez: Programación y algoritmos (12% del peso del rol), Ingeniería de requisitos (1% del peso del rol)."
+       "horario_texto": "Viernes 08:00–10:00, Viernes 14:00–16:00",
+       "aulas": "AULA TIPO AUDITORIO GABRIEL PANESSO ROBLEDO. 12-204. BLOQUE 12. AUDITORIO. | SALA DE CÓMPUTO. 04-205. BLOQUE 04. SALA DE INFORMATICA O DE COMPUTO.",
+       "cupos_al_capturar": 10,
+       "justificacion": "Obligatoria del plan. Aporta por primera vez: Ingeniería de requisitos (1% del peso del rol)."
       }
      ]
     },
@@ -6131,6 +6516,7 @@
      "firme": false,
      "creditos": 18,
      "creditos_libre_eleccion_externos": 0,
+     "bloques_libre_eleccion": [],
      "asignaturas": [
       {
        "codigo": "1000003-M",
@@ -6149,20 +6535,6 @@
       {
        "codigo": "1000005-M",
        "nombre": "Cálculo Integral",
-       "creditos": 4,
-       "tipologia": "fundamentacion_obligatoria",
-       "agrupacion": "ciencias_basicas",
-       "obligatoria": true,
-       "competencias_cubiertas": [],
-       "competencias_nuevas": [],
-       "competencias_especializa": [],
-       "relevancia_rol": 0.0,
-       "ofertada_en_periodo_capturado": true,
-       "justificacion": "Obligatoria del plan."
-      },
-      {
-       "codigo": "1000019-M",
-       "nombre": "Física Mecánica",
        "creditos": 4,
        "tipologia": "fundamentacion_obligatoria",
        "agrupacion": "ciencias_basicas",
@@ -6215,6 +6587,20 @@
        "relevancia_rol": 0.0153,
        "ofertada_en_periodo_capturado": true,
        "justificacion": "Obligatoria del plan."
+      },
+      {
+       "codigo": "3006931",
+       "nombre": "Introducción al Manejo de Datos Estadísticos",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "agrupacion": "ciencias_basicas",
+       "obligatoria": false,
+       "competencias_cubiertas": [],
+       "competencias_nuevas": [],
+       "competencias_especializa": [],
+       "relevancia_rol": 0.0,
+       "ofertada_en_periodo_capturado": true,
+       "justificacion": "Optativa elegida por el optimizador. Completa créditos optativos exigidos sin restar cobertura."
       }
      ]
     },
@@ -6223,6 +6609,7 @@
      "firme": false,
      "creditos": 18,
      "creditos_libre_eleccion_externos": 0,
+     "bloques_libre_eleccion": [],
      "asignaturas": [
       {
        "codigo": "3007324",
@@ -6277,13 +6664,14 @@
        "obligatoria": true,
        "competencias_cubiertas": [
         "ia_generativa",
+        "requisitos",
         "erp"
        ],
        "competencias_nuevas": [
         "erp"
        ],
        "competencias_especializa": [],
-       "relevancia_rol": 0.0002,
+       "relevancia_rol": 0.0006,
        "ofertada_en_periodo_capturado": true,
        "justificacion": "Obligatoria del plan. Aporta por primera vez: Sistemas empresariales (ERP) (<1% del peso del rol)."
       },
@@ -6313,10 +6701,12 @@
        "tipologia": "fundamentacion_obligatoria",
        "agrupacion": "ciencias_basicas",
        "obligatoria": true,
-       "competencias_cubiertas": [],
+       "competencias_cubiertas": [
+        "analisis_bi"
+       ],
        "competencias_nuevas": [],
        "competencias_especializa": [],
-       "relevancia_rol": 0.0,
+       "relevancia_rol": 0.0001,
        "ofertada_en_periodo_capturado": true,
        "justificacion": "Obligatoria del plan."
       },
@@ -6327,10 +6717,12 @@
        "tipologia": "disciplinar_obligatoria",
        "agrupacion": "proyectos_en_ingenieria",
        "obligatoria": true,
-       "competencias_cubiertas": [],
+       "competencias_cubiertas": [
+        "gestion_agil"
+       ],
        "competencias_nuevas": [],
        "competencias_especializa": [],
-       "relevancia_rol": 0.0,
+       "relevancia_rol": 0.0017,
        "ofertada_en_periodo_capturado": true,
        "justificacion": "Obligatoria del plan."
       }
@@ -6340,7 +6732,10 @@
      "indice": 4,
      "firme": false,
      "creditos": 18,
-     "creditos_libre_eleccion_externos": 0,
+     "creditos_libre_eleccion_externos": 2,
+     "bloques_libre_eleccion": [
+      2
+     ],
      "asignaturas": [
       {
        "codigo": "3007331",
@@ -6414,52 +6809,24 @@
        "justificacion": "Obligatoria del plan. Aporta por primera vez: Redes (<1% del peso del rol)."
       },
       {
-       "codigo": "3010407",
-       "nombre": "Estructuración y Evaluación de Proyectos de Ingeniería",
-       "creditos": 3,
-       "tipologia": "disciplinar_obligatoria",
-       "agrupacion": "proyectos_en_ingenieria",
-       "obligatoria": true,
-       "competencias_cubiertas": [],
-       "competencias_nuevas": [],
-       "competencias_especializa": [],
-       "relevancia_rol": 0.0,
-       "ofertada_en_periodo_capturado": true,
-       "justificacion": "Obligatoria del plan."
-      },
-      {
-       "codigo": "3010762",
-       "nombre": "Fundamentos de arquitectura de software",
-       "creditos": 3,
-       "tipologia": "disciplinar_optativa",
-       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
+       "codigo": "3006915",
+       "nombre": "Estadística II",
+       "creditos": 4,
+       "tipologia": "fundamentacion_optativa",
+       "agrupacion": "ciencias_basicas",
        "obligatoria": false,
        "competencias_cubiertas": [
-        "backend",
-        "frontend",
-        "programacion",
-        "devops",
-        "arquitectura",
-        "gestion_agil",
-        "requisitos",
-        "infraestructura",
-        "ux_ui"
+        "ml_ia"
        ],
-       "competencias_nuevas": [],
+       "competencias_nuevas": [
+        "ml_ia"
+       ],
        "competencias_especializa": [
-        "backend",
-        "frontend",
-        "programacion",
-        "devops",
-        "arquitectura",
-        "gestion_agil",
-        "requisitos",
-        "infraestructura",
-        "ux_ui"
+        "ml_ia"
        ],
-       "relevancia_rol": 0.0357,
+       "relevancia_rol": 0.0003,
        "ofertada_en_periodo_capturado": true,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Desarrollo backend y APIs (15%), Desarrollo web frontend (14%), Programación y algoritmos (12%), DevOps, integración y despliegue (10%), Arquitectura y diseño de software (5%), Gestión de proyectos y métodos ágiles (5%), Ingeniería de requisitos (1%), Infraestructura, sistemas operativos y soporte (<1%), Diseño UX/UI (<1%)."
+       "justificacion": "Optativa elegida por el optimizador. Aporta por primera vez: Machine learning e IA (1% del peso del rol)."
       }
      ]
     },
@@ -6467,7 +6834,8 @@
      "indice": 5,
      "firme": false,
      "creditos": 18,
-     "creditos_libre_eleccion_externos": 2,
+     "creditos_libre_eleccion_externos": 0,
+     "bloques_libre_eleccion": [],
      "asignaturas": [
       {
        "codigo": "3010440",
@@ -6500,27 +6868,43 @@
         "ia_generativa",
         "ml_ia"
        ],
-       "competencias_nuevas": [
-        "ml_ia"
-       ],
+       "competencias_nuevas": [],
        "competencias_especializa": [],
        "relevancia_rol": 0.0019,
        "ofertada_en_periodo_capturado": true,
-       "justificacion": "Obligatoria del plan. Aporta por primera vez: Machine learning e IA (1% del peso del rol)."
+       "justificacion": "Obligatoria del plan."
       },
       {
-       "codigo": "3006931",
-       "nombre": "Introducción al Manejo de Datos Estadísticos",
-       "creditos": 4,
-       "tipologia": "fundamentacion_optativa",
-       "agrupacion": "ciencias_basicas",
-       "obligatoria": false,
-       "competencias_cubiertas": [],
+       "codigo": "3011020",
+       "nombre": "Fundamentos de Analítica",
+       "creditos": 3,
+       "tipologia": "disciplinar_obligatoria",
+       "agrupacion": "ciencias_de_la_computacion",
+       "obligatoria": true,
+       "competencias_cubiertas": [
+        "analisis_bi"
+       ],
        "competencias_nuevas": [],
        "competencias_especializa": [],
-       "relevancia_rol": 0.0,
+       "relevancia_rol": 0.0004,
        "ofertada_en_periodo_capturado": true,
-       "justificacion": "Optativa elegida por el optimizador. Completa créditos optativos exigidos sin restar cobertura."
+       "justificacion": "Obligatoria del plan."
+      },
+      {
+       "codigo": "3010407",
+       "nombre": "Estructuración y Evaluación de Proyectos de Ingeniería",
+       "creditos": 3,
+       "tipologia": "disciplinar_obligatoria",
+       "agrupacion": "proyectos_en_ingenieria",
+       "obligatoria": true,
+       "competencias_cubiertas": [
+        "gestion_agil"
+       ],
+       "competencias_nuevas": [],
+       "competencias_especializa": [],
+       "relevancia_rol": 0.0017,
+       "ofertada_en_periodo_capturado": true,
+       "justificacion": "Obligatoria del plan."
       },
       {
        "codigo": "3011019",
@@ -6569,20 +6953,21 @@
      "firme": false,
      "creditos": 18,
      "creditos_libre_eleccion_externos": 0,
+     "bloques_libre_eleccion": [],
      "asignaturas": [
       {
-       "codigo": "1000017-M",
-       "nombre": "Física de Electricidad y Magnetismo",
+       "codigo": "1000019-M",
+       "nombre": "Física Mecánica",
        "creditos": 4,
-       "tipologia": "fundamentacion_optativa",
+       "tipologia": "fundamentacion_obligatoria",
        "agrupacion": "ciencias_basicas",
-       "obligatoria": false,
+       "obligatoria": true,
        "competencias_cubiertas": [],
        "competencias_nuevas": [],
        "competencias_especializa": [],
        "relevancia_rol": 0.0,
        "ofertada_en_periodo_capturado": true,
-       "justificacion": "Optativa elegida por el optimizador. Completa créditos optativos exigidos sin restar cobertura."
+       "justificacion": "Obligatoria del plan."
       },
       {
        "codigo": "3006927",
@@ -6607,70 +6992,6 @@
        "justificacion": "Optativa elegida por el optimizador. Especializa en: Bases de datos y SQL (11%), Ingeniería de datos (1%), Análisis de datos y BI (<1%)."
       },
       {
-       "codigo": "3007850",
-       "nombre": "Diseño y Construcción de Productos de Software",
-       "creditos": 3,
-       "tipologia": "disciplinar_optativa",
-       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
-       "obligatoria": false,
-       "competencias_cubiertas": [
-        "devops",
-        "arquitectura",
-        "calidad",
-        "gestion_agil",
-        "seguridad",
-        "requisitos",
-        "ingenieria_datos",
-        "erp"
-       ],
-       "competencias_nuevas": [],
-       "competencias_especializa": [
-        "devops",
-        "arquitectura",
-        "calidad",
-        "gestion_agil",
-        "seguridad",
-        "requisitos",
-        "ingenieria_datos",
-        "erp"
-       ],
-       "relevancia_rol": 0.012,
-       "ofertada_en_periodo_capturado": false,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: DevOps, integración y despliegue (10%), Arquitectura y diseño de software (5%), Calidad y pruebas de software (5%), Gestión de proyectos y métodos ágiles (5%), Seguridad informática (3%), Ingeniería de requisitos (1%), Ingeniería de datos (1%), Sistemas empresariales (ERP) (<1%). No se ofreció en el periodo capturado: confirmar que se abra."
-      },
-      {
-       "codigo": "3007851",
-       "nombre": "Gestión de Proyectos de Software",
-       "creditos": 3,
-       "tipologia": "disciplinar_optativa",
-       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
-       "obligatoria": false,
-       "competencias_cubiertas": [
-        "devops",
-        "arquitectura",
-        "calidad",
-        "gestion_agil",
-        "seguridad",
-        "requisitos",
-        "analisis_bi",
-        "erp"
-       ],
-       "competencias_nuevas": [],
-       "competencias_especializa": [
-        "devops",
-        "arquitectura",
-        "calidad",
-        "gestion_agil",
-        "seguridad",
-        "requisitos",
-        "analisis_bi",
-        "erp"
-       ],
-       "relevancia_rol": 0.0145,
-       "ofertada_en_periodo_capturado": false,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: DevOps, integración y despliegue (10%), Arquitectura y diseño de software (5%), Calidad y pruebas de software (5%), Gestión de proyectos y métodos ágiles (5%), Seguridad informática (3%), Ingeniería de requisitos (1%), Análisis de datos y BI (<1%), Sistemas empresariales (ERP) (<1%). No se ofreció en el periodo capturado: confirmar que se abra."
-      },
-      {
        "codigo": "3010391",
        "nombre": "Geometría Aplicada",
        "creditos": 4,
@@ -6687,6 +7008,52 @@
        "relevancia_rol": 0.0033,
        "ofertada_en_periodo_capturado": false,
        "justificacion": "Optativa elegida por el optimizador. Especializa en: Desarrollo web frontend (14%). No se ofreció en el periodo capturado: confirmar que se abra."
+      },
+      {
+       "codigo": "3011176",
+       "nombre": "Procesamiento de Lenguaje Natural",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
+       "obligatoria": false,
+       "competencias_cubiertas": [
+        "programacion",
+        "ia_generativa",
+        "ml_ia"
+       ],
+       "competencias_nuevas": [],
+       "competencias_especializa": [
+        "programacion",
+        "ia_generativa",
+        "ml_ia"
+       ],
+       "relevancia_rol": 0.0137,
+       "ofertada_en_periodo_capturado": true,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Programación y algoritmos (12%), IA generativa y LLM (4%), Machine learning e IA (1%)."
+      },
+      {
+       "codigo": "3011418",
+       "nombre": "Testing de software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
+       "obligatoria": false,
+       "competencias_cubiertas": [
+        "backend",
+        "devops",
+        "arquitectura",
+        "calidad"
+       ],
+       "competencias_nuevas": [],
+       "competencias_especializa": [
+        "backend",
+        "devops",
+        "arquitectura",
+        "calidad"
+       ],
+       "relevancia_rol": 0.0175,
+       "ofertada_en_periodo_capturado": true,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Desarrollo backend y APIs (15%), DevOps, integración y despliegue (10%), Arquitectura y diseño de software (5%), Calidad y pruebas de software (5%)."
       }
      ]
     },
@@ -6695,23 +7062,10 @@
      "firme": false,
      "creditos": 18,
      "creditos_libre_eleccion_externos": 2,
+     "bloques_libre_eleccion": [
+      2
+     ],
      "asignaturas": [
-      {
-       "codigo": "3011020",
-       "nombre": "Fundamentos de Analítica",
-       "creditos": 3,
-       "tipologia": "disciplinar_obligatoria",
-       "agrupacion": "ciencias_de_la_computacion",
-       "obligatoria": true,
-       "competencias_cubiertas": [
-        "analisis_bi"
-       ],
-       "competencias_nuevas": [],
-       "competencias_especializa": [],
-       "relevancia_rol": 0.0004,
-       "ofertada_en_periodo_capturado": true,
-       "justificacion": "Obligatoria del plan."
-      },
       {
        "codigo": "3010439",
        "nombre": "Proyecto Integrado de Ingeniería",
@@ -6719,10 +7073,12 @@
        "tipologia": "disciplinar_obligatoria",
        "agrupacion": "proyectos_en_ingenieria",
        "obligatoria": true,
-       "competencias_cubiertas": [],
+       "competencias_cubiertas": [
+        "gestion_agil"
+       ],
        "competencias_nuevas": [],
        "competencias_especializa": [],
-       "relevancia_rol": 0.0,
+       "relevancia_rol": 0.0017,
        "ofertada_en_periodo_capturado": true,
        "justificacion": "Obligatoria del plan."
       },
@@ -6738,8 +7094,8 @@
         "bases_datos_sql",
         "nube",
         "ingenieria_datos",
-        "analisis_bi",
-        "infraestructura"
+        "infraestructura",
+        "analisis_bi"
        ],
        "competencias_nuevas": [],
        "competencias_especializa": [
@@ -6747,12 +7103,80 @@
         "bases_datos_sql",
         "nube",
         "ingenieria_datos",
-        "analisis_bi",
-        "infraestructura"
+        "infraestructura",
+        "analisis_bi"
        ],
        "relevancia_rol": 0.0353,
        "ofertada_en_periodo_capturado": false,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Desarrollo backend y APIs (15%), Bases de datos y SQL (11%), Computación en la nube (8%), Ingeniería de datos (1%), Análisis de datos y BI (<1%), Infraestructura, sistemas operativos y soporte (<1%). No se ofreció en el periodo capturado: confirmar que se abra."
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Desarrollo backend y APIs (15%), Bases de datos y SQL (11%), Computación en la nube (8%), Ingeniería de datos (1%), Infraestructura, sistemas operativos y soporte (<1%), Análisis de datos y BI (<1%). No se ofreció en el periodo capturado: confirmar que se abra."
+      },
+      {
+       "codigo": "3007850",
+       "nombre": "Diseño y Construcción de Productos de Software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
+       "obligatoria": false,
+       "competencias_cubiertas": [
+        "bases_datos_sql",
+        "devops",
+        "arquitectura",
+        "calidad",
+        "gestion_agil",
+        "seguridad",
+        "requisitos",
+        "ingenieria_datos",
+        "erp"
+       ],
+       "competencias_nuevas": [],
+       "competencias_especializa": [
+        "bases_datos_sql",
+        "devops",
+        "arquitectura",
+        "calidad",
+        "gestion_agil",
+        "seguridad",
+        "requisitos",
+        "ingenieria_datos",
+        "erp"
+       ],
+       "relevancia_rol": 0.0157,
+       "ofertada_en_periodo_capturado": false,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Bases de datos y SQL (11%), DevOps, integración y despliegue (10%), Arquitectura y diseño de software (5%), Calidad y pruebas de software (5%), Gestión de proyectos y métodos ágiles (5%), Seguridad informática (3%), Ingeniería de requisitos (1%), Ingeniería de datos (1%), Sistemas empresariales (ERP) (<1%). No se ofreció en el periodo capturado: confirmar que se abra."
+      },
+      {
+       "codigo": "3010762",
+       "nombre": "Fundamentos de arquitectura de software",
+       "creditos": 3,
+       "tipologia": "disciplinar_optativa",
+       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
+       "obligatoria": false,
+       "competencias_cubiertas": [
+        "backend",
+        "frontend",
+        "programacion",
+        "devops",
+        "arquitectura",
+        "gestion_agil",
+        "requisitos",
+        "infraestructura",
+        "ux_ui"
+       ],
+       "competencias_nuevas": [],
+       "competencias_especializa": [
+        "backend",
+        "frontend",
+        "programacion",
+        "devops",
+        "arquitectura",
+        "gestion_agil",
+        "requisitos",
+        "infraestructura",
+        "ux_ui"
+       ],
+       "relevancia_rol": 0.0357,
+       "ofertada_en_periodo_capturado": true,
+       "justificacion": "Optativa elegida por el optimizador. Especializa en: Desarrollo backend y APIs (15%), Desarrollo web frontend (14%), Programación y algoritmos (12%), DevOps, integración y despliegue (10%), Arquitectura y diseño de software (5%), Gestión de proyectos y métodos ágiles (5%), Ingeniería de requisitos (1%), Infraestructura, sistemas operativos y soporte (<1%), Diseño UX/UI (<1%)."
       },
       {
        "codigo": "3011173",
@@ -6785,28 +7209,6 @@
        "relevancia_rol": 0.0155,
        "ofertada_en_periodo_capturado": false,
        "justificacion": "Optativa elegida por el optimizador. Aporta por primera vez: Desarrollo móvil (2% del peso del rol). Especializa en: Desarrollo web frontend (14%), Programación y algoritmos (12%), Arquitectura y diseño de software (5%), Calidad y pruebas de software (5%), Ingeniería de requisitos (1%), Diseño UX/UI (<1%). No se ofreció en el periodo capturado: confirmar que se abra."
-      },
-      {
-       "codigo": "3011176",
-       "nombre": "Procesamiento de Lenguaje Natural",
-       "creditos": 3,
-       "tipologia": "disciplinar_optativa",
-       "agrupacion": "tecnologias_de_aplicacion_y_desarrollo_profesional",
-       "obligatoria": false,
-       "competencias_cubiertas": [
-        "programacion",
-        "ia_generativa",
-        "ml_ia"
-       ],
-       "competencias_nuevas": [],
-       "competencias_especializa": [
-        "programacion",
-        "ia_generativa",
-        "ml_ia"
-       ],
-       "relevancia_rol": 0.0137,
-       "ofertada_en_periodo_capturado": true,
-       "justificacion": "Optativa elegida por el optimizador. Especializa en: Programación y algoritmos (12%), IA generativa y LLM (4%), Machine learning e IA (1%)."
       }
      ]
     },
@@ -6815,6 +7217,13 @@
      "firme": false,
      "creditos": 18,
      "creditos_libre_eleccion_externos": 15,
+     "bloques_libre_eleccion": [
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
      "asignaturas": [
       {
        "codigo": "3010415",
@@ -6837,8 +7246,14 @@
     {
      "indice": 9,
      "firme": false,
-     "creditos": 16,
-     "creditos_libre_eleccion_externos": 10,
+     "creditos": 17,
+     "creditos_libre_eleccion_externos": 11,
+     "bloques_libre_eleccion": [
+      3,
+      3,
+      3,
+      2
+     ],
      "asignaturas": [
       {
        "codigo": "3007868",

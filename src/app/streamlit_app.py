@@ -19,7 +19,7 @@ import altair as alt  # noqa: E402
 import pandas as pd  # noqa: E402
 import streamlit as st  # noqa: E402
 
-from src.recomendador.servicio import cargar_contexto, cursadas_hasta_semestre, recomendar, relevancia_rol  # noqa: E402
+from src.recomendador.servicio import afinidad_rol, cargar_contexto, cursadas_hasta_semestre, recomendar  # noqa: E402
 from src.scrapers.horario import NOMBRE_DIA  # noqa: E402
 
 st.set_page_config(page_title="Copiloto de ruta curricular", page_icon="🧭", layout="wide")
@@ -56,9 +56,10 @@ def nombres_herramientas() -> dict[str, str]:
 
 
 @st.cache_data(show_spinner="Calculando la ruta óptima…", max_entries=64)
-def resolver(rol: str, cursadas: tuple[str, ...], libre: int, carga_max: int, extra: int, cupos: bool):
-    return recomendar(contexto(), rol, set(cursadas), libre, carga_max_creditos=carga_max,
-                      horizonte_extra=extra, exigir_cupos=cupos)
+def resolver(rol: str, cursadas: tuple[str, ...], libre: int, carga_max: int, extra: int, cupos: bool,
+             sia: tuple[tuple[str, int], ...] = ()):
+    return recomendar(contexto(), rol, set(cursadas), libre, creditos_sia=dict(sia) or None,
+                      carga_max_creditos=carga_max, horizonte_extra=extra, exigir_cupos=cupos)
 
 
 def opciones_cursadas(ctx) -> tuple[list[str], dict[str, str]]:
@@ -103,17 +104,16 @@ def barras(df: pd.DataFrame, x: str, y: str, color: str | None = None, titulo_x:
     return grafico.properties(height=max(140, 30 * len(df)))
 
 
-def afinidad(ctx, rol: str) -> dict[str, float]:
-    """Afinidad de cada optativa con el rol, de 0 a 100 (100 = la optativa del plan más afín al rol).
+@st.cache_data(max_entries=16)
+def afinidad(rol: str) -> dict[str, tuple[float, list[str]]]:
+    """Afinidad 0–100 de cada asignatura del plan con el rol y los conceptos que la explican (ver servicio.afinidad_rol)."""
+    return afinidad_rol(contexto(), rol)
 
-    Es la relevancia del planificador (D21), Σ_c peso_c · (similitud_ic − umbral)⁺, reescalada para leerla.
-    """
-    rel = relevancia_rol(ctx, rol)
-    excluir = ctx.cfg["planificador"].get("excluir_fuera_de_sia", True)   # D16: las que el SIA ya no asocia no se recomiendan
-    A = ctx.plan.asignaturas
-    opt = {i: r for i, r in rel.items() if i in A and not A[i].obligatoria and (A[i].en_sia or not excluir)}
-    tope = max(opt.values(), default=0.0) or 1.0
-    return {i: 100 * r / tope for i, r in opt.items()}
+
+def texto_afinidad(v: tuple[float, list[str]] | None) -> str:
+    if not v or v[0] < 0.5:
+        return "0 · no enseña lo que pide el rol"
+    return f"{v[0]:.0f} · " + ", ".join(v[1][:3])
 
 
 def main() -> None:
@@ -139,7 +139,17 @@ def main() -> None:
         cursadas = st.multiselect("Asignaturas aprobadas", codigos, default=por_defecto,
                                   format_func=etiquetas_c.get, key=f"cursadas_{semestre}",
                                   placeholder="Busca por nombre o código…")
-        libre = st.number_input("Créditos de libre elección aprobados (cursos fuera del plan)", 0, 60, 0)
+        with st.expander("Resumen de créditos del SIA (opcional)", expanded=False):
+            usar_sia = st.toggle("Usar mi resumen del SIA", False,
+                                 help="Copia la columna APROBADOS de tu historia académica. Si planeas desde el "
+                                      "próximo semestre, suma lo inscrito que esperas aprobar.")
+            sia_fo = st.number_input("Fund. optativa aprobados (de 16)", 0, 16, 0, disabled=not usar_sia)
+            sia_do = st.number_input("Disc. optativa aprobados (de 22)", 0, 22, 0, disabled=not usar_sia)
+            sia_le = st.number_input("Libre elección aprobados (de 32)", 0, 32, 0, disabled=not usar_sia)
+            st.caption("Las obligatorias se toman de las asignaturas marcadas arriba: márcalas también.")
+        sia = (("disciplinar_optativa", int(sia_do)), ("fundamentacion_optativa", int(sia_fo)),
+               ("libre_eleccion", int(sia_le))) if usar_sia else ()
+        libre = 0 if usar_sia else st.number_input("Créditos de libre elección aprobados (cursos fuera del plan)", 0, 60, 0)
         st.subheader("Preferencias")
         carga_max = st.slider("Créditos máximos por semestre", 10, 24,
                               int(ctx.cfg["planificador"]["carga_max_creditos"]))
@@ -147,7 +157,7 @@ def main() -> None:
         cupos = st.toggle("Exigir cupos disponibles (dato de mitad del periodo)", False)
 
     try:
-        out = resolver(rol, tuple(sorted(cursadas)), int(libre), carga_max, extra, cupos)
+        out = resolver(rol, tuple(sorted(cursadas)), int(libre), carga_max, extra, cupos, sia)
     except Exception as e:  # noqa: BLE001
         st.error(f"No se pudo calcular un plan con estas entradas: {e}")
         return
@@ -162,7 +172,12 @@ def main() -> None:
     if out["relajaciones"]:
         st.warning("Para encontrar un plan se relajó: " + "; ".join(out["relajaciones"]))
     st.info(out["justificacion"])
-    afin = afinidad(ctx, rol)
+    afin = afinidad(rol)
+    en_ruta = {a["codigo"] for se in out["semestres"] for a in se["asignaturas"]}
+    aprobadas = set(cursadas)
+    candidatas_libre = [ctx.plan.asignaturas[i].nombre for i, v in sorted(afin.items(), key=lambda x: -x[1][0])
+                        if i not in en_ruta and i not in aprobadas and not ctx.plan.asignaturas[i].obligatoria
+                        and ctx.plan.asignaturas[i].programada and v[0] >= 0.5][:3]
 
     t_plan, t_horario, t_cob, t_mercado, t_sup = st.tabs(
         ["Plan por semestre", "Horario del primer semestre", "Cobertura", "Qué pide el mercado", "Supuestos y fuentes"])
@@ -175,19 +190,25 @@ def main() -> None:
                     st.caption("Tentativo: asume que la oferta se mantiene; no se validan horarios.")
                 filas = [{"Asignatura": a["nombre"], "Código": a["codigo"], "Créditos": a["creditos"],
                           "Tipología": TIPOLOGIA.get(a["tipologia"], a["tipologia"]),
-                          "Afinidad con el rol": "—" if a["obligatoria"] else f"{afin.get(a['codigo'], 0):.0f}",
+                          "Afinidad con el rol": texto_afinidad(afin.get(a["codigo"])),
                           **({"Grupo": a.get("grupo", ""), "Horario": a.get("horario_texto", ""),
                               "Docente": a.get("docente", "")} if s["firme"] else {}),
                           "Por qué": a["justificacion"]} for a in s["asignaturas"]]
                 if s["creditos_libre_eleccion_externos"]:
-                    filas.append({"Asignatura": "Libre elección (a tu escogencia)", "Código": "—",
+                    bl = s["bloques_libre_eleccion"]
+                    detalle = (f"{len(bl)} materia de {bl[0]} créditos" if len(bl) == 1 else
+                               f"{len(bl)} materias ({' + '.join(map(str, bl))} créditos)")
+                    filas.append({"Asignatura": f"Libre elección a tu escogencia: {detalle}", "Código": "LE",
                                   "Créditos": s["creditos_libre_eleccion_externos"], "Tipología": "Libre elección",
-                                  "Afinidad con el rol": "—",
+                                  "Afinidad con el rol": ("Sugeridas: " + "; ".join(candidatas_libre))
+                                  if candidatas_libre else "La eliges tú",
                                   **({"Grupo": "", "Horario": "", "Docente": ""} if s["firme"] else {}),
-                                  "Por qué": "Créditos de libre elección exigidos por el plan."})
+                                  "Por qué": "Créditos de libre elección que exige el plan. Puedes tomar optativas "
+                                             "del plan afines al rol o cursos de otros programas."})
                 st.dataframe(pd.DataFrame(filas), hide_index=True, width="stretch")
-        st.caption("Afinidad con el rol: 100 es la optativa del plan que más enseña de lo que piden las vacantes del rol; "
-                   "0, una que no enseña nada de eso. Las obligatorias no se eligen, así que no la muestran.")
+        st.caption("Afinidad con el rol: 100 es la asignatura del plan que más enseña de lo que piden las vacantes del "
+                   "rol; al lado, los conceptos del rol que enseña. 0 = ningún concepto del rol supera el umbral del "
+                   "vínculo asignatura–concepto, calibrado con juicios a mano.")
 
     with t_horario:
         primero = out["semestres"][0] if out["semestres"] else None
@@ -216,11 +237,11 @@ def main() -> None:
             for f in out["competencias_faltantes"]:
                 st.markdown(f"- **{f['etiqueta']}** ({f['peso']:.1%} del peso): {f['motivo']}")
         st.subheader("Optativas más afines al rol")
-        en_ruta = {a["codigo"] for se in out["semestres"] for a in se["asignaturas"]}
-        aprobadas = set(cursadas)
-        top = sorted(afin.items(), key=lambda x: -x[1])[:12]
+        top = sorted(((i, v) for i, v in afin.items() if not ctx.plan.asignaturas[i].obligatoria),
+                     key=lambda x: -x[1][0])[:12]
         st.dataframe(pd.DataFrame([{"Asignatura": ctx.plan.asignaturas[i].nombre, "Código": i,
-                                    "Créditos": ctx.plan.asignaturas[i].creditos, "Afinidad": round(v),
+                                    "Créditos": ctx.plan.asignaturas[i].creditos, "Afinidad": round(v[0]),
+                                    "Enseña": ", ".join(v[1][:3]),
                                     "En tu ruta": "Ya aprobada" if i in aprobadas else ("Sí" if i in en_ruta else "No")}
                                    for i, v in top]),
                      hide_index=True, width="stretch", height=36 * (len(top) + 1) + 4,

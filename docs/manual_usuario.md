@@ -25,6 +25,7 @@ En Windows, abre `abrir_copiloto.bat` en la carpeta del proyecto. Se abre una pe
    - Usa el control "Marcar las obligatorias … hasta el semestre" como atajo: marca todas las obligatorias de la malla sugerida hasta ese semestre.
    - Después ajusta la lista: quita las que no hayas aprobado y agrega las optativas que sí, buscándolas por nombre o código.
 3. **Créditos de libre elección aprobados:** suma los créditos de cursos que viste fuera del plan (de otras carreras o facultades).
+   - **Mejor aún, usa tu resumen del SIA:** en "Resumen de créditos del SIA" activa el interruptor y copia la columna APROBADOS de fundamentación optativa, disciplinar optativa y libre elección. Ese resumen manda sobre lo que el copiloto deduce de las materias marcadas.
 4. **Preferencias.**
    - Créditos máximos por semestre: 18 por defecto. El mínimo reglamentario es 10, salvo en el último semestre.
    - Semestres de holgura: deja que el plan use uno más que el mínimo si eso mejora la cobertura.
@@ -44,7 +45,7 @@ Cada cambio recalcula el plan en pocos segundos. Si pierdes o cancelas una mater
 
 - **Primer semestre: firme.** Usa la oferta real del SIA: asignaturas abiertas, grupo, horario y docente, sin cruces.
 - **Semestres siguientes: tentativos.** Suponen que la oferta se mantiene igual y no revisan horarios. Tómalos como una guía del orden, no como una promesa.
-- **Afinidad con el rol:** solo para optativas, de 0 a 100. 100 es la optativa del plan que más enseña de lo que piden las vacantes de tu rol; 0, una que no enseña nada de eso. Una optativa de afinidad baja suele estar para completar los créditos optativos exigidos, que hay que sumar con asignaturas de 3 y 4 créditos.
+- **Afinidad con el rol:** para todas las asignaturas, de 0 a 100, seguida de los conceptos del rol que enseña. 100 es la asignatura del plan que más enseña de lo que piden las vacantes de tu rol; 0, una en la que ningún concepto del rol supera el umbral del vínculo. Una optativa de afinidad baja suele estar para completar los créditos optativos exigidos, que hay que sumar con asignaturas de 3 y 4 créditos.
 - **"Por qué":** cada asignatura trae su razón:
   - si es obligatoria, lo dice, y nombra los conceptos del rol que aporta por primera vez;
   - si es optativa, nombra en "Especializa en" los conceptos del rol que enseña, con su peso, o dice que completa créditos exigidos;

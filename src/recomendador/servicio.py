@@ -65,10 +65,15 @@ def cargar_contexto(raiz: Path, cfg: dict | None = None) -> Contexto:
     margen: dict[str, dict[str, float]] = {}      # asignatura -> concepto -> puntaje por encima del umbral
     from src.vinculo.vincular import umbral_vigente
     u, origen = umbral_vigente(raiz, cfg, periodo)
-    for r in _leer(raiz / f"data/vinculo/asignatura_concepto_{periodo}.csv"):
-        if r["cubre"] == "1":
-            cubre.setdefault(r["asignatura"], set()).add(r["concepto"])
-            margen.setdefault(r["asignatura"], {})[r["concepto"]] = max(0.0, float(r["score"]) - u)
+    filas_v = [r for r in _leer(raiz / f"data/vinculo/asignatura_concepto_{periodo}.csv") if r["cubre"] == "1"]
+    # Un par vinculado solo por los patrones (D23) no tiene margen sobre el umbral: recibe el margen típico,
+    # la mediana de los pares vinculados por similitud.
+    por_sim = sorted(float(r["score"]) - u for r in filas_v if float(r["score"]) >= u)
+    tipico = por_sim[len(por_sim) // 2] if por_sim else 0.0
+    for r in filas_v:
+        cubre.setdefault(r["asignatura"], set()).add(r["concepto"])
+        mg = float(r["score"]) - u
+        margen.setdefault(r["asignatura"], {})[r["concepto"]] = mg if mg >= 0 else tipico
     oferta = _leer(raiz / f"data/oferta/contenidos_{periodo}.csv")
     fuentes = {"periodo": periodo, "lote": lote,
                "fecha_captura_oferta": oferta[0]["fecha_captura"] if oferta else "",
@@ -99,14 +104,34 @@ def relevancia_rol(ctx: Contexto, rol: str) -> dict[str, float]:
     return {i: sum(pesos.get(c, 0.0) * m for c, m in ms.items()) for i, ms in ctx.margen.items()}
 
 
-def recomendar(ctx: Contexto, rol: str, cursadas: set[str], libre_externos: int = 0, **ajustes) -> dict:
+def afinidad_rol(ctx: Contexto, rol: str) -> dict[str, tuple[float, list[str]]]:
+    """Afinidad de cada asignatura del plan con el rol, obligatorias incluidas: (0–100, conceptos que la explican).
+
+    Es la relevancia D21 reescalada: 100 = la asignatura del plan que más enseña de lo que pide el rol. Los
+    conceptos son los del rol que la asignatura enseña según el vínculo calibrado, ordenados por su aporte.
+    0 significa que ningún concepto del rol supera el umbral del vínculo en esa asignatura.
+    """
+    pesos = pesos_curriculares(ctx, rol)
+    etiq = {c: v["etiqueta"] for c, v in ctx.conceptos["conceptos"].items()}
+    excluir = ctx.cfg["planificador"].get("excluir_fuera_de_sia", True)
+    A = ctx.plan.asignaturas
+    aporte = {i: {c: pesos.get(c, 0.0) * mg for c, mg in ctx.margen.get(i, {}).items() if pesos.get(c, 0.0) > 0}
+              for i in A if A[i].en_sia or not excluir}
+    tope = max((sum(v.values()) for v in aporte.values()), default=0.0) or 1.0
+    return {i: (100 * sum(v.values()) / tope, [etiq[c] for c, _ in sorted(v.items(), key=lambda x: -x[1])])
+            for i, v in aporte.items()}
+
+
+def recomendar(ctx: Contexto, rol: str, cursadas: set[str], libre_externos: int = 0,
+               creditos_sia: dict[str, int] | None = None, **ajustes) -> dict:
     """Plan para un rol y un avance. `ajustes` sobrescribe claves de planificador (carga_max_creditos, …)."""
     cfg = {**ctx.cfg["planificador"], **{k: v for k, v in ajustes.items() if v is not None}}
     pesos = pesos_curriculares(ctx, rol)
     etiquetas = {c: v["etiqueta"] for c, v in ctx.conceptos["conceptos"].items()}
     relevancia = relevancia_rol(ctx, rol)
     e = Entrada(rol=rol, cursadas=set(cursadas), pesos=pesos, cubre=ctx.cubre, grupos=ctx.grupos,
-                libre_externos=int(libre_externos), etiquetas=etiquetas, relevancia=relevancia)
+                libre_externos=int(libre_externos), etiquetas=etiquetas, relevancia=relevancia,
+                creditos_sia=creditos_sia)
     out = planificar(ctx.plan, e, cfg)
     out["no_curriculares"] = [{"nombre": c, "etiqueta": etiquetas[c], "frecuencia": ctx.frecuencia_rol[rol].get(c, 0)}
                               for c, v in ctx.conceptos["conceptos"].items() if not v["curricular"]]

@@ -75,6 +75,7 @@ class Entrada:
     libre_externos: int = 0                       # créditos de libre elección aprobados fuera del plan
     etiquetas: dict[str, str] = field(default_factory=dict)  # concepto -> nombre legible
     relevancia: dict[str, float] = field(default_factory=dict)  # asignatura -> Σ_c peso_c·(puntaje−umbral)⁺ (D21)
+    creditos_sia: dict[str, int] | None = None    # aprobados por tipología según el SIA (opcional)
 
 
 def _pendientes(plan: Plan, e: Entrada, cfg: dict) -> tuple[list[str], list[str]]:
@@ -107,11 +108,13 @@ def _resolver(plan: Plan, e: Entrada, cfg: dict, H: int, con_lmin: bool, con_ofe
     cr = {i: A[i].creditos for i in P}
     Lmax, Lmin = int(cfg["carga_max_creditos"]), int(cfg["carga_min_creditos"])
     exigir_cupos = bool(cfg.get("exigir_cupos", False))
-    est = estado_creditos(plan, e.cursadas, e.libre_externos, cfg.get("excedente_optativo_a_libre", True))
+    est = estado_creditos(plan, e.cursadas, e.libre_externos, cfg.get("excedente_optativo_a_libre", True), e.creditos_sia)
     m = cp_model.CpModel()
     x = {(i, t): m.NewBoolVar(f"x[{i},{t}]") for i in P for t in T}
     u = {t: m.NewBoolVar(f"u[{t}]") for t in T}
     le = {t: m.NewIntVar(0, Lmax, f"le[{t}]") for t in T}
+    for t in T:      # no hay materias de 1 crédito: la libre elección va en materias reales de 2 a 4 créditos
+        m.Add(le[t] != 1)
     tomada = {i: sum(x[i, t] for t in T) for i in P}
 
     for i in obl:                                                      # R1
@@ -161,6 +164,8 @@ def _resolver(plan: Plan, e: Entrada, cfg: dict, H: int, con_lmin: bool, con_ofe
     m.Add(sum(le.values()) + total_exc <= est.libre_pendientes + holgura)
     # R7b: requisito de avance por componente
     base = creditos_por_componente(plan, e.cursadas)
+    for k, v in (est.extra_componente or {}).items():
+        base[k] = base.get(k, 0) + v
     for i in P:
         for comp, frac in A[i].requisito_avance.items():
             exigido = int(round(frac * plan.exigidos_componente.get(comp, 0)))
@@ -203,7 +208,10 @@ def _resolver(plan: Plan, e: Entrada, cfg: dict, H: int, con_lmin: bool, con_ofe
     # cobertura sola dejaría de distinguir entre optativas. Cada optativa suma su relevancia para el rol,
     # Σ_c peso_c · (puntaje_ic − umbral)⁺: cuánto y con qué fuerza enseña lo que el rol pide.
     beta = float(cfg.get("peso_especializacion", 1.0))
-    especializacion = sum(int(round(beta * e.relevancia.get(i, 0.0) * ESCALA)) * tomada[i] for i in ele)
+    # Se omiten los coeficientes 0: en OR-Tools 9.14, 0·(suma de variables) da una constante que no se puede
+    # sumar con una suma de variables de coeficiente 1 (error de __radd__).
+    coef_rel = {i: int(round(beta * e.relevancia.get(i, 0.0) * ESCALA)) for i in ele}
+    especializacion = sum(coef_rel[i] * tomada[i] for i in ele if coef_rel[i])
     # Los créditos de libre elección son del estudiante: una optativa por encima de lo exigido se propone solo si
     # su relevancia por crédito supera una fracción ρ de la mejor del rol. Cada crédito excedente cuesta
     # μ = ρ · max_i(relevancia_i / créditos_i); sin eso, el plan llenaría la libre elección con cualquier optativa
@@ -267,6 +275,16 @@ def _resolver(plan: Plan, e: Entrada, cfg: dict, H: int, con_lmin: bool, con_ofe
     }
 
 
+def bloques_libre(n: int) -> list[int]:
+    """Reparte n créditos de libre elección en materias de 3 créditos (la talla más común), con una de 2 o 4."""
+    if n <= 1:
+        return [n] if n > 0 else []
+    if n in (2, 4):
+        return [n]
+    k, r = divmod(n, 3)
+    return [3] * k + ([2] if r == 2 else []) if r != 1 else [3] * (k - 1) + [4]
+
+
 def _incomodidad(g: Grupo) -> int:
     """Penalización pequeña para franjas de fin de semana o muy temprano/tarde."""
     p = 0
@@ -280,8 +298,9 @@ def _incomodidad(g: Grupo) -> int:
 
 def planificar(plan: Plan, e: Entrada, cfg: dict) -> dict:
     """Resuelve el plan y arma la salida del contrato §8 de la especificación."""
-    est = estado_creditos(plan, e.cursadas, e.libre_externos, cfg.get("excedente_optativo_a_libre", True))
-    hmin = h_min(plan, e.cursadas, int(cfg["carga_max_creditos"]), est.por_componente(plan), est.libre_pendientes)
+    est = estado_creditos(plan, e.cursadas, e.libre_externos, cfg.get("excedente_optativo_a_libre", True), e.creditos_sia)
+    hmin = h_min(plan, e.cursadas, int(cfg["carga_max_creditos"]), est.por_componente(plan), est.libre_pendientes,
+                 extra_componente=est.extra_componente)
     H0 = max(1, hmin + int(cfg.get("horizonte_extra", 1)))
     relajado: list[str] = []
     intentos = [(H0, True, True, [])]
@@ -333,7 +352,8 @@ def _salida(plan: Plan, e: Entrada, cfg: dict, s: dict, hmin: int, relajado: lis
             items.append(item)
         creditos = sum(x["creditos"] for x in items) + s["le"][t]
         semestres.append({"indice": t, "firme": t == 1, "creditos": creditos,
-                          "creditos_libre_eleccion_externos": s["le"][t], "asignaturas": items})
+                          "creditos_libre_eleccion_externos": s["le"][t],
+                          "bloques_libre_eleccion": bloques_libre(s["le"][t]), "asignaturas": items})
     w_total = sum(e.pesos.get(c, 0) for c in s["conceptos"])
     cubiertos = [c for c in s["conceptos"] if c in s["cov0"] or s["y"].get(c)]
     opt_plan = [i for (i, t), v in s["x"].items() if v and not A[i].obligatoria]

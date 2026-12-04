@@ -11,6 +11,12 @@ Textos:
   - concepto: nombre + `descripcion` de conceptos.yaml (escrita con vocabulario de
     programa de curso) + herramientas de ejemplo.
 
+Patrones (D23): además del umbral, un par cuenta como vínculo si los patrones del catálogo (los mismos que
+detectan herramientas en las vacantes, línea base con F1 0,87) encuentran el concepto en el nombre o la
+descripción de la asignatura. Corrige asignaturas de descripción corta o con vocabulario distinto al del
+concepto, como Estadística II. En los 35 juicios de calibración la unión sube el F1 de 0,84 a 0,87 sin
+falsos positivos nuevos. Se desactiva con vinculo.usar_patrones: false.
+
 Umbral (D8): se calibra con una muestra de 20 pares asignatura–concepto de la zona
 de decisión (ver muestra_calibracion), que Andrés juzga a ciegas (sin ver el
 score, en orden aleatorio): ¿la asignatura enseña ese concepto? Se elige el
@@ -128,11 +134,19 @@ def vincular(raiz: Path, cfg: dict, periodo: str) -> dict:
         umbral, origen = float(cfg["vinculo"]["umbral_similitud"]), "valor inicial (embeddings distintos a los calibrados)"
     carpeta = raiz / "data/vinculo"
     carpeta.mkdir(parents=True, exist_ok=True)
+    pat: dict[str, set[str]] = {}
+    if cfg["vinculo"].get("usar_patrones", True):
+        from src.modelo.datos import DetectorPatrones
+        det = DetectorPatrones(raiz)
+        pat = {cod: det(f"{plan.asignaturas[cod].nombre}. {plan.asignaturas[cod].descripcion or ''}") for cod in codigos}
     filas = []
     for i, cod in enumerate(codigos):
         for j, c in enumerate(conceptos):
+            por_emb, por_pat = bool(S[i, j] >= umbral), c in pat.get(cod, set())
             filas.append({"asignatura": cod, "concepto": c, "score": round(float(S[i, j]), 4),
-                          "cubre": int(S[i, j] >= umbral), "periodo": periodo})
+                          "cubre": int(por_emb or por_pat),
+                          "fuente": "ambos" if por_emb and por_pat else "embeddings" if por_emb else
+                          "patrones" if por_pat else "", "periodo": periodo})
     with open(carpeta / f"asignatura_concepto_{periodo}.csv", "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(filas[0]))
         w.writeheader()
@@ -140,8 +154,10 @@ def vincular(raiz: Path, cfg: dict, periodo: str) -> dict:
     vinculadas = {f["asignatura"] for f in filas if f["cubre"]}
     resumen = {"umbral": umbral, "origen_umbral": origen, "embeddings": nombre_emb,
                "asignaturas": len(codigos), "vinculadas": len(vinculadas),
-               "pares_que_cubren": sum(f["cubre"] for f in filas)}
-    (raiz / "docs/vinculo_asignaturas.md").write_text(_informe(plan, codigos, conceptos, S, umbral, resumen, raiz),
+               "pares_que_cubren": sum(f["cubre"] for f in filas),
+               "pares_solo_patrones": sum(f["fuente"] == "patrones" for f in filas)}
+    (raiz / "docs/vinculo_asignaturas.md").write_text(_informe(plan, codigos, conceptos, S, umbral,
+                                                               resumen | {"_pat": {k: sorted(v) for k, v in pat.items()}}, raiz),
                                                        encoding="utf-8")
     return resumen
 
@@ -151,10 +167,12 @@ def _informe(plan, codigos, conceptos, S, umbral, r, raiz) -> str:
     lin = ["# Vínculo asignatura–concepto", "",
            f"Embeddings `{r['embeddings']}` · umbral {umbral:.3f} ({r['origen_umbral']}).", "",
            f"{r['vinculadas']} de {r['asignaturas']} asignaturas quedan vinculadas a al menos un concepto "
-           f"({r['pares_que_cubren']} pares).", "", "| Asignatura | Conceptos que cubre (score) |", "|---|---|"]
+           f"({r['pares_que_cubren']} pares; {r['pares_solo_patrones']} de ellos solo por los patrones del catálogo, D23).", "", "| Asignatura | Conceptos que cubre (score) |", "|---|---|"]
     for i, cod in enumerate(codigos):
         orden = np.argsort(-S[i])
         cub = [f"{etiq[conceptos[j]]} ({S[i, j]:.2f})" for j in orden if S[i, j] >= umbral][:4]
+        cub += [f"{etiq[c]} (patrones)" for c in r.get("_pat", {}).get(cod, []) if c in conceptos
+                and S[i, conceptos.index(c)] < umbral]
         lin.append(f"| {plan.asignaturas[cod].nombre} | {', '.join(cub) or '—'} |")
     return "\n".join(lin) + "\n"
 

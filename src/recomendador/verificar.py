@@ -11,7 +11,8 @@ from src.recomendador.creditos import estado_creditos
 from src.scrapers.horario import Bloque, grupos_se_cruzan
 
 
-def verificar(plan: Plan, salida: dict, cursadas: set[str], cfg: dict, libre_externos: int = 0) -> dict[str, list[str]]:
+def verificar(plan: Plan, salida: dict, cursadas: set[str], cfg: dict, libre_externos: int = 0,
+              sia: dict[str, int] | None = None) -> dict[str, list[str]]:
     """Devuelve {regla: [violaciones]}; listas vacías = cumple."""
     A = plan.asignaturas
     v: dict[str, list[str]] = {k: [] for k in ("obligatorias", "duplicadas", "prerrequisitos", "avance", "creditos",
@@ -36,6 +37,9 @@ def verificar(plan: Plan, salida: dict, cursadas: set[str], cfg: dict, libre_ext
             if ok < cond["k"]:
                 v["prerrequisitos"].append(f"{c} en el periodo {t}: faltan {cond['k'] - ok} de {cond['asignaturas']}")
     base = creditos_por_componente(plan, cursadas)
+    for k, x in (estado_creditos(plan, cursadas, libre_externos, cfg.get("excedente_optativo_a_libre", True), sia)
+                 .extra_componente or {}).items():
+        base[k] = base.get(k, 0) + x
     for c, t in periodo_de.items():
         for comp, frac in A[c].requisito_avance.items():
             antes = base.get(comp, 0) + sum(A[j].creditos for j, tj in periodo_de.items()
@@ -43,7 +47,7 @@ def verificar(plan: Plan, salida: dict, cursadas: set[str], cfg: dict, libre_ext
             exigido = round(frac * plan.exigidos_componente.get(comp, 0))
             if antes < exigido:
                 v["avance"].append(f"{c} en el periodo {t}: {antes} créditos de {comp}, exige {exigido}")
-    est = estado_creditos(plan, cursadas, libre_externos, cfg.get("excedente_optativo_a_libre", True))
+    est = estado_creditos(plan, cursadas, libre_externos, cfg.get("excedente_optativo_a_libre", True), sia)
     exceso = 0
     for g, pend in est.optativos_pendientes.items():
         hecho = sum(A[c].creditos for c in periodo_de if A[c].agrupacion == g and not A[c].obligatoria)
@@ -54,6 +58,9 @@ def verificar(plan: Plan, salida: dict, cursadas: set[str], cfg: dict, libre_ext
     libre += exceso if cfg.get("excedente_optativo_a_libre", True) else 0
     if libre < est.libre_pendientes:
         v["creditos"].append(f"libre elección: {libre} de {est.libre_pendientes}")
+    for s_ in salida["semestres"]:
+        if s_["creditos_libre_eleccion_externos"] == 1:
+            v["creditos"].append(f"periodo {s_['indice']}: 1 crédito suelto de libre elección")
     usados = salida["semestres"]
     for k, s in enumerate(usados):
         if s["creditos"] > int(cfg["carga_max_creditos"]):
